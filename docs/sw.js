@@ -1,7 +1,7 @@
 // Service worker: caches the whole app and all public content on install.
 // One cache per version. Old and new files are never mixed: the active worker serves only its own cache.
 // A new version waits until the user taps "Update now" (SKIP_WAITING); it never activates mid-session on its own.
-const VERSION = "2026.12.22.2222-d874c857";
+const VERSION = "2026.12.22.2233-07434832";
 const FILES = [
 "./",
 "./index.html",

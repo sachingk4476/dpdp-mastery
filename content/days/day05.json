@@ -312,7 +312,7 @@
        },
        {
         "t": "That the parent holds a court-issued guardianship certificate for the child.",
-        "why": "Court appointment is required for guardians of persons with disability (Rule 11), not parents."
+        "why": "Appointment by a court, designated authority or local level committee (Rule 11) is required for guardians of persons with disability (Rule 11), not parents."
        },
        {
         "t": "That the child has reached at least 13 years of age before sign-up.",
@@ -664,7 +664,7 @@
         "why": "Correct."
        },
        {
-        "t": "Require a court guardianship order for the parent.",
+        "t": "Require a guardianship appointment by a court, designated authority or local level committee.",
         "why": "That is Rule 11 for persons with disability."
        },
        {

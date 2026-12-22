@@ -479,10 +479,10 @@
    "day": 5,
    "topic": "children",
    "kind": "error",
-   "q": "Find the error: \"Under DPDP a child is anyone under 16, and parents must show a court guardianship order.\"",
+   "q": "Find the error: \"Under DPDP a child is anyone under 16, and parents must show a guardianship appointment.\"",
    "options": [
     {
-     "t": "Only the age is wrong; parents do need a court guardianship order.",
+     "t": "Only the age is wrong; the guardian does need an appointment by a court, designated authority or local level committee (Rule 11).",
      "why": "Court orders are for guardians of persons with disability."
     },
     {

@@ -382,7 +382,7 @@
       "options": [
        {
         "t": "DPDP has no sensitive category; risk-tier it internally, and check sector rules for any extra requirement.",
-        "why": "Correct: no sensitive category in s. 2; sensitivity is a factor in s. 10 and s. 33 only."
+        "why": "Correct: no sensitive category in s. 2; sensitivity is a factor in s. 10; s. 33 weighs the type and nature of the data."
        },
        {
         "t": "DPDP requires explicit written consent for financial data under s. 6(1) in all cases.",

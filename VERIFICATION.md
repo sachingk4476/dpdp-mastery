@@ -80,4 +80,34 @@ Corrigendum items 3(c)–(e) refer to page and line numbers of the gazette. The 
 
 ## 8. Corrections made during the content review (section 9 second review)
 
-_To be completed at Stage 6._
+Two independent reviewers (separate subagents) checked the content against `content/law/act.json` and `content/law/rules.json`, on 22 December 2026.
+
+- **Part A:** 120 questions (including all 50 mock questions), 102 drills and 82 lesson checks in full; all cards, boardroom items, mistakes, scenarios and CXO texts. **0 wrong keyed answers.** 5 imprecise, 10 notes.
+- **Part B:** 60 questions, 24 labs (161 planted errors and 82 decoys), 10 consistency conflicts, 3 build-order drills and 92 client questions in full; cards and lesson bodies skimmed. **1 error.** 6 imprecise, 14 notes.
+
+| Item | Finding | Correction |
+|---|---|---|
+| bf-15 (final test) | Keyed "Wrong" for a memo excluding scraped profiles. The s. 3 illustration excludes a person's own public posts. | Question now covers posts by others as well; keyed answer "Partly wrong", with the s. 3(c)(ii) explanation. |
+| lab-gp-3 s2; d-rights client question | Applied the Rule 14(3) 90-day cap to rights requests. | The Act sets no deadline for requests; Rule 14(3) caps grievance periods. |
+| m-12 | Same point as above. | Same correction. |
+| lab-br-1 s2 (decoy) | Paraphrase of s. 2(u) left out acquisition, use and destruction. | Passage completed. |
+| lab-gv-1 s10 (decoy) | s. 8(7) summary left out the withdrawal trigger and processor erasure. | Passage completed. |
+| lab-ch-1 s17 | A true statement was rated Major. | Rerated Minor, as a planning gap. |
+| lab-ch-1 s2 (decoy why) | "s. 3 onwards start 13 May 2027" was overstated. | Phase dates corrected. |
+| m1-07, c2-15 | Cited a "s. 6(4) proviso". | Cited s. 6(5). |
+| br-03 | "The Act refers to each instance." | Stated as our reading of s. 33 and the Schedule. |
+| d2-l3 check | "Valid only for account opening" left out advice. | Keyed option now says account opening and advice; tagged Interpretation. |
+| Sensitivity as a penalty factor (common, summary, day01, day03) | s. 33(2)(b) says "type and nature". | Reworded. |
+| Guardian of a person with disability (law-d5, day05) | Only a court appointment was mentioned. | Court, designated authority or local level committee (Rule 11). |
+| sc-d3-1 | "Reasonable time" was attached to erasure. | s. 6(6) applies it to ceasing processing; there is no erasure deadline. |
+| law-d4 card | "A notice reduces the penalty." | Stated as a factor the Board must weigh (s. 33(2)(e)). |
+| sc-d7-1 | "Most of Chapter II and III" understated the exemption. | Exact s. 17(1) scope stated. |
+| cx-3 | a4 also conflicts with b2. | Added to that conflict. |
+| lab-gp-2 s11 / lab-gp-3 s9 | Same defect rated Minor and Major. | Both rated Major. |
+| lab-fx-1 s6 (decoy) | Rated "Compliant" on half the Rule 7 duty. | Customer notice added to the passage. |
+| lab-br-1 s10 | Law stated where it is practice. | Tagged Interpretation. |
+| b11-10, b9-05, lab-ap-1 s11, lab-aa-1, lab-dp-1 | Citation or wording points. | Corrected. |
+
+**Known limitation, not changed:**
+- The Act's commencement dates come from notification G.S.R. 843(E). The app has no citation ID for it, so these points cite Rule 1(4), the matching Rules phase.
+- Two points are interpretation, not text: "maximum per breach" and "unbundled consent". The lessons and DECISIONS.md tag them as Interpretation.

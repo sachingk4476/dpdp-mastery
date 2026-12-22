@@ -627,7 +627,7 @@
      "seg": "s11",
      "sev": "Critical",
      "issue": "Treats social media profiles as outside the Act.",
-     "why": "s. 3(c)(ii) covers only data made public by the Data Principal herself or under a legal duty, and even then using it for credit scoring needs care. Data scraped from profiles may include content posted by others.",
+     "why": "s. 3(c)(ii) covers only data made public by the Data Principal herself or under a legal duty, and even then using it for credit scoring needs care. Data scraped from profiles may include content posted by others. The s. 3 illustration excludes only what the person herself posts publicly; the error is the blanket treatment of all profile data.",
      "fix": "Remove; treat scraped data as in scope unless each item clearly meets s. 3(c)(ii); flag for counsel.",
      "cite": [
       "s3"

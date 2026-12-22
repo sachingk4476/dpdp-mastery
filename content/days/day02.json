@@ -358,8 +358,8 @@
         "why": "A policy reference does not cure a bundled, non-specific consent."
        },
        {
-        "t": "Valid only for account opening; partner marketing needs separate consent.",
-        "why": "Correct: consent is limited to what is necessary for the specified purpose (s. 6(1) and its illustration)."
+        "t": "Valid for account opening and advice; partner marketing needs its own consent.",
+        "why": "Correct in our reading: consent must be specific and limited to data necessary for the specified purpose (s. 6(1) and its illustration). Interpretation."
        },
        {
         "t": "Invalid in full, so the account cannot be opened at all.",

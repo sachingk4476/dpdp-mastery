@@ -981,7 +981,7 @@
     },
     {
      "seg": "s11",
-     "sev": "Minor",
+     "sev": "Major",
      "issue": "Target date (31 May 2027) for a Critical gap is after commencement.",
      "why": "A Critical gap stays open when duties begin.",
      "fix": "Bring forward before 13 May 2027 or document interim controls.",
@@ -1166,8 +1166,8 @@
      "seg": "s2",
      "sev": "Major",
      "issue": "There is no 30-day deadline in the Act.",
-     "why": "Misstated law; the limit is the Fiduciary's published grievance period, at most 90 days (Rule 14(3)). The finding may still be valid against the AMC's own published period.",
-     "fix": "Restate against the published period and Rule 14(3).",
+     "why": "Misstated law. The Act sets no deadline for answering rights requests. Rule 14(3) caps the published grievance response period at 90 days, and an unanswered request can become a grievance. The finding may still be valid against the AMC's own published periods.",
+     "fix": "Restate against the AMC's published periods; note the Rule 14(3) cap for grievances.",
      "cite": [
       "r14.3"
      ]

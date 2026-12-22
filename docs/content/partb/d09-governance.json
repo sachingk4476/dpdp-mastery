@@ -481,7 +481,7 @@
       },
       {
        "id": "s10",
-       "t": "10. Personal data is erased when the purpose is served, unless retention is required by law."
+       "t": "10. Personal data is erased when consent is withdrawn or the purpose is no longer served, whichever is earlier, unless retention is required by law; processors are instructed to erase it too."
       },
       {
        "id": "s11",
@@ -577,7 +577,7 @@
     },
     {
      "seg": "s10",
-     "why": "Correct summary of s. 8(7).",
+     "why": "Correct summary of s. 8(7), including both triggers and the duty to make processors erase.",
      "cite": [
       "s8.7"
      ]

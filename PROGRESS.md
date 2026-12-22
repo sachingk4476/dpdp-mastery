@@ -45,6 +45,12 @@ Before every commit: `python tools/check_content.py && python tools/leak_check.p
 - [x] tools/build_private_pack.mjs; tools/test/pack.mjs — 23 checks pass with fictional content (correct/wrong/damaged/short, offline, no requests, safe text, encrypted notes, cold-start unlock, replace, remove)
 - [x] ADD-PRIVATE-CONTENT.md
 ## Stage 6 — Section 9 checks (scripts, subagent review, Playwright at 4 widths, offline, schedule dates, leak search)
+- [x] check_content --strict: 0 errors, 0 warnings (citations, IDs, verbatim, counts, answer spread, lab keys)
+- [x] Two subagent reviews of all Q&A: Part A 0 errors; Part B 1 error (bf-15) — all errors and imprecise items corrected (VERIFICATION §8)
+- [x] smoke at 390/820/1180/1440 (screenshots reviewed); flows at all 4 widths (lesson, quiz, cards, scenario, lab, consistency, reload, backup/restore); no console errors, no outside requests
+- [x] offline.mjs: offline cold start, update keeps progress, schedule dates 22/23/29 Dec, 1/3/4 Jan
+- [x] pack.mjs: 23 checks
+- [x] leak check 0 hits; git history: 0 private terms, 0 private/deliverables paths ever committed
 ## Stage 7 — Final message
 
 ## Leftover files to delete manually (deletion is blocked in this environment)

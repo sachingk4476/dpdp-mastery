@@ -946,7 +946,7 @@
    "day": 4,
    "role": "CEO",
    "q": "If we get breached, do we really have to tell every customer?",
-   "model": "Yes. Every affected customer must be told without delay, with what happened, what it means for them and what to do. There is no seriousness filter. Not doing it can cost up to ₹200 crore on top of the breach penalty, and a fast, honest notice reduces the penalty.",
+   "model": "Yes. Every affected customer must be told without delay, with what happened, what it means for them and what to do. There is no seriousness filter. Not doing it can cost up to ₹200 crore on top of the breach penalty, and a fast, honest notice is mitigation the Board must weigh (s. 33(2)(e)).",
    "followup": {
     "q": "Can we wait until we know the full facts?",
     "a": "No. The Rules expect notice to the best of our knowledge, then updates. The Board's detailed report is due within 72 hours."

@@ -46,7 +46,7 @@
    {"text": "Only two grounds: consent, or one of nine listed legitimate uses. No legitimate interests, no contract ground.", "cite": ["s4.1", "s7"]},
    {"text": "Consent must be specific, unbundled, a clear action, limited to necessary data, and as easy to withdraw as to give.", "cite": ["s6.1", "s6.4"]},
    {"text": "Every consent needs a standalone, itemised Rule 3 notice; legacy customers get a notice, not re-consent.", "cite": ["r3", "s5.2"]},
-   {"text": "No sensitive data category: sensitivity affects SDF notification and penalty amount only.", "cite": ["s2.t", "s33.2"]},
+   {"text": "No sensitive data category: sensitivity affects SDF notification (s. 10(1)(a)); the type and nature of the data affect the penalty (s. 33(2)(b)).", "cite": ["s2.t", "s33.2"]},
    {"text": "Every breach goes to the Board and each affected person; detailed Board report within 72 hours.", "cite": ["s8.6", "r7"]},
    {"text": "The Fiduciary is responsible for its processors, whatever the contract says.", "cite": ["s8.1"]},
    {"text": "Erase when the purpose ends, unless law requires retention; keep data and logs for at least a year.", "cite": ["s8.7", "r8.3"]},

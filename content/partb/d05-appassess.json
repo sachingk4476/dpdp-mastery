@@ -816,7 +816,7 @@
      "why": "Factual profile information; DR in another Indian city raises no DPDP issue."
     }
    ],
-   "modelComment": "**Strong fieldwork, but the conclusions do not yet follow from the evidence.**\n- **Consent and purposes:** marketing to rejected applicants rides on the application consent. That is bundled consent (s. 6(1)). Raise a Critical finding and split the consents.\n- **F5:** withdrawal was not tested, so it cannot be Compliant. Mark it Not tested and test it this week.\n- **F1:** three of twelve leavers still active is High, not Low (Rule 6(1)(b)).\n- **Retention:** indefinite retention for model training is a new purpose without a ground. Keep it Critical and recommend a period plus consent or anonymisation.\n- **Minor:** sample the remarks field; check the co-applicant notice; add the marketing interface to section 1."
+   "modelComment": "**Strong fieldwork, but the conclusions do not yet follow from the evidence.**\n- **Consent and purposes:** marketing to rejected applicants rides on the application consent. That is bundled consent (s. 6(1)). Raise a Critical finding and split the consents.\n- **F5:** withdrawal was not tested, so it cannot be Compliant. Mark it Not tested and test it this week.\n- **F1:** three of twelve leavers still active is High, not Low (Rule 6(1)(b)).\n- **Retention:** indefinite retention for model training is a new purpose without a ground. Rerate F3 as Critical and recommend a period plus consent or anonymisation.\n- **Minor:** sample the remarks field; check the co-applicant notice; add the marketing interface to section 1."
   },
   {
    "id": "lab-aa-2",

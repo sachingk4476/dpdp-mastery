@@ -555,7 +555,7 @@
      "seg": "s10",
      "sev": "Critical",
      "issue": "No measure for a High-severity discrimination risk.",
-     "why": "Leaves serious harm unmanaged; inaccurate or unfair decisions also engage s. 8(3).",
+     "why": "Leaves serious harm unmanaged; inaccurate decisions engage s. 8(3); unfair or discriminatory outcomes are a harm the DPIA must manage.",
      "fix": "Bias testing, monitoring and remediation before continued use.",
      "cite": [
       "s8.3"

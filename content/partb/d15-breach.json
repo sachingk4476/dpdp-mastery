@@ -455,7 +455,7 @@
       },
       {
        "id": "s2",
-       "t": "A personal data breach means any unauthorised processing or accidental disclosure, sharing, alteration or loss of access to personal data that compromises its confidentiality, integrity or availability."
+       "t": "A personal data breach means any unauthorised processing of personal data, or accidental disclosure, acquisition, sharing, use, alteration, destruction or loss of access to it, that compromises its confidentiality, integrity or availability."
       }
      ]
     },
@@ -584,17 +584,18 @@
      "seg": "s10",
      "sev": "Minor",
      "issue": "Contact is a generic grievance inbox, not a person able to answer about the breach.",
-     "why": "Rule 7(1) requires business contact information of a person who can respond on the Fiduciary's behalf.",
+     "why": "Practice reading of Rule 7(1)(e): it asks for the business contact information of a person able to respond on the Fiduciary's behalf. A generic inbox, with no named role for the incident, is weak.",
      "fix": "Name a responsible contact or role.",
      "cite": [
       "r7.1"
-     ]
+     ],
+     "tag": "Interpretation"
     }
    ],
    "decoys": [
     {
      "seg": "s2",
-     "why": "Accurate paraphrase of s. 2(u).",
+     "why": "Accurate paraphrase of s. 2(u), including acquisition, use, destruction and loss of access.",
      "cite": [
       "s2.u"
      ]

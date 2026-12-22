@@ -42,8 +42,8 @@ export function render() {
     hero.append(h('div', { class: 'stats' },
       h('span', null, h('b', null, `${left} min`), ' left in core path'),
       h('span', null, h('b', null, `${prog.done}/${prog.total}`), ' core blocks done'),
-      h('span', null, h('b', null, rem.toLaw), rem.toLaw === 1 ? ' day to Day 7 (law)' : ' days to Day 7 (law)'),
-      h('span', null, h('b', null, rem.toEnd), rem.toEnd === 1 ? ' day to Day 12' : ' days to Day 12')));
+      n < 7 ? h('span', null, h('b', null, rem.toLaw), rem.toLaw === 1 ? ' day to Day 7 (law)' : ' days to Day 7 (law)') : n === 7 ? h('span', null, 'Law mock today') : null,
+      n < 12 ? h('span', null, h('b', null, rem.toEnd), rem.toEnd === 1 ? ' day to Day 12' : ' days to Day 12') : h('span', null, 'Final test today')));
     if (prog.total) hero.append(h('div', { class: 'progressbar', role: 'progressbar', 'aria-valuemin': 0, 'aria-valuemax': prog.total, 'aria-valuenow': prog.done }, bar(prog.done / prog.total)));
     if (next) {
       hero.append(h('p', { class: 'muted small' }, `Next: ${next.title} · ${next.minutes} min${next.day !== n ? ` · from Day ${next.day}` : ''}`));

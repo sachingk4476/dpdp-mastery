@@ -360,6 +360,7 @@
     {
      "segs": [
       "a2",
+      "a4",
       "b2"
      ],
      "issue": "Policy adds a harm threshold for customers that the playbook (correctly) does not.",
@@ -981,9 +982,8 @@
     }
    ],
    "answer": 2,
-   "cite": [
-    "r1.4"
-   ]
+   "cite": [],
+   "tag": "Practice"
   },
   {
    "id": "b9-06",
@@ -1739,7 +1739,7 @@
    "options": [
     {
      "t": "Not allowed: s. 11(1)(b) requires identifying recipients.",
-     "why": "Correct."
+     "why": "Correct. The only exception is s. 11(2): sharing with a body authorised by law, on a written request, to prevent, detect or investigate offences."
     },
     {
      "t": "Allowed for reinsurers only.",
@@ -2194,29 +2194,30 @@
    "part": "B",
    "topic": "d-applicability",
    "applied": true,
-   "q": "An applicability memo treats scraped social media profiles as outside the Act. Your view?",
+   "q": "An applicability memo treats all social media data scraped from profiles, including posts and comments others made about the person, as outside the Act. Your view?",
    "options": [
     {
      "t": "Correct: all data visible to the public is outside the Act.",
-     "why": "Wrong."
+     "why": "Only data made public by the person, or under a legal duty, is excluded."
     },
     {
      "t": "Correct, provided the data is used only for credit scoring.",
      "why": "Purpose does not change scope."
     },
     {
-     "t": "Wrong: s. 3(c)(ii) covers only data the person made public or published under a legal duty.",
-     "why": "Correct."
+     "t": "Partly wrong: only data the person made public, or published under a legal duty, is excluded.",
+     "why": "Correct. The s. 3 illustration excludes what she posts herself; posts by others and inferences stay in scope."
     },
     {
-     "t": "Wrong: social media data may never be processed at all.",
-     "why": "No such ban."
+     "t": "Wrong: social media data may never be processed by anyone.",
+     "why": "No such ban exists."
     }
    ],
    "answer": 2,
    "cite": [
     "s3"
-   ]
+   ],
+   "explain": "Section 3(c)(ii) excludes personal data made publicly available by the Data Principal herself, or by someone under a legal duty to publish it. The Act's illustration gives a person's own public social media post as the example. Content others post about her, and anything inferred, are not covered by that exclusion."
   },
   {
    "id": "bf-16",
@@ -2467,7 +2468,7 @@
         "F2",
         {
          "id": "s6",
-         "t": "Breach procedure requires Board intimation promptly, then a fuller report within 72 hours."
+         "t": "Breach procedure requires Board intimation promptly, then a fuller report within 72 hours, and notice to each affected customer without delay."
         },
         {
          "id": "c2",
@@ -2606,8 +2607,9 @@
    "decoys": [
     {
      "seg": "s6",
-     "why": "Correct statement of Rule 7(2) and a fair Compliant rating.",
+     "why": "Correct statement of Rule 7(1) and 7(2), so a Compliant rating is fair.",
      "cite": [
+      "r7.1",
       "r7.2"
      ]
     },

@@ -100,7 +100,7 @@
     {
      "point": "\"Reasonable\" is judged against the data, the risk and the Rule 6 floor. No standard is named.",
      "body": [
-      {"tag": "Interpretation", "text": "Rule 6 says the safeguards \"shall include, at the minimum\" the listed items. Meeting the list is necessary but may not be enough: the Board can still find a Fiduciary's safeguards unreasonable for highly sensitive data or high-risk processing. Sensitivity affects the penalty too (s. 33(2)(b)).", "cite": ["r6.1", "s33.2"], "silent": true},
+      {"tag": "Interpretation", "text": "Rule 6 says the safeguards \"shall include, at the minimum\" the listed items. Meeting the list is necessary but may not be enough: the Board can still find a Fiduciary's safeguards unreasonable for highly sensitive data or high-risk processing. The type and nature of the data also affect the penalty (s. 33(2)(b)).", "cite": ["r6.1", "s33.2"], "silent": true},
       {"tag": "Interpretation", "text": "The safeguard duty sits on the Fiduciary even for processing by its Processors (s. 8(5) and Rule 6(1)(b), \"such a Data Processor\"). Third-party assurance (audits, certifications, penetration test reports) is how a Fiduciary shows it took reasonable steps.", "cite": ["s8.5", "r6.1.b"]}
      ],
      "clause": ["s8.5"],

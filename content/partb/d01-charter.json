@@ -609,9 +609,9 @@
     },
     {
      "seg": "s17",
-     "sev": "Major",
-     "issue": "Statement is stale: the charter is dated October 2026, and Consent Manager registration starts on 13 November 2026, before most of the plan.",
-     "why": "Misstates the timeline the plan rests on; the question is whether the Bank will use or integrate with Consent Managers, not whether it is needed before November 2026.",
+     "sev": "Minor",
+     "issue": "True in law, but a planning gap: the charter does not ask whether the Bank will use Consent Managers, whose registration opens on 13 November 2026.",
+     "why": "A charter should decide scope, not just restate a date.",
      "fix": "Reword: assess whether Consent Manager integration is needed, given that registration opens on 13 November 2026.",
      "cite": [
       "s6.9",
@@ -622,7 +622,7 @@
    "decoys": [
     {
      "seg": "s2",
-     "why": "Correct: s. 3 onwards, the Rules' duties and the penalty sections start on 13 May 2027; the Board and definitions started earlier, so \"most\" is accurate.",
+     "why": "Correct. Most of ss. 3–17 and the penalty provisions, and most of the Rules' duties, start on 13 May 2027. The Board provisions started in November 2025, and s. 6(9) and s. 27(1)(d) start on 13 November 2026, so \"most\" is accurate.",
      "cite": [
       "r1.4"
      ]
