@@ -1,0 +1,1027 @@
+{
+ "cards": [
+  {
+   "id": "c3-01",
+   "day": 3,
+   "topic": "fiduciary-duties",
+   "front": "Does a contract that makes the processor liable shift DPDP responsibility away from the Fiduciary?",
+   "back": "No. s. 8(1): the Fiduciary is responsible irrespective of any agreement to the contrary, including for processing by its Processor.",
+   "cite": [
+    "s8.1"
+   ]
+  },
+  {
+   "id": "c3-02",
+   "day": 3,
+   "topic": "fiduciary-duties",
+   "front": "On what condition may a Fiduciary use a Data Processor?",
+   "back": "Only under a valid contract (s. 8(2)), which must include provision for reasonable security safeguards (Rule 6(1)(f)).",
+   "cite": [
+    "s8.2",
+    "r6.1.f"
+   ]
+  },
+  {
+   "id": "c3-03",
+   "day": 3,
+   "topic": "fiduciary-duties",
+   "front": "When does the s. 8(3) accuracy duty apply?",
+   "back": "When personal data is likely to be used to make a decision that affects the Data Principal, or disclosed to another Data Fiduciary. Duty: completeness, accuracy and consistency.",
+   "cite": [
+    "s8.3"
+   ]
+  },
+  {
+   "id": "c3-04",
+   "day": 3,
+   "topic": "fiduciary-duties",
+   "front": "What does s. 8(4) require?",
+   "back": "Appropriate technical and organisational measures to ensure effective observance of the Act and Rules.",
+   "cite": [
+    "s8.4"
+   ]
+  },
+  {
+   "id": "c3-05",
+   "day": 3,
+   "topic": "fiduciary-duties",
+   "front": "Does the Act impose direct duties on Data Processors?",
+   "back": "No. Processors are reached through the Fiduciary's responsibility (s. 8(1), (5), (7)(b)) and through contract.",
+   "cite": [
+    "s8.1",
+    "s8.7"
+   ]
+  },
+  {
+   "id": "c3-06",
+   "day": 3,
+   "topic": "security",
+   "front": "Rule 6(1)(a): what data security measures are named?",
+   "back": "Encryption, obfuscation, masking, or the use of virtual tokens mapped to the personal data.",
+   "cite": [
+    "r6.1.a"
+   ]
+  },
+  {
+   "id": "c3-07",
+   "day": 3,
+   "topic": "security",
+   "front": "Rule 6(1)(c): what must logging achieve?",
+   "back": "Visibility on access to personal data through appropriate logs, monitoring and review, to detect unauthorised access, investigate it and remediate to prevent recurrence.",
+   "cite": [
+    "r6.1.c"
+   ]
+  },
+  {
+   "id": "c3-08",
+   "day": 3,
+   "topic": "security",
+   "front": "Rule 6(1)(d): what continuity measure is named?",
+   "back": "Reasonable measures for continued processing if confidentiality, integrity or availability is compromised, such as data backups.",
+   "cite": [
+    "r6.1.d"
+   ]
+  },
+  {
+   "id": "c3-09",
+   "day": 3,
+   "topic": "security",
+   "front": "Rule 6(1)(e): how long must logs and personal data be kept for security purposes?",
+   "back": "One year, unless another law requires otherwise, to detect, investigate and remediate unauthorised access and continue processing.",
+   "cite": [
+    "r6.1.e"
+   ]
+  },
+  {
+   "id": "c3-10",
+   "day": 3,
+   "topic": "security",
+   "front": "Does Rule 6 mandate a named security standard?",
+   "back": "No. It sets minimum safeguards \"at the minimum\"; no ISO or other certification is named.",
+   "cite": [
+    "r6.1"
+   ]
+  },
+  {
+   "id": "c3-11",
+   "day": 3,
+   "topic": "security",
+   "front": "Maximum penalty for failing to take reasonable security safeguards?",
+   "back": "₹250 crore (Schedule item 1, s. 8(5)).",
+   "cite": [
+    "asch.1",
+    "s8.5"
+   ]
+  },
+  {
+   "id": "c3-12",
+   "day": 3,
+   "topic": "security",
+   "front": "What do the CERT-In directions of April 2022 require on logs and reporting?",
+   "back": "Report specified cyber incidents to CERT-In within 6 hours; keep ICT system logs for a rolling 180 days within India.",
+   "cite": [
+    "ext:certin-2022"
+   ]
+  },
+  {
+   "id": "c3-13",
+   "day": 3,
+   "topic": "retention",
+   "front": "When must personal data be erased under s. 8(7)?",
+   "back": "On withdrawal of consent, or as soon as it is reasonable to assume the specified purpose is no longer served, whichever is earlier; unless retention is necessary for compliance with law. Processors must be made to erase too.",
+   "cite": [
+    "s8.7"
+   ]
+  },
+  {
+   "id": "c3-14",
+   "day": 3,
+   "topic": "retention",
+   "front": "What does Illustration II to s. 8(7) show?",
+   "back": "A bank must keep identity records for ten years after account closure, as law requires; it keeps them for that period because retention is necessary for compliance with law.",
+   "cite": [
+    "s8.7"
+   ]
+  },
+  {
+   "id": "c3-15",
+   "day": 3,
+   "topic": "retention",
+   "front": "Which Fiduciaries have a prescribed inactivity period, and how long?",
+   "back": "Third Schedule: e-commerce entities (≥2 crore users), online gaming intermediaries (≥50 lakh), social media intermediaries (≥2 crore). Three years from last approach or the Rules' commencement, whichever is latest.",
+   "cite": [
+    "rsch3",
+    "r8.1"
+   ]
+  },
+  {
+   "id": "c3-16",
+   "day": 3,
+   "topic": "retention",
+   "front": "What warning must precede Third Schedule erasure?",
+   "back": "At least 48 hours before the period ends, inform the Data Principal that the data will be erased unless she logs in, initiates contact or exercises her rights (Rule 8(2)).",
+   "cite": [
+    "r8.2"
+   ]
+  },
+  {
+   "id": "c3-17",
+   "day": 3,
+   "topic": "retention",
+   "front": "What is excluded from Third Schedule erasure?",
+   "back": "Enabling access to the user account, and to virtual tokens stored on the platform that can be used to get money, goods or services.",
+   "cite": [
+    "rsch3"
+   ]
+  },
+  {
+   "id": "c3-18",
+   "day": 3,
+   "topic": "retention",
+   "front": "What must every Fiduciary retain under Rule 8(3), and for how long?",
+   "back": "Personal data, associated traffic data and other logs of processing, for at least one year from the date of processing, for Seventh Schedule purposes; then erase unless another law requires more.",
+   "cite": [
+    "r8.3"
+   ]
+  },
+  {
+   "id": "c3-19",
+   "day": 3,
+   "topic": "retention",
+   "front": "Does deleting an account end the Rule 8(3) one-year retention?",
+   "back": "No. Illustration Case 1: retain order details, personal data and logs for at least one year \"even if X deletes her account\".",
+   "cite": [
+    "r8.3"
+   ]
+  },
+  {
+   "id": "c3-20",
+   "day": 3,
+   "topic": "retention",
+   "front": "When has a Data Principal \"not approached\" the Fiduciary (s. 8(11))?",
+   "back": "In any period during which she has not initiated contact for performance of the specified purpose, in person or by electronic or physical communication.",
+   "cite": [
+    "s8.11"
+   ]
+  },
+  {
+   "id": "c3-21",
+   "day": 3,
+   "topic": "grievance",
+   "front": "Rule 9: where must contact information be published?",
+   "back": "Prominently on the website or app, and in every response to a communication for exercising rights.",
+   "cite": [
+    "r9"
+   ]
+  },
+  {
+   "id": "c3-22",
+   "day": 3,
+   "topic": "grievance",
+   "front": "Who must appoint a DPO?",
+   "back": "Only Significant Data Fiduciaries (s. 10(2)(a)). Others publish the contact of a DPO if they have one, or another person who can answer questions (s. 8(9)).",
+   "cite": [
+    "s10.2",
+    "s8.9"
+   ]
+  }
+ ],
+ "drills": [
+  {
+   "id": "dr3-01",
+   "day": 3,
+   "topic": "fiduciary-duties",
+   "kind": "name",
+   "q": "Which provision makes the Fiduciary responsible \"irrespective of any agreement to the contrary\"?",
+   "options": [
+    {
+     "t": "s. 8(2)",
+     "why": "s. 8(2) is the valid-contract requirement."
+    },
+    {
+     "t": "s. 8(4)",
+     "why": "s. 8(4) is technical and organisational measures."
+    },
+    {
+     "t": "s. 8(1)",
+     "why": "Correct."
+    },
+    {
+     "t": "s. 8(5)",
+     "why": "s. 8(5) is security safeguards."
+    }
+   ],
+   "answer": 2,
+   "cite": [
+    "s8.1"
+   ]
+  },
+  {
+   "id": "dr3-02",
+   "day": 3,
+   "topic": "security",
+   "kind": "name",
+   "q": "Which rule lists the minimum reasonable security safeguards?",
+   "options": [
+    {
+     "t": "Rule 6",
+     "why": "Correct."
+    },
+    {
+     "t": "Rule 7",
+     "why": "Rule 7 is breach intimation."
+    },
+    {
+     "t": "Rule 13",
+     "why": "Rule 13 is SDF duties."
+    },
+    {
+     "t": "Rule 8",
+     "why": "Rule 8 is retention and erasure."
+    }
+   ],
+   "answer": 0,
+   "cite": [
+    "r6"
+   ]
+  },
+  {
+   "id": "dr3-03",
+   "day": 3,
+   "topic": "retention",
+   "kind": "name",
+   "q": "Which provision sets the 48-hour warning before inactivity erasure?",
+   "options": [
+    {
+     "t": "Rule 8(3)",
+     "why": "Rule 8(3) is the one-year retention."
+    },
+    {
+     "t": "s. 8(8)",
+     "why": "s. 8(8) is the deeming provision."
+    },
+    {
+     "t": "Rule 14(3)",
+     "why": "Rule 14(3) is the grievance period."
+    },
+    {
+     "t": "Rule 8(2)",
+     "why": "Correct."
+    }
+   ],
+   "answer": 3,
+   "cite": [
+    "r8.2"
+   ]
+  },
+  {
+   "id": "dr3-04",
+   "day": 3,
+   "topic": "fiduciary-duties",
+   "kind": "name",
+   "q": "Which provision requires completeness, accuracy and consistency of data used for decisions?",
+   "options": [
+    {
+     "t": "s. 12(2)",
+     "why": "s. 12(2) is the individual's right to correction."
+    },
+    {
+     "t": "s. 8(3)",
+     "why": "Correct."
+    },
+    {
+     "t": "s. 8(4)",
+     "why": "s. 8(4) is technical and organisational measures."
+    },
+    {
+     "t": "Rule 6(1)(g)",
+     "why": "Rule 6(1)(g) is measures for security safeguards."
+    }
+   ],
+   "answer": 1,
+   "cite": [
+    "s8.3"
+   ]
+  },
+  {
+   "id": "dr3-05",
+   "day": 3,
+   "topic": "grievance",
+   "kind": "name",
+   "q": "Which rule requires contact details in every response to a rights request?",
+   "options": [
+    {
+     "t": "Rule 9",
+     "why": "Correct."
+    },
+    {
+     "t": "Rule 3",
+     "why": "Rule 3 is notice."
+    },
+    {
+     "t": "Rule 14(1)",
+     "why": "Rule 14(1) is publishing how to make requests."
+    },
+    {
+     "t": "Rule 7(1)(e)",
+     "why": "Rule 7(1)(e) is contact in breach notices."
+    }
+   ],
+   "answer": 0,
+   "cite": [
+    "r9"
+   ]
+  },
+  {
+   "id": "dr3-06",
+   "day": 3,
+   "topic": "security",
+   "kind": "tf",
+   "q": "Meeting every item in Rule 6(1) is a complete defence to a finding of unreasonable safeguards.",
+   "answer": false,
+   "explain": "Rule 6 safeguards are the minimum (\"shall include, at the minimum\"). Reasonableness is still assessed against the risk.",
+   "cite": [
+    "r6.1"
+   ]
+  },
+  {
+   "id": "dr3-07",
+   "day": 3,
+   "topic": "retention",
+   "kind": "tf",
+   "q": "Banks are covered by the three-year inactivity erasure rule in the Third Schedule.",
+   "answer": false,
+   "explain": "The Third Schedule covers only large e-commerce entities, online gaming intermediaries and social media intermediaries.",
+   "cite": [
+    "rsch3"
+   ]
+  },
+  {
+   "id": "dr3-08",
+   "day": 3,
+   "topic": "retention",
+   "kind": "tf",
+   "q": "Rule 8(3) applies to every Data Fiduciary, not only Third Schedule classes.",
+   "answer": true,
+   "explain": "Rule 8(3) says \"a Data Fiduciary\" and applies \"without prejudice to\" Rule 8(1) and (2).",
+   "cite": [
+    "r8.3"
+   ]
+  },
+  {
+   "id": "dr3-09",
+   "day": 3,
+   "topic": "fiduciary-duties",
+   "kind": "tf",
+   "q": "The accuracy duty in s. 8(3) applies to all personal data a Fiduciary holds.",
+   "answer": false,
+   "explain": "It applies where data is likely to be used for a decision affecting the Data Principal or disclosed to another Fiduciary.",
+   "cite": [
+    "s8.3"
+   ]
+  },
+  {
+   "id": "dr3-10",
+   "day": 3,
+   "topic": "retention",
+   "kind": "tf",
+   "q": "On erasure, a Fiduciary must also cause its Processor to erase data it provided.",
+   "answer": true,
+   "explain": "s. 8(7)(b).",
+   "cite": [
+    "s8.7"
+   ]
+  },
+  {
+   "id": "dr3-11",
+   "day": 3,
+   "topic": "security",
+   "kind": "error",
+   "q": "Find the error: \"Rule 6 requires logs to be kept for 180 days in India; after that they must be deleted.\"",
+   "options": [
+    {
+     "t": "Rule 6(1)(e) requires one year; 180 days in India is CERT-In's rule.",
+     "why": "Correct."
+    },
+    {
+     "t": "Rule 6 requires logs for ten years.",
+     "why": "No such period."
+    },
+    {
+     "t": "Logs are outside the Act because they are not personal data.",
+     "why": "Logs often contain personal data; Rule 6 and 8(3) cover them."
+    },
+    {
+     "t": "Rule 6 applies only to SDFs.",
+     "why": "It applies to every Fiduciary."
+    }
+   ],
+   "answer": 0,
+   "cite": [
+    "r6.1.e",
+    "ext:certin-2022"
+   ]
+  },
+  {
+   "id": "dr3-12",
+   "day": 3,
+   "topic": "retention",
+   "kind": "error",
+   "q": "Find the error: \"When a customer deletes her account, the Fiduciary must erase all her data within a reasonable time.\"",
+   "options": [
+    {
+     "t": "The period is fixed at 72 hours from the account deletion.",
+     "why": "No such period applies."
+    },
+    {
+     "t": "Erasure needs the Board's prior approval in each case.",
+     "why": "No approval is needed."
+    },
+    {
+     "t": "The duty to erase applies only to Significant Data Fiduciaries.",
+     "why": "It applies to all Fiduciaries."
+    },
+    {
+     "t": "Rule 8(3) requires keeping data and logs for a year; other laws may need more.",
+     "why": "Correct."
+    }
+   ],
+   "answer": 3,
+   "cite": [
+    "r8.3",
+    "s8.7"
+   ]
+  },
+  {
+   "id": "dr3-13",
+   "day": 3,
+   "topic": "fiduciary-duties",
+   "kind": "error",
+   "q": "Find the error: \"Under DPDP, a cloud provider hosting a bank's data is directly liable to the Board for security failures, so the bank's exposure is limited.\"",
+   "options": [
+    {
+     "t": "Cloud providers are exempt from the Act under s. 17 as infrastructure.",
+     "why": "No such exemption."
+    },
+    {
+     "t": "The Act places duties on the Fiduciary; the bank remains responsible (s. 8(1), 8(5)).",
+     "why": "Correct."
+    },
+    {
+     "t": "Banks are regulated only by the RBI, so DPDP does not apply to them.",
+     "why": "s. 38(1): the Act applies in addition."
+    },
+    {
+     "t": "Cloud providers must register as SDFs and carry their own liability.",
+     "why": "No such rule."
+    }
+   ],
+   "answer": 1,
+   "cite": [
+    "s8.1",
+    "s8.5"
+   ]
+  },
+  {
+   "id": "dr3-14",
+   "day": 3,
+   "topic": "retention",
+   "kind": "error",
+   "q": "Find the error: \"A social media platform with 1.5 crore users must erase inactive users' data after three years.\"",
+   "options": [
+    {
+     "t": "The period is five years.",
+     "why": "It is three years."
+    },
+    {
+     "t": "Social media is not covered.",
+     "why": "Item 3 covers social media intermediaries."
+    },
+    {
+     "t": "The threshold is at least 2 crore registered users in India.",
+     "why": "Correct."
+    },
+    {
+     "t": "Erasure starts immediately, with no warning.",
+     "why": "Rule 8(2) requires 48 hours' warning."
+    }
+   ],
+   "answer": 2,
+   "cite": [
+    "rsch3"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "q3-01",
+   "set": "q-d3",
+   "day": 3,
+   "topic": "fiduciary-duties",
+   "applied": true,
+   "q": "An NBFC's collection agency misuses borrowers' contact lists. The NBFC says the agency is an independent contractor. Under DPDP, what is the NBFC's position?",
+   "options": [
+    {
+     "t": "Not responsible, because the agency acted outside the contract.",
+     "why": "s. 8(1) covers processing on its behalf, regardless of contract terms."
+    },
+    {
+     "t": "Responsible as Fiduciary for processing on its behalf; contract terms do not change that.",
+     "why": "Correct: s. 8(1)."
+    },
+    {
+     "t": "Responsible only if the agency is registered as a Consent Manager.",
+     "why": "Unrelated."
+    },
+    {
+     "t": "Responsible only after the borrowers sue in a civil court.",
+     "why": "s. 39 bars civil courts on Board matters."
+    }
+   ],
+   "answer": 1,
+   "cite": [
+    "s8.1"
+   ]
+  },
+  {
+   "id": "q3-02",
+   "set": "q-d3",
+   "day": 3,
+   "topic": "security",
+   "applied": true,
+   "q": "A broker stores client PAN and bank details in plain text in a shared drive accessible to all staff. Which Rule 6 safeguards are most clearly missing?",
+   "options": [
+    {
+     "t": "Backups and continuity measures under Rule 6(1)(d).",
+     "why": "Not the most obvious gap here."
+    },
+    {
+     "t": "Security terms in processor contracts under Rule 6(1)(f).",
+     "why": "No processor is involved."
+    },
+    {
+     "t": "Data security measures such as encryption or masking, and access control.",
+     "why": "Correct: Rule 6(1)(a) and (b)."
+    },
+    {
+     "t": "One-year log retention under Rule 6(1)(e).",
+     "why": "Possibly, but the plain-text, open-access gaps are clearer."
+    }
+   ],
+   "answer": 2,
+   "cite": [
+    "r6.1.a",
+    "r6.1.b"
+   ]
+  },
+  {
+   "id": "q3-03",
+   "set": "q-d3",
+   "day": 3,
+   "topic": "retention",
+   "applied": true,
+   "q": "A life insurer's policy lapsed four years ago. No law requires the data to be kept further. The customer has not been in touch. What applies?",
+   "options": [
+    {
+     "t": "Keep it: insurers are deemed to need data for ten years.",
+     "why": "No such deeming applies."
+    },
+    {
+     "t": "Keep it until the customer asks for erasure.",
+     "why": "s. 8(7) requires erasure once the purpose is no longer served."
+    },
+    {
+     "t": "Erase after the Third Schedule three-year period, with 48 hours' warning.",
+     "why": "Insurers are not a Third Schedule class."
+    },
+    {
+     "t": "Erase it, as the purpose is no longer served, subject to the Rule 8(3) one-year set.",
+     "why": "Correct: s. 8(7) with Rule 8(3)."
+    }
+   ],
+   "answer": 3,
+   "cite": [
+    "s8.7",
+    "r8.3"
+   ]
+  },
+  {
+   "id": "q3-04",
+   "set": "q-d3",
+   "day": 3,
+   "topic": "retention",
+   "applied": false,
+   "q": "What is the purpose of the Rule 8(3) one-year retention?",
+   "options": [
+    {
+     "t": "The Seventh Schedule purposes, such as lawful State requests and SDF assessment.",
+     "why": "Correct."
+    },
+    {
+     "t": "Allowing the Fiduciary to re-market to former customers.",
+     "why": "Not a permitted purpose."
+    },
+    {
+     "t": "Allowing customers to restore deleted accounts.",
+     "why": "Not the stated purpose."
+    },
+    {
+     "t": "Meeting the Board's annual audit cycle.",
+     "why": "No such cycle."
+    }
+   ],
+   "answer": 0,
+   "cite": [
+    "r8.3",
+    "rsch7"
+   ]
+  },
+  {
+   "id": "q3-05",
+   "set": "q-d3",
+   "day": 3,
+   "topic": "fiduciary-duties",
+   "applied": true,
+   "q": "A bank shares a customer's default status with a credit bureau, but the record is wrong. Which duty did the bank breach most directly?",
+   "options": [
+    {
+     "t": "s. 8(5), because inaccurate records show unreasonable security safeguards.",
+     "why": "No security failure is described."
+    },
+    {
+     "t": "s. 8(3), completeness, accuracy and consistency of data disclosed to another Fiduciary.",
+     "why": "Correct."
+    },
+    {
+     "t": "s. 6(1), because the customer did not consent to bureau reporting.",
+     "why": "The issue is accuracy."
+    },
+    {
+     "t": "s. 8(9), because the bank did not publish a contact for questions.",
+     "why": "Unrelated."
+    }
+   ],
+   "answer": 1,
+   "cite": [
+    "s8.3"
+   ]
+  },
+  {
+   "id": "q3-06",
+   "set": "q-d3",
+   "day": 3,
+   "topic": "fiduciary-duties",
+   "applied": true,
+   "q": "A fintech uses a payments processor without a written contract, relying on online terms the processor published. What is the main DPDP risk?",
+   "options": [
+    {
+     "t": "None, if the processor holds ISO 27001 certification for its platform.",
+     "why": "Certification does not replace s. 8(2)."
+    },
+    {
+     "t": "The processor automatically becomes a Fiduciary for the fintech's data.",
+     "why": "Role depends on purpose and means."
+    },
+    {
+     "t": "Online terms may not be a valid contract with the required security provision (s. 8(2), Rule 6(1)(f)).",
+     "why": "Correct."
+    },
+    {
+     "t": "The fintech must first register the processor with the Board.",
+     "why": "No registration is required."
+    }
+   ],
+   "answer": 2,
+   "cite": [
+    "s8.2",
+    "r6.1.f"
+   ]
+  },
+  {
+   "id": "q3-07",
+   "set": "q-d3",
+   "day": 3,
+   "topic": "security",
+   "applied": false,
+   "q": "Which statement about penalty exposure under s. 8 is correct?",
+   "options": [
+    {
+     "t": "All s. 8 failures carry the same maximum of ₹250 crore per instance.",
+     "why": "Only s. 8(5) maps to item 1."
+    },
+    {
+     "t": "s. 8 failures lead only to Board directions, never to monetary penalties.",
+     "why": "Penalties apply under s. 33."
+    },
+    {
+     "t": "Penalties are set as a percentage of the Fiduciary's annual turnover.",
+     "why": "Fixed maximums apply."
+    },
+    {
+     "t": "Security safeguards up to ₹250 crore; breach intimation ₹200 crore; others ₹50 crore.",
+     "why": "Correct."
+    }
+   ],
+   "answer": 3,
+   "cite": [
+    "asch.1",
+    "asch.2",
+    "asch.7"
+   ]
+  },
+  {
+   "id": "q3-08",
+   "set": "q-d3",
+   "day": 3,
+   "topic": "retention",
+   "applied": true,
+   "q": "An e-commerce platform with 3 crore users plans to erase inactive accounts after three years, without notice. What is missing?",
+   "options": [
+    {
+     "t": "The 48-hour warning to the user before erasure.",
+     "why": "Correct: Rule 8(2)."
+    },
+    {
+     "t": "The Board's approval for erasure.",
+     "why": "Not required."
+    },
+    {
+     "t": "A five-year inactivity period.",
+     "why": "Three years is correct."
+    },
+    {
+     "t": "Nothing: erasure without notice is allowed.",
+     "why": "Rule 8(2) requires notice."
+    }
+   ],
+   "answer": 0,
+   "cite": [
+    "r8.2",
+    "rsch3"
+   ]
+  },
+  {
+   "id": "q3-09",
+   "set": "q-d3",
+   "day": 3,
+   "topic": "grievance",
+   "applied": true,
+   "q": "A bank's rights-response emails are signed \"Customer Care\" with no other details. Which requirement is missed?",
+   "options": [
+    {
+     "t": "Rule 3, because each response is a notice that must itemise data.",
+     "why": "Rule 3 applies to consent notices."
+    },
+    {
+     "t": "Rule 9, contact information in every response to a rights communication.",
+     "why": "Correct."
+    },
+    {
+     "t": "s. 10(2)(a), because every bank must appoint and name a DPO.",
+     "why": "Only for SDFs."
+    },
+    {
+     "t": "Rule 7(1)(e), because every response must give a breach contact.",
+     "why": "These are rights responses, not breach notices."
+    }
+   ],
+   "answer": 1,
+   "cite": [
+    "r9"
+   ]
+  },
+  {
+   "id": "q3-10",
+   "set": "q-d3",
+   "day": 3,
+   "topic": "security",
+   "applied": true,
+   "q": "A bank keeps application logs with customer identifiers for 180 days in India and then deletes them. Under DPDP, what is the issue?",
+   "options": [
+    {
+     "t": "None: 180 days in India satisfies both CERT-In and DPDP.",
+     "why": "DPDP requires one year."
+    },
+    {
+     "t": "Logs must be kept for ten years under the DPDP Rules.",
+     "why": "No such period in DPDP."
+    },
+    {
+     "t": "Logs with personal data must be kept for at least one year (Rule 6(1)(e), Rule 8(3)).",
+     "why": "Correct."
+    },
+    {
+     "t": "Logs must be stored outside India for resilience purposes.",
+     "why": "CERT-In requires logs within India."
+    }
+   ],
+   "answer": 2,
+   "cite": [
+    "r6.1.e",
+    "r8.3",
+    "ext:certin-2022"
+   ]
+  }
+ ],
+ "scenarios": [
+  {
+   "id": "sc-d3-1",
+   "day": 3,
+   "sector": "Insurer",
+   "minutes": 10,
+   "title": "The insurer's cloud vendor and deletion requests",
+   "situation": "**Fictional.** Navika General Insurance (fictional) hosts its claims system with a cloud provider under the provider's standard online terms. After a marketing campaign, 40,000 customers ask to \"delete my data\". The operations head proposes to delete all records within a week to \"show compliance\". The CISO points out that claims logs are kept for only 90 days.",
+   "ask": "Advise the COO on the vendor contract, the deletion requests and log retention.",
+   "model": "- **Vendor contract:** s. 8(2) allows Processors only under a valid contract, and Rule 6(1)(f) requires security provisions. Standard online terms may not be enough; negotiate a DPDP addendum (instructions, security, breach notice, erasure, audit). The insurer stays responsible under s. 8(1) and s. 8(5).\n- **Deletion requests:** erasure under s. 12(3) and s. 8(7) is subject to retention necessary for the specified purpose or legal compliance. Open policies and claims need the data; insurance law sets retention periods; Rule 8(3) requires one year of personal data and logs. Deleting everything in a week would break law and claims.\n- **Do instead:** stop marketing use at once (withdrawal under s. 6(6)); erase what is not needed; place the rest in restricted retention with documented legal bases; reply with the Rule 9 contact details and an explanation.\n- **Logs:** 90 days is short of the one-year minimum in Rule 6(1)(e) and Rule 8(3), and of CERT-In's 180 days in India.\n- **Uncertainty:** \"Reasonable time\" for erasure is undefined; the overlap of Rule 6(1)(e) and Rule 8(3) is not explained.\n- **Timing:** these duties apply from 13 May 2027; fix the contract and logs now.",
+   "cite": [
+    "s8.2",
+    "r6.1.f",
+    "s8.1",
+    "s12.3",
+    "s8.7",
+    "r8.3",
+    "r6.1.e",
+    "r9",
+    "ext:certin-2022"
+   ],
+   "checklist": {
+    "issue": "Contract gap, over-deletion and short log retention.",
+    "clause": "s. 8(2), Rule 6(1)(f), s. 8(7), s. 12(3), Rule 8(3), Rule 6(1)(e).",
+    "uncertainty": "Reasonable time; Rule 6/8 overlap.",
+    "action": "Addendum, restricted retention, replies with Rule 9 contact, extend logs.",
+    "business": "Shows why fast deletion would hurt claims and compliance."
+   }
+  },
+  {
+   "id": "sc-d3-2",
+   "day": 3,
+   "sector": "Broker",
+   "minutes": 12,
+   "title": "The broker's credit-scoring data",
+   "situation": "**Fictional.** Indus Wealth Securities (fictional) offers margin trading. It builds an internal risk score from clients' trading history and bank statements, and shares a \"high-risk\" flag with a partner NBFC for loan offers. A client complains that she was refused margin because of an outdated bank statement from three years ago.",
+   "ask": "Assess the broker's obligations and what it must fix.",
+   "model": "- **Accuracy:** the score is used to make a decision affecting her (margin refusal) and the flag is disclosed to another Fiduciary (the NBFC). s. 8(3) requires completeness, accuracy and consistency. A three-year-old statement used for a current decision is a likely breach.\n- **Sharing:** sharing a risk flag with the NBFC for loan offers is a new purpose; it needs a ground, most likely specific consent with a Rule 3 notice (s. 6(1)). s. 7(a) will not stretch to it.\n- **Correction:** she can ask for correction and updating under s. 12(2) if the data was processed on consent or s. 7(a). The broker must correct, and should tell the NBFC.\n- **Retention:** old bank statements no longer needed for the purpose should be erased, subject to legal retention (s. 8(7)).\n- **Uncertainty:** the Act sets no accuracy standard and no test of \"affects\"; securities-market rules on client data may add requirements not covered here.\n- **Actions:** set data freshness rules for the score; review the NBFC sharing basis; build correction propagation to recipients; handle her grievance within the published period (Rule 14(3)).",
+   "cite": [
+    "s8.3",
+    "s6.1",
+    "r3",
+    "s12.2",
+    "s8.7",
+    "r14.3"
+   ],
+   "checklist": {
+    "issue": "Stale data in a decision, and sharing without a clear ground.",
+    "clause": "s. 8(3), s. 6(1), s. 12(2), s. 8(7).",
+    "uncertainty": "No accuracy standard; sector rules.",
+    "action": "Freshness rules, consent for sharing, correction propagation, grievance.",
+    "business": "Connects data quality to client fairness and regulatory exposure."
+   }
+  },
+  {
+   "id": "sc-d3-3",
+   "day": 3,
+   "sector": "Technology",
+   "minutes": 12,
+   "title": "The gaming platform's dormant users",
+   "situation": "**Fictional.** PlayArena (fictional), an online gaming intermediary with 80 lakh registered users in India, holds wallet balances for users. Product wants to keep all dormant accounts forever \"in case they come back\". Legal wants to delete accounts inactive for three years, including wallets.",
+   "ask": "Advise on what the Rules require.",
+   "model": "- **Third Schedule applies:** online gaming intermediaries with at least 50 lakh users are item 2. Erase data after three years from the last approach or the Rules' commencement, whichever is latest, unless law requires retention (Rule 8(1)).\n- **Exclusions:** data needed to let the user access her account, and virtual tokens stored on the platform usable for money, goods or services, are excluded. Wallet balances must not be wiped; keep what is needed to honour them.\n- **Warning:** at least 48 hours before erasure, tell the user it will happen unless she logs in or makes contact (Rule 8(2)).\n- **One-year rule:** the Rule 8(3) set still applies.\n- **Product's position fails:** keeping all data forever breaches s. 8(7) and Rule 8(1).\n- **Uncertainty:** which commencement date starts the three years (13 November 2025 or 13 May 2027) is ambiguous; the earliest practical erasure duty arises after 13 May 2027 either way.\n- **Actions:** build an inactivity clock, warning flow, account-access and wallet carve-outs, and erasure including at Processors.",
+   "cite": [
+    "rsch3",
+    "r8.1",
+    "r8.2",
+    "r8.3",
+    "s8.7"
+   ],
+   "checklist": {
+    "issue": "Third Schedule applies; wallets excluded; warning needed.",
+    "clause": "Rule 8(1), (2), (3), Third Schedule, s. 8(7).",
+    "uncertainty": "Commencement date ambiguity.",
+    "action": "Inactivity clock, warning, carve-outs, erasure at processors.",
+    "business": "Balances user re-engagement with legal erasure."
+   }
+  }
+ ],
+ "boardroom": [
+  {
+   "id": "br-15",
+   "day": 3,
+   "role": "CFO",
+   "q": "Our vendor contracts have strong indemnities. Doesn't that cover our DPDP risk?",
+   "model": "No. The law makes us responsible for vendors' processing whatever the contract says. Indemnities may let us recover costs, but the Board penalises us, and many vendors cannot pay a ₹250 crore claim. We need security terms, audit rights and breach notice clauses, not just indemnities.",
+   "followup": {
+    "q": "Should we insure it?",
+    "a": "Cyber insurance may cover response costs; whether regulatory penalties are insurable is uncertain and depends on the policy and public policy limits."
+   },
+   "cite": [
+    "s8.1",
+    "r6.1.f",
+    "asch.1"
+   ]
+  },
+  {
+   "id": "br-16",
+   "day": 3,
+   "role": "CISO",
+   "q": "Do we need ISO 27001 to comply with Rule 6?",
+   "model": "No standard is named. Rule 6 sets a minimum: encryption or masking, access control, logging and monitoring, backups, one-year log retention, vendor security terms and governance. ISO 27001 is a good way to evidence it, but we must map our controls to each Rule 6 item.",
+   "followup": {
+    "q": "What about log retention?",
+    "a": "One year for DPDP processing logs and the personal data in them; CERT-In separately requires 180 days of ICT logs in India."
+   },
+   "cite": [
+    "r6.1",
+    "ext:certin-2022"
+   ]
+  },
+  {
+   "id": "br-17",
+   "day": 3,
+   "role": "General Counsel",
+   "q": "A customer demands that we delete everything today. Must we?",
+   "model": "No. We stop using the data for the purposes she withdrew, and erase what we no longer need, but we keep what other laws require and the one-year set the Rules require. Our reply must explain this and give our contact details.",
+   "followup": {
+    "q": "Is there a deadline for erasure?",
+    "a": "The Act says within a reasonable time; set an internal standard you can defend."
+   },
+   "cite": [
+    "s8.7",
+    "r8.3",
+    "r9",
+    "s6.6"
+   ]
+  },
+  {
+   "id": "br-18",
+   "day": 3,
+   "role": "DPO",
+   "q": "Does the three-year inactivity rule apply to our bank?",
+   "model": "No. It applies only to large e-commerce, gaming and social media platforms. For us, we must judge when each purpose ends and erase then, subject to banking retention laws. Dormant accounts are governed by banking rules, and we document our reasoning.",
+   "followup": {
+    "q": "What evidence would the Board expect?",
+    "a": "A retention schedule naming the purpose, the end event, the legal period and its source for each data class, and proof that erasure runs."
+   },
+   "cite": [
+    "rsch3",
+    "s8.7"
+   ]
+  },
+  {
+   "id": "br-19",
+   "day": 3,
+   "role": "Independent Director",
+   "q": "Where is our biggest single penalty exposure?",
+   "model": "Security. Failing to take reasonable safeguards carries up to ₹250 crore per instance, the Act's highest. Next are breach reporting and children's data at ₹200 crore each. Our cyber programme and vendor controls are where board oversight should focus first.",
+   "followup": {
+    "q": "Is a breach automatically a penalty?",
+    "a": "No. The test is whether safeguards were reasonable; but every breach will prompt that question."
+   },
+   "cite": [
+    "asch.1",
+    "asch.2",
+    "asch.3",
+    "s8.5"
+   ]
+  }
+ ]
+}
