@@ -52,6 +52,7 @@ Before every commit: `python tools/check_content.py && python tools/leak_check.p
 - [x] pack.mjs: 23 checks
 - [x] leak check 0 hits; git history: 0 private terms, 0 private/deliverables paths ever committed
 ## Stage 7 — Final message
+- [x] Live site serves the final build; local test server stopped; final message delivered
 
 ## Leftover files to delete manually (deletion is blocked in this environment)
 - `private/extract/` (plain-text extracts of the 8 samples; git-ignored; used only by the leak check — delete once you no longer need the leak check against them)
