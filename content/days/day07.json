@@ -1,0 +1,68 @@
+{
+ "day": 7, "date": "2026-12-29", "theme": "Boardroom and law test", "status": "ready", "part": "A",
+ "summary": "Put the week together. Brief a board in 2, 5 and 15 minutes, answer hard CXO questions against the clock, work through mixed scenarios, and sit the 50-question law mock in three parts. The Go deeper path repairs your weakest topics. Three more mixed scenarios are under Practise, Scenarios.",
+ "core": ["d7-l1", "d7-mock1", "d7-mock2", "d7-mock3", "d7-br", "d7-sc1"],
+ "deeper": ["d7-rev", "d7-sc2", "d7-sc3", "d7-cards"],
+ "blocks": [
+  {
+   "id": "d7-l1", "type": "lesson", "title": "Board briefing in 2, 5 and 15 minutes", "minutes": 15, "topic": "boardroom",
+   "screens": [
+    {
+     "point": "Two minutes: what it is, when it bites, what it can cost, and what you need from the board.",
+     "body": [
+      {"tag": "Practice", "text": "**The 2-minute version.** (1) India's DPDP Act and Rules govern all digital personal data of our customers and staff. (2) Every duty, right and penalty starts on 13 May 2027. (3) The highest exposure is security failure, up to ₹250 crore per instance, then breach notice and children at ₹200 crore. (4) Our readiness today is [status]. (5) We need [decision: budget, owner, timeline]."},
+      {"tag": "Law", "text": "The dates and numbers behind it: Phase 3 commencement on 13 May 2027 (Rule 1(4) and G.S.R. 843(E)); Schedule items 1–3.", "cite": ["r1.4", "asch.1", "asch.2", "asch.3"]}
+     ],
+     "clause": ["asch"],
+     "client": "A board remembers three numbers. Choose them deliberately: 13 May 2027, ₹250 crore, and the one readiness figure you want them to act on.",
+     "check": {"q": "Which item belongs in a 2-minute board briefing on DPDP?", "options": [
+      {"t": "The text of each Rule 6 safeguard, read in full to the board.", "why": "Too much detail for two minutes."},
+      {"t": "The commencement date, top exposure and the decision needed.", "why": "Correct."},
+      {"t": "A comparison of every GDPR article with the DPDP Act.", "why": "Not for two minutes."},
+      {"t": "The history of the 2018, 2019 and 2022 draft bills.", "why": "Background, not a board ask."}
+     ], "answer": 1}
+    },
+    {
+     "point": "Five minutes: add the six obligation areas and the three things that will hurt first.",
+     "body": [
+      {"tag": "Practice", "text": "**The 5-minute version** adds: the obligation map (notice and consent; legitimate uses; security; breach; retention and erasure; rights and grievances; plus children and vendors), and the three issues most likely to hurt first: breach reporting with no threshold, consent quality in digital journeys, and vendor contracts."},
+      {"tag": "Law", "text": "The anchors: s. 4–7 (grounds, notice, consent, legitimate uses); s. 8(5) and Rule 6 (security); s. 8(6) and Rule 7 (breach); s. 8(7) and Rule 8 (retention); ss. 11–13 and Rule 14 (rights, grievances); s. 9 and Rule 10 (children); s. 8(1)–(2) (processors).", "cite": ["s4", "s8.5", "s8.6", "s8.7", "s11", "s9.1", "s8.1"]}
+     ],
+     "clause": ["s8"],
+     "client": "Always give the board a short list of what will go wrong first. It turns a compliance update into a risk discussion they can steer.",
+     "check": {"q": "Which three issues are most likely to hurt a Financial Services client first under DPDP?", "options": [
+      {"t": "Data portability, objection rights and automated decisions.", "why": "These rights do not exist under DPDP."},
+      {"t": "Adequacy decisions, SCCs and transfer impact assessments.", "why": "DPDP uses a negative list for transfers."},
+      {"t": "Breach reporting, consent quality and vendor contracts.", "why": "Correct."},
+      {"t": "DPO registration, annual Board filings and licence fees.", "why": "These are not DPDP requirements."}
+     ], "answer": 2}
+    },
+    {
+     "point": "Fifteen minutes: a structured paper with timeline, map, exposure, gaps, roadmap, governance and decisions.",
+     "body": [
+      {"tag": "Practice", "text": "**The 15-minute version**, in eight parts: (1) context: why the Act exists and how it differs from GDPR; (2) timeline: 13 November 2025, 13 November 2026, 13 May 2027; (3) obligation map by business line; (4) exposure: Schedule heads, s. 33(2) factors, and the s. 37 blocking risk for repeat offenders; (5) readiness: top gaps with owners; (6) roadmap and budget to 12 May 2027; (7) governance: programme owner, DPO or privacy lead, committee oversight, metrics; (8) decisions needed today."},
+      {"tag": "Law", "text": "Useful references for the paper: s. 33(2) penalty factors; s. 37 blocking after two or more penalties; s. 10 if the client may be notified as an SDF.", "cite": ["s33.2", "s37.1", "s10.1"]}
+     ],
+     "clause": ["s33.2"],
+     "client": "End every board paper with explicit decisions and dates. A board that only notes a paper has not been briefed; it has been informed.",
+     "check": {"q": "What should a 15-minute board paper on DPDP end with?", "options": [
+      {"t": "The decisions needed from the board, with owners and dates.", "why": "Correct."},
+      {"t": "A full copy of the Act and Rules as an appendix.", "why": "Reference material, not the close."},
+      {"t": "A disclaimer that the law is uncertain.", "why": "Uncertainty belongs in the analysis, not as the close."},
+      {"t": "A list of every vendor contract reviewed.", "why": "Too detailed for a board close."}
+     ], "answer": 0}
+    }
+   ],
+   "cxo": {"text": "Here is the two-minute version. India's data protection law applies fully from 13 May 2027. Our biggest exposure is a security failure, up to ₹250 crore per instance, plus breach reporting with no seriousness threshold. We are partly ready; the gaps are consent, breach response and vendors. I need a programme owner and budget approved today.", "cite": ["r1.4", "asch.1", "s8.6"]}
+  },
+  {"id": "d7-mock1", "type": "test", "title": "Law mock, part 1 of 3", "minutes": 17, "ref": "mock-1"},
+  {"id": "d7-mock2", "type": "test", "title": "Law mock, part 2 of 3", "minutes": 17, "ref": "mock-2"},
+  {"id": "d7-mock3", "type": "test", "title": "Law mock, part 3 of 3", "minutes": 16, "ref": "mock-3"},
+  {"id": "d7-br", "type": "boardroom", "title": "Boardroom: eight hard questions", "minutes": 15, "refs": ["br-01", "br-03", "br-05", "br-07", "br-09", "br-12", "br-29", "br-35"]},
+  {"id": "d7-sc1", "type": "scenario", "title": "Mixed scenario: the merger that brings two privacy regimes", "minutes": 10, "ref": "sc-d7-1"},
+  {"id": "d7-rev", "type": "revision", "title": "Weak-area repair: your five weakest law topics", "minutes": 15, "limit": 12},
+  {"id": "d7-sc2", "type": "scenario", "title": "Mixed scenario: the super-app's launch", "minutes": 15, "ref": "sc-d7-2"},
+  {"id": "d7-sc3", "type": "scenario", "title": "Mixed scenario: the insurer's AI claims engine", "minutes": 15, "ref": "sc-d7-3"},
+  {"id": "d7-cards", "type": "cards", "title": "Due flashcards across all days", "minutes": 15, "filter": {"due": "1"}, "limit": 40}
+ ]
+}

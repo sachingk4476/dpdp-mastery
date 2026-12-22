@@ -1,0 +1,1521 @@
+{
+ "questions": [
+  {
+   "id": "m1-01",
+   "set": "mock1",
+   "day": 7,
+   "topic": "commencement",
+   "applied": true,
+   "q": "A client's board paper dated January 2027 says \"DPDP penalties can already be imposed for weak consent\". What correction do you make?",
+   "options": [
+    {
+     "t": "None: penalties have applied since November 2025.",
+     "why": "s. 33 is in Phase 3."
+    },
+    {
+     "t": "Penalties start on 13 May 2027, with s. 6 consent duties.",
+     "why": "Correct: G.S.R. 843(E)(c)."
+    },
+    {
+     "t": "Penalties started with Consent Managers in November 2026.",
+     "why": "Phase 2 covered only s. 6(9), s. 27(1)(d) and Rule 4."
+    },
+    {
+     "t": "Penalties need a separate notification not yet issued.",
+     "why": "s. 33 is notified for Phase 3; no further notification is needed."
+    }
+   ],
+   "answer": 1,
+   "cite": [
+    "s33",
+    "r1.4"
+   ]
+  },
+  {
+   "id": "m1-02",
+   "set": "mock1",
+   "day": 7,
+   "topic": "definitions",
+   "applied": true,
+   "q": "An NBFC's call-centre agent reads a borrower's file out of curiosity, with no business reason. Nothing is copied. How is this classified?",
+   "options": [
+    {
+     "t": "Not a breach, because no data was copied or left the NBFC.",
+     "why": "Unauthorised processing is enough under s. 2(u)."
+    },
+    {
+     "t": "Only an HR conduct issue, which falls outside the Act.",
+     "why": "The Fiduciary answers for unauthorised processing by its people."
+    },
+    {
+     "t": "A breach: unauthorised processing compromising confidentiality.",
+     "why": "Correct: s. 2(u)."
+    },
+    {
+     "t": "A breach only if the borrower can show actual harm.",
+     "why": "No harm test exists."
+    }
+   ],
+   "answer": 2,
+   "cite": [
+    "s2.u"
+   ]
+  },
+  {
+   "id": "m1-03",
+   "set": "mock1",
+   "day": 7,
+   "topic": "scope",
+   "applied": false,
+   "q": "Which processing falls outside the Act under s. 3?",
+   "options": [
+    {
+     "t": "A family keeping relatives' birthdays in a phone contact list.",
+     "why": "Correct: personal or domestic purpose, s. 3(c)(i)."
+    },
+    {
+     "t": "A bank's paper forms after they are scanned.",
+     "why": "Digitised later: in scope under s. 3(a)(ii)."
+    },
+    {
+     "t": "A foreign app offering loans to people in India.",
+     "why": "In scope under s. 3(b)."
+    },
+    {
+     "t": "Customer data published by a hacker after a leak.",
+     "why": "Not made public by the Data Principal or under a legal duty."
+    }
+   ],
+   "answer": 0,
+   "cite": [
+    "s3"
+   ]
+  },
+  {
+   "id": "m1-04",
+   "set": "mock1",
+   "day": 7,
+   "topic": "definitions",
+   "applied": true,
+   "q": "A fintech's contract calls its KYC vendor a \"processor\", but the vendor reuses KYC data to sell identity-verification scores to other lenders. What is the vendor for that reuse?",
+   "options": [
+    {
+     "t": "A Processor, because the contract says so.",
+     "why": "Role follows purpose and means, not labels."
+    },
+    {
+     "t": "A Consent Manager, because it handles identity data.",
+     "why": "Consent Managers must be registered with the Board."
+    },
+    {
+     "t": "Outside the Act, because the data came from a business.",
+     "why": "The data is about individuals."
+    },
+    {
+     "t": "A Data Fiduciary, because it decides that purpose and means.",
+     "why": "Correct: s. 2(i)."
+    }
+   ],
+   "answer": 3,
+   "cite": [
+    "s2.i",
+    "s2.k"
+   ]
+  },
+  {
+   "id": "m1-05",
+   "set": "mock1",
+   "day": 7,
+   "topic": "notice",
+   "applied": true,
+   "q": "A bank's notice lists data as \"identity, contact and financial information\". Which Rule 3 requirement does this most clearly miss?",
+   "options": [
+    {
+     "t": "Being understandable independently of other information.",
+     "why": "Possibly, but the clearest gap is itemisation."
+    },
+    {
+     "t": "An itemised description of the personal data.",
+     "why": "Correct: Rule 3(b)(i)."
+    },
+    {
+     "t": "A statement of retention periods.",
+     "why": "Not required by Rule 3."
+    },
+    {
+     "t": "The identity of every Data Processor.",
+     "why": "Not required by Rule 3."
+    }
+   ],
+   "answer": 1,
+   "cite": [
+    "r3"
+   ]
+  },
+  {
+   "id": "m1-06",
+   "set": "mock1",
+   "day": 7,
+   "topic": "consent",
+   "applied": true,
+   "q": "A health insurer's app requires location access \"for a better experience\" before issuing a policy. Location is not needed to underwrite or service it. What is the position?",
+   "options": [
+    {
+     "t": "Consent to location is not valid, as it is not necessary for the purpose.",
+     "why": "Correct: s. 6(1) and the telemedicine illustration."
+    },
+    {
+     "t": "Valid if the notice discloses location access.",
+     "why": "Disclosure does not make unnecessary data necessary."
+    },
+    {
+     "t": "Valid because tapping \"Allow\" is an affirmative action.",
+     "why": "Affirmative action is one condition, not all."
+    },
+    {
+     "t": "Invalid only for customers under 18.",
+     "why": "The necessity limit applies to everyone."
+    }
+   ],
+   "answer": 0,
+   "cite": [
+    "s6.1"
+   ]
+  },
+  {
+   "id": "m1-07",
+   "set": "mock1",
+   "day": 7,
+   "topic": "consent",
+   "applied": false,
+   "q": "Which statement about consent withdrawal is correct?",
+   "options": [
+    {
+     "t": "Withdrawal makes all earlier processing unlawful from the start.",
+     "why": "s. 6(4) proviso: earlier processing stays lawful."
+    },
+    {
+     "t": "Withdrawal takes effect only once the Board confirms it.",
+     "why": "No confirmation needed."
+    },
+    {
+     "t": "It must be as easy as consenting, and Processors must stop too.",
+     "why": "Correct: s. 6(4) and s. 6(6)."
+    },
+    {
+     "t": "Withdrawal applies only to marketing consents, not others.",
+     "why": "It applies to all consent-based processing."
+    }
+   ],
+   "answer": 2,
+   "cite": [
+    "s6.4",
+    "s6.6"
+   ]
+  },
+  {
+   "id": "m1-08",
+   "set": "mock1",
+   "day": 7,
+   "topic": "legitimate-uses",
+   "applied": true,
+   "q": "A hospital chain shares an unconscious patient's records with the ambulance team and treating doctors. Which ground fits best?",
+   "options": [
+    {
+     "t": "s. 7(a), voluntary provision.",
+     "why": "She did not provide the data herself."
+    },
+    {
+     "t": "s. 7(i), employment purposes.",
+     "why": "She is a patient, not an employee."
+    },
+    {
+     "t": "Consent, given later by her family.",
+     "why": "s. 7(f) covers it without consent."
+    },
+    {
+     "t": "s. 7(f), responding to a medical emergency.",
+     "why": "Correct."
+    }
+   ],
+   "answer": 3,
+   "cite": [
+    "s7"
+   ]
+  },
+  {
+   "id": "m1-09",
+   "set": "mock1",
+   "day": 7,
+   "topic": "consent-managers",
+   "applied": false,
+   "q": "Which is a condition of registration for a Consent Manager?",
+   "options": [
+    {
+     "t": "Net worth of at least ₹2 crore and incorporation in India.",
+     "why": "Correct: First Schedule Part A."
+    },
+    {
+     "t": "Registration with the RBI as an account aggregator.",
+     "why": "Not a condition under the Rules."
+    },
+    {
+     "t": "At least 1 crore registered users.",
+     "why": "No user threshold."
+    },
+    {
+     "t": "A foreign parent company with global certification.",
+     "why": "Must be a company incorporated in India."
+    }
+   ],
+   "answer": 0,
+   "cite": [
+    "rsch1.A"
+   ]
+  },
+  {
+   "id": "m1-10",
+   "set": "mock1",
+   "day": 7,
+   "topic": "fiduciary-duties",
+   "applied": true,
+   "q": "A broker's contract with its CRM vendor has no security terms. Which requirement is breached?",
+   "options": [
+    {
+     "t": "s. 8(3), accuracy of data used in decisions.",
+     "why": "Not about accuracy."
+    },
+    {
+     "t": "Rule 6(1)(f), security provision in processor contracts.",
+     "why": "Correct."
+    },
+    {
+     "t": "Rule 9, publishing contact details.",
+     "why": "Unrelated."
+    },
+    {
+     "t": "s. 16(1), transfer restrictions.",
+     "why": "Unrelated."
+    }
+   ],
+   "answer": 1,
+   "cite": [
+    "r6.1.f",
+    "s8.2"
+   ]
+  },
+  {
+   "id": "m1-11",
+   "set": "mock1",
+   "day": 7,
+   "topic": "security",
+   "applied": false,
+   "q": "Which is NOT one of the Rule 6(1) minimum safeguards?",
+   "options": [
+    {
+     "t": "Access control to the computer resources used for processing.",
+     "why": "Rule 6(1)(b)."
+    },
+    {
+     "t": "Backups and other measures for continued processing.",
+     "why": "Rule 6(1)(d)."
+    },
+    {
+     "t": "An annual penetration test by a CERT-In empanelled auditor.",
+     "why": "Correct: not named in Rule 6."
+    },
+    {
+     "t": "Masking, tokenisation or encryption of personal data.",
+     "why": "Rule 6(1)(a)."
+    }
+   ],
+   "answer": 2,
+   "cite": [
+    "r6.1"
+   ]
+  },
+  {
+   "id": "m1-12",
+   "set": "mock1",
+   "day": 7,
+   "topic": "retention",
+   "applied": true,
+   "q": "A customer closes her credit card and demands deletion the next day. No other law requires keeping the card data beyond what Rule 8(3) requires. What applies?",
+   "options": [
+    {
+     "t": "Delete everything immediately.",
+     "why": "Rule 8(3) requires one year of data and logs."
+    },
+    {
+     "t": "Keep everything for three years under the Third Schedule.",
+     "why": "Card issuers are not a Third Schedule class."
+    },
+    {
+     "t": "Keep everything for ten years as a bank record.",
+     "why": "Only what law requires may be kept."
+    },
+    {
+     "t": "Stop use; keep the one-year data and logs restricted; then erase.",
+     "why": "Correct: s. 8(7), Rule 8(3)."
+    }
+   ],
+   "answer": 3,
+   "cite": [
+    "s8.7",
+    "r8.3"
+   ]
+  },
+  {
+   "id": "m1-13",
+   "set": "mock1",
+   "day": 7,
+   "topic": "breach",
+   "applied": true,
+   "q": "An insurer's detailed breach report to the Board will not be ready in 72 hours because forensics are ongoing. What should it do?",
+   "options": [
+    {
+     "t": "Request a longer period from the Board in writing before the deadline.",
+     "why": "Correct: Rule 7(2)(b)."
+    },
+    {
+     "t": "Wait until forensics finish, then file.",
+     "why": "The deadline still applies unless extended."
+    },
+    {
+     "t": "File nothing; the first intimation is enough.",
+     "why": "The detailed report is mandatory."
+    },
+    {
+     "t": "Ask CERT-In to report to the Board instead.",
+     "why": "The Fiduciary must report."
+    }
+   ],
+   "answer": 0,
+   "cite": [
+    "r7.2"
+   ]
+  },
+  {
+   "id": "m1-14",
+   "set": "mock1",
+   "day": 7,
+   "topic": "breach",
+   "applied": false,
+   "q": "What must a Rule 7(2)(b) report to the Board include?",
+   "options": [
+    {
+     "t": "Proposed penalty amount and mitigation credit.",
+     "why": "Not required."
+    },
+    {
+     "t": "A copy of each affected customer's data.",
+     "why": "Not required."
+    },
+    {
+     "t": "A report on the intimations given to affected Data Principals.",
+     "why": "Correct: Rule 7(2)(b)(vi)."
+    },
+    {
+     "t": "The insurer's audited financial statements.",
+     "why": "Not required."
+    }
+   ],
+   "answer": 2,
+   "cite": [
+    "r7.2"
+   ]
+  },
+  {
+   "id": "m1-15",
+   "set": "mock1",
+   "day": 7,
+   "topic": "board",
+   "applied": true,
+   "q": "A customer complains to the Board that her bank ignored her erasure request. She never used the bank's grievance channel. What is the Board likely to do?",
+   "options": [
+    {
+     "t": "Impose a penalty immediately.",
+     "why": "s. 13(3) requires exhausting the grievance route first."
+    },
+    {
+     "t": "Require her to exhaust the bank's grievance route first.",
+     "why": "Correct: s. 13(3)."
+    },
+    {
+     "t": "Refer the matter to the civil court.",
+     "why": "s. 39 bars civil courts."
+    },
+    {
+     "t": "Transfer the complaint to the RBI.",
+     "why": "The Board handles DPDP complaints."
+    }
+   ],
+   "answer": 1,
+   "cite": [
+    "s13.3"
+   ]
+  },
+  {
+   "id": "m1-16",
+   "set": "mock1",
+   "day": 7,
+   "topic": "penalties",
+   "applied": true,
+   "q": "Two banks suffer similar breaches. Bank A contains it in hours and notifies everyone the same day; Bank B takes two weeks. Which s. 33(2) factor most directly favours Bank A?",
+   "options": [
+    {
+     "t": "(c) repetitive nature of the breach.",
+     "why": "Not the distinguishing fact."
+    },
+    {
+     "t": "(g) likely impact of the penalty on the person.",
+     "why": "Not the distinguishing fact."
+    },
+    {
+     "t": "(d) gain realised or loss avoided.",
+     "why": "Not the distinguishing fact."
+    },
+    {
+     "t": "(e) mitigation and its timeliness and effectiveness.",
+     "why": "Correct."
+    }
+   ],
+   "answer": 3,
+   "cite": [
+    "s33.2"
+   ]
+  },
+  {
+   "id": "m1-17",
+   "set": "mock1",
+   "day": 7,
+   "topic": "rights",
+   "applied": false,
+   "q": "Which right does the Act give a Data Principal?",
+   "options": [
+    {
+     "t": "To nominate an individual to exercise her rights on death or incapacity.",
+     "why": "Correct: s. 14."
+    },
+    {
+     "t": "To object to automated decision-making.",
+     "why": "Not in the Act."
+    },
+    {
+     "t": "To compensation from the Fiduciary for a breach.",
+     "why": "Not in the Act."
+    },
+    {
+     "t": "To port her data to a competitor.",
+     "why": "Not in the Act."
+    }
+   ],
+   "answer": 0,
+   "cite": [
+    "s14"
+   ]
+  },
+  {
+   "id": "m2-01",
+   "set": "mock2",
+   "day": 7,
+   "topic": "children",
+   "applied": true,
+   "q": "A bank's youth app shows 15-year-olds offers based on what they browse in the app. Parents consented to account opening. Is this allowed?",
+   "options": [
+    {
+     "t": "Yes, parental consent to the account covers all its processing.",
+     "why": "s. 9(3) bans tracking and targeting regardless."
+    },
+    {
+     "t": "Yes, provided the offers are only for savings products.",
+     "why": "Still targeted advertising directed at children."
+    },
+    {
+     "t": "No: monitoring and targeted ads directed at children are banned.",
+     "why": "Correct: s. 9(3)."
+    },
+    {
+     "t": "No, because minors cannot hold bank accounts under any law.",
+     "why": "Not a DPDP point."
+    }
+   ],
+   "answer": 2,
+   "cite": [
+    "s9.3"
+   ]
+  },
+  {
+   "id": "m2-02",
+   "set": "mock2",
+   "day": 7,
+   "topic": "children",
+   "applied": false,
+   "q": "Which provision for children can never be exempted?",
+   "options": [
+    {
+     "t": "Verifiable parental consent under s. 9(1).",
+     "why": "Can be disapplied under s. 9(4) and Rule 12."
+    },
+    {
+     "t": "The ban on detrimental processing under s. 9(2).",
+     "why": "Correct: s. 9(4) covers only (1) and (3)."
+    },
+    {
+     "t": "The ban on tracking under s. 9(3).",
+     "why": "Can be disapplied under s. 9(4)."
+    },
+    {
+     "t": "The definition of a child under s. 2(f).",
+     "why": "A definition, not an obligation."
+    }
+   ],
+   "answer": 1,
+   "cite": [
+    "s9.2",
+    "s9.4"
+   ]
+  },
+  {
+   "id": "m2-03",
+   "set": "mock2",
+   "day": 7,
+   "topic": "sdf",
+   "applied": true,
+   "q": "A notified SDF's DPIA finds that its credit model systematically disadvantages one region. What does Rule 13 require?",
+   "options": [
+    {
+     "t": "Report significant observations to the Board and fix the model risk.",
+     "why": "Correct: Rule 13(2) and (3)."
+    },
+    {
+     "t": "Publish the full DPIA in a national newspaper within 30 days.",
+     "why": "Not required."
+    },
+    {
+     "t": "Nothing further is needed until a customer files a complaint.",
+     "why": "Rule 13 duties are proactive."
+    },
+    {
+     "t": "Seek the RBI's approval before continuing to use the model.",
+     "why": "Not a Rule 13 requirement."
+    }
+   ],
+   "answer": 0,
+   "cite": [
+    "r13.2",
+    "r13.3"
+   ]
+  },
+  {
+   "id": "m2-04",
+   "set": "mock2",
+   "day": 7,
+   "topic": "transfers",
+   "applied": true,
+   "q": "A wealth manager wants to host client data in the US. A colleague says DPDP requires client consent for each cross-border transfer. Your view?",
+   "options": [
+    {
+     "t": "Correct: s. 16 requires transfer consent.",
+     "why": "No transfer consent requirement."
+    },
+    {
+     "t": "Correct, but only for SDFs.",
+     "why": "No such requirement for anyone."
+    },
+    {
+     "t": "Incorrect: transfers need Board approval instead.",
+     "why": "No Board approval exists."
+    },
+    {
+     "t": "Incorrect: transfers are allowed unless the US is notified as restricted.",
+     "why": "Correct: s. 16(1)."
+    }
+   ],
+   "answer": 3,
+   "cite": [
+    "s16.1"
+   ]
+  },
+  {
+   "id": "m2-05",
+   "set": "mock2",
+   "day": 7,
+   "topic": "exemptions",
+   "applied": false,
+   "q": "Which processing is exempt from the Act entirely under s. 17(2)?",
+   "options": [
+    {
+     "t": "A bank recovering an overdue loan from a defaulting borrower.",
+     "why": "That is s. 17(1)(f), a partial exemption."
+    },
+    {
+     "t": "An Indian BPO processing UK customers' data under contract.",
+     "why": "That is s. 17(1)(d), a partial exemption."
+    },
+    {
+     "t": "Standards-compliant research not used for individual decisions.",
+     "why": "Correct: s. 17(2)(b)."
+    },
+    {
+     "t": "A court processing evidence in the course of a criminal trial.",
+     "why": "That is s. 17(1)(b), a partial exemption."
+    }
+   ],
+   "answer": 2,
+   "cite": [
+    "s17.2"
+   ]
+  },
+  {
+   "id": "m2-06",
+   "set": "mock2",
+   "day": 7,
+   "topic": "sector",
+   "applied": true,
+   "q": "An insurer reports a cyber incident to CERT-In and IRDAI. Its CIO says no further reporting is needed. What is missing?",
+   "options": [
+    {
+     "t": "Intimation to the Board and each affected policyholder under Rule 7.",
+     "why": "Correct."
+    },
+    {
+     "t": "A report to the police in every case.",
+     "why": "Not a DPDP requirement."
+    },
+    {
+     "t": "A report to SEBI.",
+     "why": "Not relevant for an insurer here."
+    },
+    {
+     "t": "Nothing; the regulators will inform the Board.",
+     "why": "No such mechanism."
+    }
+   ],
+   "answer": 0,
+   "cite": [
+    "r7",
+    "ext:irdai-circ-2023"
+   ]
+  },
+  {
+   "id": "m2-07",
+   "set": "mock2",
+   "day": 7,
+   "topic": "gdpr",
+   "applied": true,
+   "q": "A global privacy lead proposes notifying individuals only of high-risk breaches in India, as in Europe. What is your advice?",
+   "options": [
+    {
+     "t": "Fine: India follows the same threshold.",
+     "why": "DPDP has no threshold."
+    },
+    {
+     "t": "Fine, if the Board is told of all breaches.",
+     "why": "Individuals must be told too."
+    },
+    {
+     "t": "Not allowed: every affected individual must be notified.",
+     "why": "Correct: s. 8(6), Rule 7(1)."
+    },
+    {
+     "t": "Not allowed: only the Board may notify individuals.",
+     "why": "The Fiduciary notifies."
+    }
+   ],
+   "answer": 2,
+   "cite": [
+    "s8.6",
+    "r7.1"
+   ]
+  },
+  {
+   "id": "m2-08",
+   "set": "mock2",
+   "day": 7,
+   "topic": "structure",
+   "applied": false,
+   "q": "What limit does s. 42 place on amending the penalty Schedule?",
+   "options": [
+    {
+     "t": "No amendment may take effect before 2030.",
+     "why": "No such date."
+    },
+    {
+     "t": "Amendments need a two-thirds vote in Parliament.",
+     "why": "Not in s. 42."
+    },
+    {
+     "t": "Only the Board may propose amendments.",
+     "why": "The Central Government amends by notification."
+    },
+    {
+     "t": "No penalty may be raised above twice its original amount.",
+     "why": "Correct: s. 42(1)."
+    }
+   ],
+   "answer": 3,
+   "cite": [
+    "s42"
+   ]
+  },
+  {
+   "id": "m2-09",
+   "set": "mock2",
+   "day": 7,
+   "topic": "notice",
+   "applied": true,
+   "q": "An insurer has 80 lakh policyholders who consented in 2023. What must it do after 13 May 2027?",
+   "options": [
+    {
+     "t": "Give a s. 5(2) notice soon; processing may continue until withdrawal.",
+     "why": "Correct."
+    },
+    {
+     "t": "Obtain fresh consent from all policyholders within 90 days.",
+     "why": "No re-consent duty."
+    },
+    {
+     "t": "Stop all processing until each policyholder re-consents.",
+     "why": "s. 5(2)(b) allows continued processing."
+    },
+    {
+     "t": "Nothing at all, as legacy consent is outside the Act.",
+     "why": "s. 5(2) covers it."
+    }
+   ],
+   "answer": 0,
+   "cite": [
+    "s5.2"
+   ]
+  },
+  {
+   "id": "m2-10",
+   "set": "mock2",
+   "day": 7,
+   "topic": "legitimate-uses",
+   "applied": true,
+   "q": "A bank discloses a customer's account details to a tax authority under a statutory notice. Which ground applies?",
+   "options": [
+    {
+     "t": "s. 7(a), voluntary provision.",
+     "why": "She gave data for banking, not tax disclosure."
+    },
+    {
+     "t": "s. 7(d), legal obligation to disclose information to the State.",
+     "why": "Correct."
+    },
+    {
+     "t": "s. 7(i), employment.",
+     "why": "Unrelated."
+    },
+    {
+     "t": "Consent, which must be obtained first.",
+     "why": "s. 7(d) removes the need."
+    }
+   ],
+   "answer": 1,
+   "cite": [
+    "s7"
+   ]
+  },
+  {
+   "id": "m2-11",
+   "set": "mock2",
+   "day": 7,
+   "topic": "fiduciary-duties",
+   "applied": false,
+   "q": "To which data does the s. 8(3) accuracy duty apply?",
+   "options": [
+    {
+     "t": "All personal data the Fiduciary holds, whatever its use.",
+     "why": "Only data used for decisions or disclosed to another Fiduciary."
+    },
+    {
+     "t": "Only data held by Significant Data Fiduciaries.",
+     "why": "Applies to all Fiduciaries."
+    },
+    {
+     "t": "Data used for decisions about the person, or shared with a Fiduciary.",
+     "why": "Correct."
+    },
+    {
+     "t": "Only personal data of children and persons with disability.",
+     "why": "Not limited to children."
+    }
+   ],
+   "answer": 2,
+   "cite": [
+    "s8.3"
+   ]
+  },
+  {
+   "id": "m2-12",
+   "set": "mock2",
+   "day": 7,
+   "topic": "retention",
+   "applied": true,
+   "q": "A social media platform with 3 crore users plans to erase dormant accounts after three years. A user has a wallet balance on the platform. What applies to the wallet?",
+   "options": [
+    {
+     "t": "Erase it with the account after 48 hours' warning.",
+     "why": "Virtual tokens with money value are excluded."
+    },
+    {
+     "t": "Transfer the balance to the Consolidated Fund.",
+     "why": "Not in the Rules."
+    },
+    {
+     "t": "Freeze it until the Board decides.",
+     "why": "Not in the Rules."
+    },
+    {
+     "t": "Keep what is needed for her to access the wallet; it is excluded from erasure.",
+     "why": "Correct: Third Schedule exclusion (b)."
+    }
+   ],
+   "answer": 3,
+   "cite": [
+    "rsch3"
+   ]
+  },
+  {
+   "id": "m2-13",
+   "set": "mock2",
+   "day": 7,
+   "topic": "board",
+   "applied": false,
+   "q": "Which statement about the Data Protection Board is correct?",
+   "options": [
+    {
+     "t": "It may audit any Fiduciary on its own motion at any time.",
+     "why": "s. 27 has no own-motion audit power."
+    },
+    {
+     "t": "It acts on intimations, complaints and references, and has civil-court powers in inquiries.",
+     "why": "Correct: s. 27(1), s. 28(7)."
+    },
+    {
+     "t": "It is a division of the RBI.",
+     "why": "It is an independent body corporate."
+    },
+    {
+     "t": "Its orders are appealed to the High Court.",
+     "why": "Appeals go to TDSAT."
+    }
+   ],
+   "answer": 1,
+   "cite": [
+    "s27.1",
+    "s28.7"
+   ]
+  },
+  {
+   "id": "m2-14",
+   "set": "mock2",
+   "day": 7,
+   "topic": "penalties",
+   "applied": true,
+   "q": "A bank gives a voluntary undertaking to encrypt all databases by March, accepted by the Board. It misses the deadline. What follows?",
+   "options": [
+    {
+     "t": "Nothing: undertakings are not enforceable.",
+     "why": "s. 32(5) deems the breach a breach of the Act."
+    },
+    {
+     "t": "Automatic cancellation of its banking licence.",
+     "why": "Not a DPDP consequence."
+    },
+    {
+     "t": "A deemed breach; penalty up to the amount for the original breach.",
+     "why": "Correct: s. 32(5), Schedule item 6."
+    },
+    {
+     "t": "A fixed penalty of ₹10,000.",
+     "why": "That is the s. 15 amount."
+    }
+   ],
+   "answer": 2,
+   "cite": [
+    "s32.5",
+    "asch.6"
+   ]
+  },
+  {
+   "id": "m2-15",
+   "set": "mock2",
+   "day": 7,
+   "topic": "grievance",
+   "applied": true,
+   "q": "A broker publishes a grievance response period of 120 days. What is the issue?",
+   "options": [
+    {
+     "t": "None: the Fiduciary chooses its period.",
+     "why": "Rule 14(3) caps it."
+    },
+    {
+     "t": "It must be exactly 30 days.",
+     "why": "No fixed figure; the cap is 90."
+    },
+    {
+     "t": "It need not be published at all.",
+     "why": "Rule 14(3) requires publication."
+    },
+    {
+     "t": "It exceeds the 90-day maximum in Rule 14(3).",
+     "why": "Correct."
+    }
+   ],
+   "answer": 3,
+   "cite": [
+    "r14.3"
+   ]
+  },
+  {
+   "id": "m2-16",
+   "set": "mock2",
+   "day": 7,
+   "topic": "consent",
+   "applied": true,
+   "q": "A loan agreement clause says the borrower \"waives all rights under the DPDP Act\". What is its effect?",
+   "options": [
+    {
+     "t": "Invalid to the extent it infringes the Act.",
+     "why": "Correct: s. 6(2)."
+    },
+    {
+     "t": "Valid because the borrower signed it.",
+     "why": "Infringing terms are invalid."
+    },
+    {
+     "t": "Valid for corporate borrowers only.",
+     "why": "Corporates are not Data Principals; the clause still cannot waive individuals' rights."
+    },
+    {
+     "t": "Valid until the borrower withdraws consent.",
+     "why": "It is invalid from the start."
+    }
+   ],
+   "answer": 0,
+   "cite": [
+    "s6.2"
+   ]
+  },
+  {
+   "id": "m2-17",
+   "set": "mock2",
+   "day": 7,
+   "topic": "commencement",
+   "applied": false,
+   "q": "Which provision has been in force since 13 November 2025?",
+   "options": [
+    {
+     "t": "s. 9 on children's data.",
+     "why": "Phase 3."
+    },
+    {
+     "t": "s. 38 on consistency with other laws.",
+     "why": "Correct: Phase 1."
+    },
+    {
+     "t": "s. 12 on correction and erasure.",
+     "why": "Phase 3."
+    },
+    {
+     "t": "s. 16 on transfers.",
+     "why": "Phase 3."
+    }
+   ],
+   "answer": 1,
+   "cite": [
+    "s38"
+   ]
+  },
+  {
+   "id": "m3-01",
+   "set": "mock3",
+   "day": 7,
+   "topic": "scope",
+   "applied": true,
+   "q": "An Indian GCC suffers a breach of its US parent's customer data that it processes under contract. Which DPDP exposure remains?",
+   "options": [
+    {
+     "t": "Breach intimation to the Board and each US customer.",
+     "why": "s. 8(6) does not apply under s. 17(1)(d)."
+    },
+    {
+     "t": "Responding to US customers' access requests.",
+     "why": "Chapter III does not apply."
+    },
+    {
+     "t": "Exposure for unreasonable security safeguards, up to ₹250 crore.",
+     "why": "Correct: s. 8(5) is preserved."
+    },
+    {
+     "t": "None: the data is foreign.",
+     "why": "s. 8(5) still applies."
+    }
+   ],
+   "answer": 2,
+   "cite": [
+    "s17.1",
+    "s8.5",
+    "asch.1"
+   ]
+  },
+  {
+   "id": "m3-02",
+   "set": "mock3",
+   "day": 7,
+   "topic": "definitions",
+   "applied": false,
+   "q": "What does \"specified purpose\" mean in the Act?",
+   "options": [
+    {
+     "t": "Any purpose the Fiduciary documents internally.",
+     "why": "It must be in the notice."
+    },
+    {
+     "t": "The purpose mentioned in the notice given to the Data Principal.",
+     "why": "Correct: s. 2(za)."
+    },
+    {
+     "t": "A purpose listed in a Schedule to the Rules.",
+     "why": "No closed list exists."
+    },
+    {
+     "t": "A purpose approved by the Board.",
+     "why": "No approval."
+    }
+   ],
+   "answer": 1,
+   "cite": [
+    "s2.za"
+   ]
+  },
+  {
+   "id": "m3-03",
+   "set": "mock3",
+   "day": 7,
+   "topic": "consent",
+   "applied": true,
+   "q": "In a Board inquiry, a fintech cannot show which notice version a complaining customer saw when she consented. What is the consequence?",
+   "options": [
+    {
+     "t": "The Board must then prove that she saw no notice at all.",
+     "why": "s. 6(10) puts the burden on the Fiduciary."
+    },
+    {
+     "t": "None, so long as the fintech's current notice is compliant.",
+     "why": "The question is what she saw."
+    },
+    {
+     "t": "The customer must prove which notice she actually saw.",
+     "why": "Burden is on the Fiduciary."
+    },
+    {
+     "t": "The fintech will likely fail its burden of proving notice and consent.",
+     "why": "Correct: s. 6(10)."
+    }
+   ],
+   "answer": 3,
+   "cite": [
+    "s6.10"
+   ]
+  },
+  {
+   "id": "m3-04",
+   "set": "mock3",
+   "day": 7,
+   "topic": "legitimate-uses",
+   "applied": true,
+   "q": "A bank monitors employees' work email to prevent leakage of confidential client data. Which ground fits?",
+   "options": [
+    {
+     "t": "s. 7(i), safeguarding the employer from loss or liability.",
+     "why": "Correct."
+    },
+    {
+     "t": "s. 7(c), State functions.",
+     "why": "The bank is not the State."
+    },
+    {
+     "t": "s. 17(1)(c), offences, in every case.",
+     "why": "Monitoring is ongoing, not tied to an offence."
+    },
+    {
+     "t": "No ground is needed for employee data.",
+     "why": "Every processing needs a ground."
+    }
+   ],
+   "answer": 0,
+   "cite": [
+    "s7"
+   ]
+  },
+  {
+   "id": "m3-05",
+   "set": "mock3",
+   "day": 7,
+   "topic": "security",
+   "applied": true,
+   "q": "A payments company keeps application logs for 120 days. Which statement is correct?",
+   "options": [
+    {
+     "t": "Compliant with both CERT-In's and DPDP's log requirements.",
+     "why": "Short of both."
+    },
+    {
+     "t": "Compliant with DPDP; CERT-In requires only 90 days of logs.",
+     "why": "DPDP needs one year; CERT-In 180 days."
+    },
+    {
+     "t": "Short of CERT-In's 180 days and DPDP's one year for such logs.",
+     "why": "Correct."
+    },
+    {
+     "t": "Logs fall outside both the CERT-In and DPDP regimes.",
+     "why": "Both cover logs."
+    }
+   ],
+   "answer": 2,
+   "cite": [
+    "r6.1.e",
+    "ext:certin-2022"
+   ]
+  },
+  {
+   "id": "m3-06",
+   "set": "mock3",
+   "day": 7,
+   "topic": "breach",
+   "applied": true,
+   "q": "A misdirected bulk SMS reveals 40 customers' loan balances to the wrong recipients. Who must be notified?",
+   "options": [
+    {
+     "t": "Only the 40 customers.",
+     "why": "The Board must be told too."
+    },
+    {
+     "t": "Only the Board, which then informs customers.",
+     "why": "The Fiduciary must tell customers directly."
+    },
+    {
+     "t": "Nobody, because the amounts are small.",
+     "why": "No threshold."
+    },
+    {
+     "t": "The Board and each of the 40 affected customers.",
+     "why": "Correct."
+    }
+   ],
+   "answer": 3,
+   "cite": [
+    "s8.6",
+    "r7"
+   ]
+  },
+  {
+   "id": "m3-07",
+   "set": "mock3",
+   "day": 7,
+   "topic": "board",
+   "applied": false,
+   "q": "Within what period must an appeal against a Board order be filed?",
+   "options": [
+    {
+     "t": "Sixty days, before TDSAT, extendable for sufficient cause.",
+     "why": "Correct: s. 29."
+    },
+    {
+     "t": "Thirty days, before the High Court.",
+     "why": "Wrong forum and period."
+    },
+    {
+     "t": "Ninety days, before the Supreme Court.",
+     "why": "Wrong forum and period."
+    },
+    {
+     "t": "Six months, before MeitY.",
+     "why": "Wrong forum and period."
+    }
+   ],
+   "answer": 0,
+   "cite": [
+    "s29"
+   ]
+  },
+  {
+   "id": "m3-08",
+   "set": "mock3",
+   "day": 7,
+   "topic": "penalties",
+   "applied": false,
+   "q": "What is the maximum penalty for breaching SDF obligations?",
+   "options": [
+    {
+     "t": "₹250 crore",
+     "why": "Security safeguards."
+    },
+    {
+     "t": "₹150 crore",
+     "why": "Correct: item 4."
+    },
+    {
+     "t": "₹200 crore",
+     "why": "Breach notice and children."
+    },
+    {
+     "t": "₹50 crore",
+     "why": "Residual head."
+    }
+   ],
+   "answer": 1,
+   "cite": [
+    "asch.4"
+   ]
+  },
+  {
+   "id": "m3-09",
+   "set": "mock3",
+   "day": 7,
+   "topic": "rights",
+   "applied": true,
+   "q": "A customer asks an insurer which companies received her data. The insurer shared it with a reinsurer, a claims TPA and its cloud host. What must it disclose?",
+   "options": [
+    {
+     "t": "Only the reinsurer, as the only other Fiduciary.",
+     "why": "Processors must be identified too."
+    },
+    {
+     "t": "Nothing: business partners are confidential.",
+     "why": "s. 11(1)(b) requires disclosure."
+    },
+    {
+     "t": "All three, with a description of the data shared with each.",
+     "why": "Correct: s. 11(1)(b)."
+    },
+    {
+     "t": "Only the cloud host, as the Processor.",
+     "why": "All recipients are covered."
+    }
+   ],
+   "answer": 2,
+   "cite": [
+    "s11.1"
+   ]
+  },
+  {
+   "id": "m3-10",
+   "set": "mock3",
+   "day": 7,
+   "topic": "children",
+   "applied": true,
+   "q": "A school transport operator tracks a bus carrying children to and from school. Is parental consent needed for the location tracking?",
+   "options": [
+    {
+     "t": "Yes, parental consent is always needed under s. 9(1).",
+     "why": "Fourth Schedule Part A item 5 exempts it."
+    },
+    {
+     "t": "Yes, unless the school is run by the government.",
+     "why": "No such condition."
+    },
+    {
+     "t": "No, and it may also track the children while at home.",
+     "why": "Limited to travel to and from the institution."
+    },
+    {
+     "t": "No, if limited to location during travel, for their safety.",
+     "why": "Correct: Part A item 5."
+    }
+   ],
+   "answer": 3,
+   "cite": [
+    "rsch4.A"
+   ]
+  },
+  {
+   "id": "m3-11",
+   "set": "mock3",
+   "day": 7,
+   "topic": "sdf",
+   "applied": false,
+   "q": "Which statement about SDFs is correct as of 22 December 2026?",
+   "options": [
+    {
+     "t": "No Fiduciary has yet been notified as an SDF.",
+     "why": "Correct, per this app's checks."
+    },
+    {
+     "t": "All banks were notified as SDFs with the Rules.",
+     "why": "No notification issued."
+    },
+    {
+     "t": "SDF status applies automatically above 1 crore users.",
+     "why": "No automatic threshold."
+    },
+    {
+     "t": "SDFs must register with the Board annually.",
+     "why": "No registration requirement."
+    }
+   ],
+   "answer": 0,
+   "cite": [
+    "s10.1"
+   ]
+  },
+  {
+   "id": "m3-12",
+   "set": "mock3",
+   "day": 7,
+   "topic": "exemptions",
+   "applied": true,
+   "q": "During a fraud investigation, a bank processes suspects' account data to report to the police. Which provision is most relevant?",
+   "options": [
+    {
+     "t": "s. 17(1)(e), processing for an approved merger or scheme.",
+     "why": "Unrelated."
+    },
+    {
+     "t": "s. 17(1)(c), prevention, detection or investigation of offences.",
+     "why": "Correct."
+    },
+    {
+     "t": "s. 17(2)(b), research, archiving or statistical purposes.",
+     "why": "Unrelated."
+    },
+    {
+     "t": "s. 17(3), the power to relieve notified startups of duties.",
+     "why": "Unrelated."
+    }
+   ],
+   "answer": 1,
+   "cite": [
+    "s17.1"
+   ]
+  },
+  {
+   "id": "m3-13",
+   "set": "mock3",
+   "day": 7,
+   "topic": "sector",
+   "applied": false,
+   "q": "What does s. 38(2) provide?",
+   "options": [
+    {
+     "t": "Sector laws always prevail over the Act.",
+     "why": "The reverse, in a conflict."
+    },
+    {
+     "t": "The Act prevails in any conflict, to the extent of the conflict.",
+     "why": "Correct."
+    },
+    {
+     "t": "The Board decides conflicts case by case.",
+     "why": "Not in s. 38."
+    },
+    {
+     "t": "Conflicts are referred to Parliament.",
+     "why": "Not in s. 38."
+    }
+   ],
+   "answer": 1,
+   "cite": [
+    "s38.2"
+   ]
+  },
+  {
+   "id": "m3-14",
+   "set": "mock3",
+   "day": 7,
+   "topic": "notice",
+   "applied": true,
+   "q": "A bank offers its consent notice in English, Hindi and Marathi. A customer asks for it in Bengali. What applies?",
+   "options": [
+    {
+     "t": "The bank may refuse; three languages are enough.",
+     "why": "The option extends to any Eighth Schedule language."
+    },
+    {
+     "t": "Only if the customer lives in West Bengal.",
+     "why": "No such condition."
+    },
+    {
+     "t": "Only SDFs must offer more languages.",
+     "why": "Applies to all Fiduciaries."
+    },
+    {
+     "t": "The bank must provide it: Bengali is an Eighth Schedule language.",
+     "why": "Correct: s. 5(3), s. 6(3)."
+    }
+   ],
+   "answer": 3,
+   "cite": [
+    "s5.3",
+    "s6.3"
+   ]
+  },
+  {
+   "id": "m3-15",
+   "set": "mock3",
+   "day": 7,
+   "topic": "state",
+   "applied": false,
+   "q": "When the State processes data to provide a benefit under s. 7(b), what must it give the Data Principal?",
+   "options": [
+    {
+     "t": "An intimation with a contact person and a link to exercise rights.",
+     "why": "Correct: Second Schedule item (g)."
+    },
+    {
+     "t": "A full s. 5 notice and fresh consent.",
+     "why": "Not required under s. 7(b)."
+    },
+    {
+     "t": "Nothing; the State is wholly exempt.",
+     "why": "Only notified instrumentalities under s. 17(2)(a)."
+    },
+    {
+     "t": "A copy of her data before and after processing.",
+     "why": "Not required."
+    }
+   ],
+   "answer": 0,
+   "cite": [
+    "rsch2",
+    "r5"
+   ]
+  },
+  {
+   "id": "m3-16",
+   "set": "mock3",
+   "day": 7,
+   "topic": "fiduciary-duties",
+   "applied": true,
+   "q": "A bank's indemnity from its cloud provider covers all regulatory penalties. The Board penalises the bank after a breach at the provider. What follows?",
+   "options": [
+    {
+     "t": "The Board must penalise the provider instead.",
+     "why": "The bank is responsible under s. 8(1)."
+    },
+    {
+     "t": "The penalty is void because of the indemnity.",
+     "why": "Contracts do not bind the Board."
+    },
+    {
+     "t": "The bank pays; it may try to recover under the contract.",
+     "why": "Correct: s. 8(1)."
+    },
+    {
+     "t": "The penalty is shared equally by law.",
+     "why": "No statutory sharing."
+    }
+   ],
+   "answer": 2,
+   "cite": [
+    "s8.1"
+   ]
+  }
+ ]
+}

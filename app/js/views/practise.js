@@ -273,7 +273,7 @@ export function testList() {
     }));
 }
 
-function questionsOf(t) { return C.questions.filter(q => q.set === t.set); }
+function questionsOf(t) { const sets = t.sets || [t.set]; return C.questions.filter(q => sets.includes(q.set)); }
 
 export function test(id, ctx = null) {
   const t = C.tests.find(x => x.id === id);

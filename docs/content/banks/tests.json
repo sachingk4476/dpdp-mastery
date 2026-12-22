@@ -1,7 +1,97 @@
 {
  "tests": [
-  {"id": "diag", "title": "Diagnostic (before Day 1)", "set": "diag", "minutes": 10, "count": 10, "intro": "Ten questions across the whole Act, to record your starting point. Do not look anything up. A low score is expected and useful."},
-  {"id": "q-d1", "title": "Day 1 quiz: the map", "set": "q-d1", "minutes": 10, "count": 10, "intro": "Structure, definitions, scope and commencement. Pass mark 80%. Wrong answers go into your flashcard queue."},
-  {"id": "q-d2", "title": "Day 2 quiz: grounds for processing", "set": "q-d2", "minutes": 10, "count": 10, "intro": "Grounds, notice, consent, withdrawal, Consent Managers and legitimate uses. Pass mark 80%. Wrong answers go into your flashcard queue."}
+  {
+   "id": "diag",
+   "title": "Diagnostic (before Day 1)",
+   "set": "diag",
+   "minutes": 10,
+   "count": 10,
+   "intro": "Ten questions across the whole Act, to record your starting point. Do not look anything up. A low score is expected and useful."
+  },
+  {
+   "id": "q-d1",
+   "title": "Day 1 quiz: the map",
+   "set": "q-d1",
+   "minutes": 10,
+   "count": 10,
+   "intro": "Structure, definitions, scope and commencement. Pass mark 80%. Wrong answers go into your flashcard queue."
+  },
+  {
+   "id": "q-d2",
+   "title": "Day 2 quiz: grounds for processing",
+   "set": "q-d2",
+   "minutes": 10,
+   "count": 10,
+   "intro": "Grounds, notice, consent, withdrawal, Consent Managers and legitimate uses. Pass mark 80%. Wrong answers go into your flashcard queue."
+  },
+  {
+   "id": "q-d3",
+   "title": "Day 3 quiz: fiduciary duties",
+   "set": "q-d3",
+   "minutes": 10,
+   "count": 10,
+   "intro": "Processors, accuracy, security safeguards, erasure and retention. Pass mark 80%. Wrong answers go into your flashcard queue."
+  },
+  {
+   "id": "q-d4",
+   "title": "Day 4 quiz: breach and enforcement",
+   "set": "q-d4",
+   "minutes": 10,
+   "count": 10,
+   "intro": "Breach intimation, CERT-In overlap, the Board, penalties and appeals. Pass mark 80%. Wrong answers go into your flashcard queue."
+  },
+  {
+   "id": "q-d5",
+   "title": "Day 5 quiz: rights, children, SDFs",
+   "set": "q-d5",
+   "minutes": 10,
+   "count": 10,
+   "intro": "Rights and duties, grievances, children and persons with disability, and SDF obligations. Pass mark 80%. Wrong answers go into your flashcard queue."
+  },
+  {
+   "id": "q-d6",
+   "title": "Day 6 quiz: transfers, exemptions, sector, GDPR",
+   "set": "q-d6",
+   "minutes": 10,
+   "count": 10,
+   "intro": "Transfers, s. 17 exemptions, sector overlap, information requests and GDPR differences. Pass mark 80%. Wrong answers go into your flashcard queue."
+  },
+  {
+   "id": "mock",
+   "title": "Law mock: all 50 questions",
+   "sets": [
+    "mock1",
+    "mock2",
+    "mock3"
+   ],
+   "set": "mock",
+   "minutes": 50,
+   "count": 50,
+   "intro": "The full 50-question law mock in one sitting. On Day 7 it is also offered in three parts of about 17 minutes. Pass mark 80%. Wrong answers go into your flashcard queue."
+  },
+  {
+   "id": "mock-1",
+   "title": "Law mock, part 1 of 3",
+   "set": "mock1",
+   "minutes": 17,
+   "count": 17,
+   "intro": "Questions 1 to 17 of the 50-question law mock. Pass mark 80%."
+  },
+  {
+   "id": "mock-2",
+   "title": "Law mock, part 2 of 3",
+   "set": "mock2",
+   "minutes": 17,
+   "count": 17,
+   "intro": "Questions 18 to 34 of the 50-question law mock. Pass mark 80%."
+  },
+  {
+   "id": "mock-3",
+   "title": "Law mock, part 3 of 3",
+   "set": "mock3",
+   "minutes": 16,
+   "count": 16,
+   "intro": "Questions 35 to 50 of the 50-question law mock. Pass mark 80%."
+  }
  ]
 }

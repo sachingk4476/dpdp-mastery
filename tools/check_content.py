@@ -199,7 +199,7 @@ for q in ALL['questions']:
 tests = {t['id']: t for t in ALL['tests']}
 for t in ALL['tests']:
     add_id(t['id'], 'test')
-    n = len(sets.get(t['set'], []))
+    n = sum(len(sets.get(x, [])) for x in (t.get('sets') or [t['set']]))
     if t.get('count') and n != t['count']:
         err(f"test {t['id']}: has {n} questions, expected {t['count']}")
     for lid in t.get('labs', []):
@@ -225,6 +225,14 @@ for b in ALL['boardroom']:
 for m in ALL['mistakes']:
     add_id(m['id'], 'mistake')
     check_cites(f"mistake {m['id']}", m.get('cite'))
+
+# ------------------------------------------------------------ summary
+for name, b in banks.items():
+    sm = b.get('summary')
+    if sm:
+        for k in ('numbers', 'roles', 'ten'):
+            for i, x in enumerate(sm.get(k, [])):
+                check_cites(f'summary {k} {i + 1}', x.get('cite'))
 
 # ------------------------------------------------------------ days
 days = {}

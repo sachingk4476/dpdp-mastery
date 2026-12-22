@@ -1,0 +1,1026 @@
+{
+ "cards": [
+  {
+   "id": "c6-01",
+   "day": 6,
+   "topic": "transfers",
+   "front": "How does s. 16(1) control transfers outside India?",
+   "back": "A negative list: the Government may notify countries or territories to which transfer is restricted. Otherwise transfers are allowed.",
+   "cite": [
+    "s16.1"
+   ]
+  },
+  {
+   "id": "c6-02",
+   "day": 6,
+   "topic": "transfers",
+   "front": "What does s. 16(2) preserve?",
+   "back": "Any other law giving a higher degree of protection for, or restriction on, transfer of personal data outside India.",
+   "cite": [
+    "s16.2"
+   ]
+  },
+  {
+   "id": "c6-03",
+   "day": 6,
+   "topic": "transfers",
+   "front": "What does Rule 15 add on transfers?",
+   "back": "Fiduciaries must meet requirements the Government specifies by order on making personal data available to foreign States or entities they control.",
+   "cite": [
+    "r15"
+   ]
+  },
+  {
+   "id": "c6-04",
+   "day": 6,
+   "topic": "exemptions",
+   "front": "Which duties survive the s. 17(1) exemptions?",
+   "back": "s. 8(1) (overall responsibility) and s. 8(5) (security safeguards). Rest of Chapter II, all of Chapter III and s. 16 fall away.",
+   "cite": [
+    "s17.1"
+   ]
+  },
+  {
+   "id": "c6-05",
+   "day": 6,
+   "topic": "exemptions",
+   "front": "List the six s. 17(1) situations.",
+   "back": "(a) enforcing legal rights or claims; (b) courts, tribunals, regulators; (c) offences; (d) foreign data under foreign contract; (e) court-approved mergers and schemes; (f) loan defaulters' financial information.",
+   "cite": [
+    "s17.1"
+   ]
+  },
+  {
+   "id": "c6-06",
+   "day": 6,
+   "topic": "exemptions",
+   "front": "What does the s. 17(1)(f) illustration show?",
+   "back": "A bank may process a defaulting borrower's data to ascertain her financial information, assets and liabilities. Terms follow the IBC, 2016.",
+   "cite": [
+    "s17.1"
+   ]
+  },
+  {
+   "id": "c6-07",
+   "day": 6,
+   "topic": "exemptions",
+   "front": "What does s. 17(2) take outside the Act altogether?",
+   "back": "(a) Processing by notified State instrumentalities for sovereignty, security, foreign relations, public order; (b) research, archiving or statistics not used for decisions about a specific person, meeting prescribed standards.",
+   "cite": [
+    "s17.2"
+   ]
+  },
+  {
+   "id": "c6-08",
+   "day": 6,
+   "topic": "exemptions",
+   "front": "Which standards govern the research exemption?",
+   "back": "The Second Schedule (Rule 16): lawful, purpose-limited, necessary data, accuracy, retention limits, security, accountability.",
+   "cite": [
+    "r16",
+    "rsch2"
+   ]
+  },
+  {
+   "id": "c6-09",
+   "day": 6,
+   "topic": "exemptions",
+   "front": "Which provisions can be disapplied for notified startups under s. 17(3)?",
+   "back": "s. 5 (notice), s. 8(3) (accuracy), s. 8(7) (erasure), s. 10 (SDF) and s. 11 (access).",
+   "cite": [
+    "s17.3"
+   ]
+  },
+  {
+   "id": "c6-10",
+   "day": 6,
+   "topic": "exemptions",
+   "front": "What relief does s. 17(4) give State processing?",
+   "back": "s. 8(7) and s. 12(3) do not apply; s. 12(2) does not apply where no decision affecting the Data Principal is made.",
+   "cite": [
+    "s17.4"
+   ]
+  },
+  {
+   "id": "c6-11",
+   "day": 6,
+   "topic": "exemptions",
+   "front": "What power does s. 17(5) give, and for how long?",
+   "back": "Within five years of commencement, the Government may declare any provision inapplicable to any Fiduciary or class for a specified period.",
+   "cite": [
+    "s17.5"
+   ]
+  },
+  {
+   "id": "c6-12",
+   "day": 6,
+   "topic": "sector",
+   "front": "How does the Act relate to other laws (s. 38)?",
+   "back": "It is in addition to, not in derogation of, other laws (s. 38(1)); in a conflict, the Act prevails to that extent (s. 38(2)).",
+   "cite": [
+    "s38.1",
+    "s38.2"
+   ]
+  },
+  {
+   "id": "c6-13",
+   "day": 6,
+   "topic": "sector",
+   "front": "What does s. 36 allow the Government to do?",
+   "back": "Require the Board and any Fiduciary or intermediary to furnish information it calls for.",
+   "cite": [
+    "s36"
+   ]
+  },
+  {
+   "id": "c6-14",
+   "day": 6,
+   "topic": "sector",
+   "front": "Seventh Schedule purposes for calling for information?",
+   "back": "State use for sovereignty and security; State use for legal functions or legal disclosures; assessment for SDF notification.",
+   "cite": [
+    "rsch7"
+   ]
+  },
+  {
+   "id": "c6-15",
+   "day": 6,
+   "topic": "sector",
+   "front": "Rule 23(2): can the Government stop a Fiduciary telling the customer about a request?",
+   "back": "Yes, where disclosure is likely to prejudice sovereignty, integrity or security, except with the authorised person's written permission.",
+   "cite": [
+    "r23.2"
+   ]
+  },
+  {
+   "id": "c6-16",
+   "day": 6,
+   "topic": "sector",
+   "front": "Which sector instruments are confirmed in this app from official pages?",
+   "back": "CERT-In directions (28 April 2022); IRDAI circular (13 June 2023) and IRDAI Information and Cyber Security Guidelines, 2023. SEBI CSCRF (2024) and RBI Digital Lending Directions (2025) are cited by title and date only.",
+   "cite": [
+    "ext:certin-2022",
+    "ext:irdai-circ-2023",
+    "ext:sebi-cscrf-2024",
+    "ext:rbi-dl-2025"
+   ]
+  },
+  {
+   "id": "c6-17",
+   "day": 6,
+   "topic": "gdpr",
+   "front": "DPDP versus GDPR: breach notice threshold?",
+   "back": "DPDP: every breach to the Board and each affected person. GDPR (background): authority if likely risk; individuals if high risk.",
+   "cite": [
+    "s8.6",
+    "r7"
+   ]
+  },
+  {
+   "id": "c6-18",
+   "day": 6,
+   "topic": "gdpr",
+   "front": "DPDP versus GDPR: grounds?",
+   "back": "DPDP: consent or nine certain legitimate uses. GDPR (background): six bases including contract and legitimate interests.",
+   "cite": [
+    "s4.1",
+    "s7"
+   ]
+  },
+  {
+   "id": "c6-19",
+   "day": 6,
+   "topic": "gdpr",
+   "front": "DPDP versus GDPR: transfers?",
+   "back": "DPDP: allowed unless a country is notified as restricted. GDPR (background): adequacy or appropriate safeguards required.",
+   "cite": [
+    "s16.1"
+   ]
+  },
+  {
+   "id": "c6-20",
+   "day": 6,
+   "topic": "gdpr",
+   "front": "DPDP versus GDPR: penalties?",
+   "back": "DPDP: fixed maximums per instance, up to ₹250 crore. GDPR (background): up to €20 million or 4% of global turnover.",
+   "cite": [
+    "asch"
+   ]
+  },
+  {
+   "id": "c6-21",
+   "day": 6,
+   "topic": "gdpr",
+   "front": "DPDP versus GDPR: who must have a DPO?",
+   "back": "DPDP: only SDFs. GDPR (background): public bodies and organisations doing large-scale monitoring or special-category processing.",
+   "cite": [
+    "s10.2"
+   ]
+  }
+ ],
+ "drills": [
+  {
+   "id": "dr6-01",
+   "day": 6,
+   "topic": "transfers",
+   "kind": "name",
+   "q": "Which provision preserves stricter sector laws on transfers outside India?",
+   "options": [
+    {
+     "t": "s. 38(2)",
+     "why": "s. 38(2) is overriding effect."
+    },
+    {
+     "t": "s. 16(2)",
+     "why": "Correct."
+    },
+    {
+     "t": "Rule 15",
+     "why": "Rule 15 is foreign State access."
+    },
+    {
+     "t": "Rule 13(4)",
+     "why": "Rule 13(4) is SDF localisation."
+    }
+   ],
+   "answer": 1,
+   "cite": [
+    "s16.2"
+   ]
+  },
+  {
+   "id": "dr6-02",
+   "day": 6,
+   "topic": "exemptions",
+   "kind": "name",
+   "q": "Which provision exempts processing to ascertain a loan defaulter's assets and liabilities?",
+   "options": [
+    {
+     "t": "s. 17(1)(a)",
+     "why": "s. 17(1)(a) is legal claims."
+    },
+    {
+     "t": "s. 7(e)",
+     "why": "s. 7(e) is court orders."
+    },
+    {
+     "t": "s. 17(2)(b)",
+     "why": "s. 17(2)(b) is research."
+    },
+    {
+     "t": "s. 17(1)(f)",
+     "why": "Correct."
+    }
+   ],
+   "answer": 3,
+   "cite": [
+    "s17.1.f"
+   ]
+  },
+  {
+   "id": "dr6-03",
+   "day": 6,
+   "topic": "exemptions",
+   "kind": "name",
+   "q": "Which rule applies the Second Schedule standards to research, archiving and statistics?",
+   "options": [
+    {
+     "t": "Rule 16",
+     "why": "Correct."
+    },
+    {
+     "t": "Rule 5",
+     "why": "Rule 5 is State benefits."
+    },
+    {
+     "t": "Rule 12",
+     "why": "Rule 12 is children's exemptions."
+    },
+    {
+     "t": "Rule 23",
+     "why": "Rule 23 is calling for information."
+    }
+   ],
+   "answer": 0,
+   "cite": [
+    "r16"
+   ]
+  },
+  {
+   "id": "dr6-04",
+   "day": 6,
+   "topic": "sector",
+   "kind": "name",
+   "q": "Which provision says the Act applies in addition to other laws?",
+   "options": [
+    {
+     "t": "s. 39",
+     "why": "s. 39 bars civil courts."
+    },
+    {
+     "t": "s. 16(2)",
+     "why": "Only for transfers."
+    },
+    {
+     "t": "s. 38(1)",
+     "why": "Correct."
+    },
+    {
+     "t": "s. 44(1)",
+     "why": "s. 44(1) amends the TRAI Act."
+    }
+   ],
+   "answer": 2,
+   "cite": [
+    "s38.1"
+   ]
+  },
+  {
+   "id": "dr6-05",
+   "day": 6,
+   "topic": "sector",
+   "kind": "name",
+   "q": "Which provision lets the Government require a Fiduciary not to tell the customer about an information request?",
+   "options": [
+    {
+     "t": "s. 36",
+     "why": "s. 36 is the general power to call for information."
+    },
+    {
+     "t": "Rule 23(2)",
+     "why": "Correct."
+    },
+    {
+     "t": "s. 11(2)",
+     "why": "s. 11(2) carves law-enforcement sharing out of access answers."
+    },
+    {
+     "t": "s. 17(2)(a)",
+     "why": "s. 17(2)(a) exempts notified instrumentalities."
+    }
+   ],
+   "answer": 1,
+   "cite": [
+    "r23.2"
+   ]
+  },
+  {
+   "id": "dr6-06",
+   "day": 6,
+   "topic": "transfers",
+   "kind": "tf",
+   "q": "Under DPDP, a transfer to a country needs an adequacy finding by the Board.",
+   "answer": false,
+   "explain": "s. 16(1) is a negative list; there is no adequacy mechanism.",
+   "cite": [
+    "s16.1"
+   ]
+  },
+  {
+   "id": "dr6-07",
+   "day": 6,
+   "topic": "exemptions",
+   "kind": "tf",
+   "q": "Breach intimation under s. 8(6) applies to processing exempted under s. 17(1).",
+   "answer": false,
+   "explain": "s. 17(1) preserves only s. 8(1) and s. 8(5) from Chapter II.",
+   "cite": [
+    "s17.1"
+   ]
+  },
+  {
+   "id": "dr6-08",
+   "day": 6,
+   "topic": "exemptions",
+   "kind": "tf",
+   "q": "The research exemption is lost if the data is used to take a decision specific to a Data Principal.",
+   "answer": true,
+   "explain": "s. 17(2)(b).",
+   "cite": [
+    "s17.2"
+   ]
+  },
+  {
+   "id": "dr6-09",
+   "day": 6,
+   "topic": "exemptions",
+   "kind": "tf",
+   "q": "A startup notified under s. 17(3) need not take reasonable security safeguards.",
+   "answer": false,
+   "explain": "s. 17(3) lists s. 5, 8(3), 8(7), 10 and 11 only; s. 8(5) still applies.",
+   "cite": [
+    "s17.3"
+   ]
+  },
+  {
+   "id": "dr6-10",
+   "day": 6,
+   "topic": "sector",
+   "kind": "tf",
+   "q": "In a genuine conflict between the Act and another law, the Act prevails to the extent of the conflict.",
+   "answer": true,
+   "explain": "s. 38(2).",
+   "cite": [
+    "s38.2"
+   ]
+  },
+  {
+   "id": "dr6-11",
+   "day": 6,
+   "topic": "exemptions",
+   "kind": "error",
+   "q": "Find the error: \"Banks are fully exempt from DPDP when collecting overdue loans.\"",
+   "options": [
+    {
+     "t": "s. 17(1)(f) covers ascertaining a defaulter's finances only; security still applies.",
+     "why": "Correct."
+    },
+    {
+     "t": "Banks are exempt when collecting home loans, but not personal loans.",
+     "why": "No such limit."
+    },
+    {
+     "t": "The exemption applies only once the Board issues an order for it.",
+     "why": "It operates without an order."
+    },
+    {
+     "t": "Only NBFCs, not banks, can rely on the defaulter exemption.",
+     "why": "Financial institution has the IBC meaning."
+    }
+   ],
+   "answer": 0,
+   "cite": [
+    "s17.1"
+   ]
+  },
+  {
+   "id": "dr6-12",
+   "day": 6,
+   "topic": "gdpr",
+   "kind": "error",
+   "q": "Find the error: \"Like GDPR, DPDP lets individuals object to profiling and port their data.\"",
+   "options": [
+    {
+     "t": "DPDP adds a right to compensation.",
+     "why": "It does not."
+    },
+    {
+     "t": "Only portability is missing.",
+     "why": "Objection is missing too."
+    },
+    {
+     "t": "DPDP gives neither an objection right nor portability.",
+     "why": "Correct."
+    },
+    {
+     "t": "These rights apply only to SDFs.",
+     "why": "They do not exist under DPDP."
+    }
+   ],
+   "answer": 2,
+   "cite": [
+    "s11",
+    "s12",
+    "s13",
+    "s14"
+   ]
+  },
+  {
+   "id": "dr6-13",
+   "day": 6,
+   "topic": "transfers",
+   "kind": "error",
+   "q": "Find the error: \"From 13 May 2027, all personal data of Indian customers must be stored in India.\"",
+   "options": [
+    {
+     "t": "The date is 13 November 2026.",
+     "why": "The date is not the issue."
+    },
+    {
+     "t": "Only financial data must stay in India.",
+     "why": "DPDP itself has no such rule."
+    },
+    {
+     "t": "Localisation applies to all Fiduciaries with 1 crore users.",
+     "why": "No such rule."
+    },
+    {
+     "t": "DPDP has no general localisation; only SDFs for data the Government specifies (Rule 13(4)).",
+     "why": "Correct."
+    }
+   ],
+   "answer": 3,
+   "cite": [
+    "s16.1",
+    "r13.4"
+   ]
+  },
+  {
+   "id": "dr6-14",
+   "day": 6,
+   "topic": "exemptions",
+   "kind": "error",
+   "q": "Find the error: \"Regulators like the RBI must give notices and take consent before processing data they collect in inspections.\"",
+   "options": [
+    {
+     "t": "Regulators need the Board's approval before any inspection.",
+     "why": "No such approval."
+    },
+    {
+     "t": "s. 17(1)(b) exempts regulators' supervisory processing from notice and consent.",
+     "why": "Correct."
+    },
+    {
+     "t": "Regulators are Significant Data Fiduciaries by default under s. 10.",
+     "why": "No such rule."
+    },
+    {
+     "t": "Regulators fall outside India's jurisdiction for data protection.",
+     "why": "Incorrect."
+    }
+   ],
+   "answer": 1,
+   "cite": [
+    "s17.1"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "q6-01",
+   "set": "q-d6",
+   "day": 6,
+   "topic": "transfers",
+   "applied": true,
+   "q": "An insurer moves its policy data to a cloud region in Germany. Which DPDP step is required?",
+   "options": [
+    {
+     "t": "Obtain each policyholder's consent to the transfer.",
+     "why": "No transfer-specific consent is required."
+    },
+    {
+     "t": "Register the transfer with the Board.",
+     "why": "No registration exists."
+    },
+    {
+     "t": "Check Germany is not notified as restricted, and check sector rules under s. 16(2).",
+     "why": "Correct."
+    },
+    {
+     "t": "Sign EU standard contractual clauses approved by MeitY.",
+     "why": "Not required by DPDP."
+    }
+   ],
+   "answer": 2,
+   "cite": [
+    "s16.1",
+    "s16.2"
+   ]
+  },
+  {
+   "id": "q6-02",
+   "set": "q-d6",
+   "day": 6,
+   "topic": "exemptions",
+   "applied": true,
+   "q": "A bank processes a former employee's data to defend a wrongful-dismissal suit. Which provision fits best?",
+   "options": [
+    {
+     "t": "s. 17(1)(a), enforcing a legal right or claim.",
+     "why": "Correct."
+    },
+    {
+     "t": "s. 7(i), employment purposes.",
+     "why": "She is no longer an employee and the purpose is litigation."
+    },
+    {
+     "t": "s. 17(2)(b), research.",
+     "why": "Unrelated."
+    },
+    {
+     "t": "s. 17(1)(f), loan defaulters.",
+     "why": "Unrelated."
+    }
+   ],
+   "answer": 0,
+   "cite": [
+    "s17.1"
+   ]
+  },
+  {
+   "id": "q6-03",
+   "set": "q-d6",
+   "day": 6,
+   "topic": "exemptions",
+   "applied": true,
+   "q": "During a court-approved merger of two NBFCs, customer data moves to the merged entity. Which statement is correct?",
+   "options": [
+    {
+     "t": "Fresh consent is needed from every customer before transfer.",
+     "why": "s. 17(1)(e) exempts processing necessary for the scheme."
+    },
+    {
+     "t": "The merger must be approved by the Board.",
+     "why": "No Board approval exists."
+    },
+    {
+     "t": "The merged entity is exempt from DPDP permanently.",
+     "why": "Only processing necessary for the scheme is exempt."
+    },
+    {
+     "t": "Processing necessary for the approved scheme is exempt from most duties; security still applies.",
+     "why": "Correct: s. 17(1)(e)."
+    }
+   ],
+   "answer": 3,
+   "cite": [
+    "s17.1"
+   ]
+  },
+  {
+   "id": "q6-04",
+   "set": "q-d6",
+   "day": 6,
+   "topic": "sector",
+   "applied": true,
+   "q": "A SEBI-regulated broker says its SEBI cyber framework compliance means it can ignore DPDP. What is correct?",
+   "options": [
+    {
+     "t": "Correct: sector frameworks fully displace DPDP for regulated firms.",
+     "why": "s. 38(1): the Act is in addition."
+    },
+    {
+     "t": "Incorrect: DPDP applies in addition; only genuine conflicts favour DPDP.",
+     "why": "Correct: s. 38."
+    },
+    {
+     "t": "Correct, but only until 13 May 2028, when DPDP takes over.",
+     "why": "No such date."
+    },
+    {
+     "t": "Incorrect: SEBI's rules stop applying once DPDP is in force.",
+     "why": "They continue to apply."
+    }
+   ],
+   "answer": 1,
+   "cite": [
+    "s38.1",
+    "s38.2"
+   ]
+  },
+  {
+   "id": "q6-05",
+   "set": "q-d6",
+   "day": 6,
+   "topic": "gdpr",
+   "applied": false,
+   "q": "Which DPDP feature differs most from GDPR in day-to-day incident handling?",
+   "options": [
+    {
+     "t": "DPDP requires the DPO to sign every breach notice personally.",
+     "why": "Not required."
+    },
+    {
+     "t": "DPDP sets a 24-hour deadline for the detailed Board report.",
+     "why": "It is 72 hours for the detailed report."
+    },
+    {
+     "t": "DPDP requires notice of every breach to the Board and individuals.",
+     "why": "Correct."
+    },
+    {
+     "t": "DPDP requires breach notice only to the police, not the Board.",
+     "why": "Incorrect."
+    }
+   ],
+   "answer": 2,
+   "cite": [
+    "s8.6",
+    "r7"
+   ]
+  },
+  {
+   "id": "q6-06",
+   "set": "q-d6",
+   "day": 6,
+   "topic": "exemptions",
+   "applied": true,
+   "q": "A university analyses anonymised-at-source survey data on household debt for a published paper. Which provision is most relevant?",
+   "options": [
+    {
+     "t": "s. 17(1)(c), prevention of offences.",
+     "why": "Unrelated."
+    },
+    {
+     "t": "s. 7(d), legal duty to disclose to the State.",
+     "why": "Unrelated."
+    },
+    {
+     "t": "s. 17(1)(d), foreign contracts.",
+     "why": "Unrelated."
+    },
+    {
+     "t": "s. 17(2)(b) and Rule 16, research meeting Second Schedule standards.",
+     "why": "Correct, if no individual decisions follow."
+    }
+   ],
+   "answer": 3,
+   "cite": [
+    "s17.2",
+    "r16"
+   ]
+  },
+  {
+   "id": "q6-07",
+   "set": "q-d6",
+   "day": 6,
+   "topic": "sector",
+   "applied": true,
+   "q": "A designated government officer asks a bank for customer records for a Seventh Schedule purpose and orders confidentiality. A customer later asks the bank who it shared her data with. What should guide the bank?",
+   "options": [
+    {
+     "t": "Disclose everything: s. 11 overrides Rule 23 in every case.",
+     "why": "Rule 23(2) restricts disclosure; s. 11(2) may also apply."
+    },
+    {
+     "t": "Apply Rule 23(2) and s. 11(2) where relevant, after legal review.",
+     "why": "Correct."
+    },
+    {
+     "t": "Refuse every access request from that customer from now on.",
+     "why": "Only the restricted sharing is withheld."
+    },
+    {
+     "t": "Ask the Board for permission before answering the customer.",
+     "why": "Permission comes from the authorised person under Rule 23(2)."
+    }
+   ],
+   "answer": 1,
+   "cite": [
+    "r23.2",
+    "s11.2"
+   ]
+  },
+  {
+   "id": "q6-08",
+   "set": "q-d6",
+   "day": 6,
+   "topic": "exemptions",
+   "applied": false,
+   "q": "Which statement about s. 17(5) is correct?",
+   "options": [
+    {
+     "t": "Within five years, the Government may disapply provisions for a period.",
+     "why": "Correct."
+    },
+    {
+     "t": "It exempts every Fiduciary from the Act for its first five years.",
+     "why": "It is a power, not an automatic exemption."
+    },
+    {
+     "t": "It applies only to recognised startups, and to no other Fiduciary.",
+     "why": "Any Fiduciary or class."
+    },
+    {
+     "t": "It allows the Board to waive penalties for first-time breaches.",
+     "why": "Unrelated."
+    }
+   ],
+   "answer": 0,
+   "cite": [
+    "s17.5"
+   ]
+  },
+  {
+   "id": "q6-09",
+   "set": "q-d6",
+   "day": 6,
+   "topic": "gdpr",
+   "applied": true,
+   "q": "A multinational bank's global team proposes reusing its GDPR lawful-basis register for India, keeping \"contract\" and \"legitimate interests\" rows. What is your advice?",
+   "options": [
+    {
+     "t": "Keep it: the bases map directly to DPDP.",
+     "why": "DPDP has neither basis."
+    },
+    {
+     "t": "Keep it, but add a column for language of notice.",
+     "why": "The basis problem remains."
+    },
+    {
+     "t": "Re-map every row to consent or a specific s. 7 use.",
+     "why": "Correct."
+    },
+    {
+     "t": "Drop the register: DPDP does not need one.",
+     "why": "A register supports s. 8(4) and evidence."
+    }
+   ],
+   "answer": 2,
+   "cite": [
+    "s4.1",
+    "s7"
+   ]
+  },
+  {
+   "id": "q6-10",
+   "set": "q-d6",
+   "day": 6,
+   "topic": "transfers",
+   "applied": false,
+   "q": "As of 22 December 2026, how many countries are notified as restricted under s. 16(1)?",
+   "options": [
+    {
+     "t": "Three, notified with the Rules.",
+     "why": "None was notified."
+    },
+    {
+     "t": "All countries without adequacy.",
+     "why": "No adequacy concept."
+    },
+    {
+     "t": "Only countries under UN sanctions.",
+     "why": "None was notified."
+    },
+    {
+     "t": "None.",
+     "why": "Correct, per this app's checks."
+    }
+   ],
+   "answer": 3,
+   "cite": [
+    "s16.1"
+   ]
+  }
+ ],
+ "scenarios": [
+  {
+   "id": "sc-d6-1",
+   "day": 6,
+   "sector": "Bank",
+   "minutes": 10,
+   "title": "The bank's offshore analytics and collections",
+   "situation": "**Fictional.** Konkan Commercial Bank (fictional) plans to (1) send customer transaction data to its group's analytics hub in Dubai to build credit models, and (2) give its collection agencies full customer profiles of defaulters, including family contacts, relying on \"the defaulter exemption\".",
+   "ask": "Advise the bank's Chief Risk Officer on both plans.",
+   "model": "- **Transfer to Dubai:** allowed under s. 16(1) unless the UAE is notified as restricted (none is). Check sector data-location rules under s. 16(2) and any Rule 15 orders on foreign State access. The bank stays the Fiduciary; the hub is a Processor needing a valid contract (s. 8(2)) with security terms (Rule 6(1)(f)), unless the group uses the data for its own purposes.\n- **Credit models:** model building is not exempt research if used to score individuals (s. 17(2)(b)). It needs a ground (consent or a fitting s. 7 use) and accuracy controls (s. 8(3)).\n- **Collections:** s. 17(1)(f) covers ascertaining a defaulter's financial information, assets and liabilities, subject to disclosure rules in other laws. It does not clearly cover sharing family contacts or full profiles with agencies for pressure tactics. Agencies are Processors; the bank answers for them (s. 8(1)). Security still applies (s. 8(5)).\n- **Uncertainty:** the reach of s. 17(1)(f) and (a) in recovery is untested; sector conduct rules on recovery agents apply alongside.\n- **Actions:** contract and controls for the hub; minimum-necessary data sets for agencies; documented exemption analysis per collection activity.",
+   "cite": [
+    "s16.1",
+    "s16.2",
+    "r15",
+    "s8.2",
+    "r6.1.f",
+    "s17.2",
+    "s8.3",
+    "s17.1.f",
+    "s8.1",
+    "s8.5"
+   ],
+   "checklist": {
+    "issue": "Transfer is fine; collections data-sharing exceeds the exemption.",
+    "clause": "s. 16, s. 17(1)(f), s. 17(2)(b), s. 8(1)–(3), (5).",
+    "uncertainty": "Untested scope of s. 17(1)(f); sector conduct rules.",
+    "action": "Hub contract, minimum data for agencies, documented analysis.",
+    "business": "Lets the bank proceed while avoiding the risky part."
+   }
+  },
+  {
+   "id": "sc-d6-2",
+   "day": 6,
+   "sector": "Bank",
+   "minutes": 12,
+   "title": "The European parent's GDPR playbook",
+   "situation": "**Fictional.** The Indian subsidiary of a European bank (fictional) has been told by its parent to roll out the group GDPR playbook in India unchanged: legitimate-interests assessments, a breach-risk matrix that reports only high-risk breaches, a 16-year age threshold for minors, and transfer impact assessments for every vendor.",
+   "ask": "Tell the Indian CEO what must change, and why.",
+   "model": "- **Legitimate interests:** not a ground in India. Every processing activity must map to consent or a specific s. 7 use (s. 4(1)).\n- **Breach-risk matrix:** DPDP requires notice to the Board and every affected customer for every breach (s. 8(6), Rule 7). Keep the matrix for internal severity and content, not for deciding whether to report.\n- **Age threshold:** a child is anyone under 18 (s. 2(f)). Parental consent and the tracking and targeting ban apply to 16- and 17-year-olds (s. 9).\n- **Transfer impact assessments:** not required by DPDP (s. 16(1) negative list). Keep them if group policy wants them, but focus Indian effort on sector rules (s. 16(2)) and Rule 15.\n- **What carries over well:** records of processing, vendor due diligence, DPIA methods and security controls, mapped to s. 8(4), Rule 6 and (if notified) Rule 13.\n- **Uncertainty:** whether s. 7(a) can carry some processing the group puts under contract or legitimate interests; document the analysis.\n- **Framing:** India is stricter on breach and children, lighter on transfers.",
+   "cite": [
+    "s4.1",
+    "s7",
+    "s8.6",
+    "r7",
+    "s2.f",
+    "s9.1",
+    "s16.1",
+    "s16.2",
+    "r15",
+    "s8.4"
+   ],
+   "checklist": {
+    "issue": "Four GDPR habits that fail in India.",
+    "clause": "s. 4, s. 7, s. 8(6), Rule 7, s. 2(f), s. 9, s. 16.",
+    "uncertainty": "Reach of s. 7(a).",
+    "action": "Re-map grounds, report all breaches, under-18 flows, trim transfer work.",
+    "business": "Clear message to a parent organisation."
+   }
+  },
+  {
+   "id": "sc-d6-3",
+   "day": 6,
+   "sector": "Government",
+   "minutes": 12,
+   "title": "The government scheme and the research lab",
+   "situation": "**Fictional.** A State agriculture department (fictional) runs a crop-subsidy scheme through cooperative banks. It wants to share farmer data with a university lab to study yield and credit, and the lab also proposes to give the department a list of \"high-risk\" farmers for targeted inspection.",
+   "ask": "Advise the department.",
+   "model": "- **Subsidy processing:** the State may process data to provide subsidies under s. 7(b), following Rule 5 and the Second Schedule (lawful, necessary data, accuracy, retention, security, intimation with contact and rights link, accountability).\n- **State relief:** for State processing, s. 8(7) and s. 12(3) do not apply, nor s. 12(2) where no decision is made (s. 17(4)).\n- **Research:** the lab's yield and credit study can be exempt under s. 17(2)(b) and Rule 16 if it meets Second Schedule standards and is not used for decisions about specific farmers.\n- **The high-risk list fails that condition:** it is a decision specific to individuals, so the exemption does not cover it. That use needs its own basis, likely s. 7(c) (State function under law) with a clear legal mandate, and accuracy under s. 8(3) applies.\n- **Banks:** cooperative banks act as the department's Processors for scheme data and as Fiduciaries for their own banking; contracts must make the split clear.\n- **Uncertainty:** Rule 16 omits the Act's \"no specific decision\" condition; the Act's condition prevails.",
+   "cite": [
+    "s7",
+    "r5",
+    "rsch2",
+    "s17.4",
+    "s17.2",
+    "r16",
+    "s8.3",
+    "s8.2"
+   ],
+   "checklist": {
+    "issue": "Research exemption lost for the targeting list.",
+    "clause": "s. 7(b), Rule 5, s. 17(2)(b), Rule 16, s. 17(4).",
+    "uncertainty": "Rule 16 versus the Act's condition.",
+    "action": "Keep research aggregate; separate legal basis for inspections.",
+    "business": "Allows the study while stopping the risky use."
+   }
+  }
+ ],
+ "boardroom": [
+  {
+   "id": "br-30",
+   "day": 6,
+   "role": "CEO",
+   "q": "Can we move our data processing to a cheaper offshore centre?",
+   "model": "Under DPDP, yes, unless the destination country is blacklisted, and none is today. We stay responsible for security and compliance there. The real checks are our sector rules on where certain financial data must be stored, and any conditions on access by foreign governments.",
+   "followup": {
+    "q": "Do customers need to agree?",
+    "a": "No transfer-specific consent is required; the notice should still describe the processing accurately."
+   },
+   "cite": [
+    "s16.1",
+    "s16.2",
+    "r15",
+    "s8.1"
+   ]
+  },
+  {
+   "id": "br-31",
+   "day": 6,
+   "role": "CFO",
+   "q": "Does the defaulter exemption let collections use whatever data they want?",
+   "model": "No. It covers finding out a defaulter's financial position: income, assets and liabilities. It does not clearly cover sharing family contacts or full profiles with recovery agents. Agents are our processors, and we answer for what they do.",
+   "followup": {
+    "q": "What about litigation?",
+    "a": "Processing necessary to enforce a legal claim has its own exemption, but security obligations still apply."
+   },
+   "cite": [
+    "s17.1.f",
+    "s8.1"
+   ]
+  },
+  {
+   "id": "br-32",
+   "day": 6,
+   "role": "General Counsel",
+   "q": "If RBI rules and DPDP disagree, which wins?",
+   "model": "Usually there is no real conflict: DPDP applies in addition to RBI rules, and it expressly allows retention required by other laws. Only in a genuine conflict does DPDP prevail, to the extent of the conflict. Stricter sector rules on transfers are expressly preserved.",
+   "followup": {
+    "q": "Example of a real conflict?",
+    "a": "Hard to find so far. Most sector rules add duties rather than contradict DPDP."
+   },
+   "cite": [
+    "s38.1",
+    "s38.2",
+    "s16.2"
+   ]
+  },
+  {
+   "id": "br-33",
+   "day": 6,
+   "role": "DPO",
+   "q": "Our European parent wants us to use its GDPR playbook. Will that work?",
+   "model": "Partly. Records of processing, vendor diligence and security controls carry over. But four things must change: no legitimate interests, every breach reported, children are under 18, and transfer assessments are not required. A straight copy would leave us non-compliant on breach and children.",
+   "followup": {
+    "q": "Is India stricter or lighter overall?",
+    "a": "Stricter on breach and children, lighter on transfers, DPOs and individual rights."
+   },
+   "cite": [
+    "s4.1",
+    "s8.6",
+    "s2.f",
+    "s16.1"
+   ]
+  },
+  {
+   "id": "br-34",
+   "day": 6,
+   "role": "CISO",
+   "q": "The Government asks us for customer records and tells us not to inform anyone. Is that lawful?",
+   "model": "It can be. The Rules let the Government, through a designated officer, call for information for national security, legal functions and SDF assessment, and require confidentiality where security is at stake. We must verify the officer and purpose, log the request and route it through legal.",
+   "followup": {
+    "q": "Does it affect access requests?",
+    "a": "Yes. We may need to withhold that sharing from a customer's access answer; legal must decide case by case."
+   },
+   "cite": [
+    "r23",
+    "rsch7",
+    "s11.2"
+   ]
+  }
+ ]
+}

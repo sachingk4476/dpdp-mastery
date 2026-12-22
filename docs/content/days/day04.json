@@ -1,0 +1,807 @@
+{
+ "day": 4,
+ "date": "2026-12-26",
+ "theme": "Breach and enforcement",
+ "status": "ready",
+ "part": "A",
+ "summary": "What counts as a breach, who must be told and when, how DPDP intimation sits beside CERT-In and sector reporting, how the Board works, how penalties are fixed, and the routes out of a proceeding: voluntary undertakings, mediation and appeal.",
+ "core": [
+  "d4-l1",
+  "d4-l2",
+  "d4-l3",
+  "d4-l4",
+  "d4-l5",
+  "d4-sc1",
+  "d4-q"
+ ],
+ "deeper": [
+  "d4-l6",
+  "d4-cards",
+  "d4-drill",
+  "d4-sc2",
+  "d4-sc3"
+ ],
+ "blocks": [
+  {
+   "id": "d4-l1",
+   "type": "lesson",
+   "title": "Every breach counts",
+   "minutes": 12,
+   "topic": "breach",
+   "screens": [
+    {
+     "point": "Every personal data breach must be intimated to the Board and to each affected Data Principal. There is no materiality threshold.",
+     "body": [
+      {
+       "tag": "Law",
+       "text": "s. 8(6): in the event of a personal data breach, the Fiduciary shall give the Board and each affected Data Principal intimation of the breach in the prescribed form and manner. s. 2(u) defines breach as any unauthorised processing or accidental disclosure, acquisition, sharing, use, alteration, destruction or loss of access that compromises confidentiality, integrity or availability.",
+       "cite": [
+        "s8.6",
+        "s2.u"
+       ]
+      },
+      {
+       "tag": "Interpretation",
+       "text": "Neither s. 8(6) nor Rule 7 contains a risk, harm or volume test. A misdirected email to one customer, a lost unencrypted laptop and a four-hour ransomware outage are all reportable. Some commentators argue for a practical de minimis reading; nothing in the text supports it.",
+       "cite": [
+        "s8.6",
+        "r7"
+       ],
+       "silent": true
+      },
+      {
+       "tag": "Law",
+       "text": "Failure to give notice to the Board or affected Data Principals carries up to ₹200 crore (Schedule item 2), separately from any penalty for the underlying security failure (item 1).",
+       "cite": [
+        "asch.2",
+        "asch.1"
+       ]
+      }
+     ],
+     "clause": [
+      "s8.6"
+     ],
+     "client": "Incident response plans built on GDPR's \"likely to result in a risk\" test must be rewritten. Volume will rise: plan for many small notifications, not a few large ones.",
+     "check": {
+      "q": "A bank emails one customer's loan statement to the wrong customer, who deletes it at once. Under DPDP, what must the bank do?",
+      "options": [
+       {
+        "t": "Nothing: the recipient deleted it, so no harm resulted.",
+        "why": "No harm threshold exists."
+       },
+       {
+        "t": "Record it internally; report only breaches affecting 1,000 or more people.",
+        "why": "No volume threshold exists."
+       },
+       {
+        "t": "Report it to CERT-In only, since it is a cyber incident.",
+        "why": "DPDP intimation is a separate duty to the Board and individuals."
+       },
+       {
+        "t": "Intimate the Board and the affected customer under s. 8(6) and Rule 7.",
+        "why": "Correct: every breach is reportable."
+       }
+      ],
+      "answer": 3
+     }
+    },
+    {
+     "point": "The clock starts on becoming aware. The duty sits with the Fiduciary, even when the breach happens at a processor.",
+     "body": [
+      {
+       "tag": "Law",
+       "text": "Rule 7(1) and (2) both run \"on becoming aware of any personal data breach\". The Fiduciary must intimate, including for breaches in processing undertaken on its behalf (s. 8(1)).",
+       "cite": [
+        "r7.1",
+        "r7.2",
+        "s8.1"
+       ]
+      },
+      {
+       "tag": "Interpretation",
+       "text": "\"Becoming aware\" is not defined. The safer reading is the point when the Fiduciary, or its processor acting for it, has reasonable certainty that a breach involving personal data occurred, not the end of a full investigation. Processor contracts must require immediate notice so the Fiduciary's clock is not lost.",
+       "cite": [
+        "r7.2"
+       ],
+       "silent": true
+      }
+     ],
+     "clause": [
+      "r7.2"
+     ],
+     "client": "Write a hard SLA into every processor contract: notice to the Fiduciary within hours of discovery, with a named contact and a template.",
+     "check": {
+      "q": "A cloud processor discovers a breach of a bank's customer data on Monday but tells the bank on Friday. What is the bank's position?",
+      "options": [
+       {
+        "t": "The bank's duties start Friday; the processor bears all consequences of delay.",
+        "why": "The bank remains responsible under s. 8(1); contract terms decide cost-sharing."
+       },
+       {
+        "t": "The bank remains responsible; it must act at once and fix the contract notice terms.",
+        "why": "Correct: s. 8(1), Rule 7."
+       },
+       {
+        "t": "The processor must report to the Board directly, so the bank need not.",
+        "why": "Rule 7 places the duty on the Fiduciary."
+       },
+       {
+        "t": "No duty arises because the bank did not cause the breach.",
+        "why": "s. 8(6) applies to breaches in processing on its behalf too."
+       }
+      ],
+      "answer": 1
+     }
+    }
+   ],
+   "cxo": {
+    "text": "Under this law every personal data breach must be reported, both to the Data Protection Board and to every affected customer. There is no seriousness threshold: one misdirected email counts. Not reporting can cost up to ₹200 crore on top of any penalty for the breach itself, and we remain responsible even when the breach happens at a vendor.",
+    "cite": [
+     "s8.6",
+     "asch.2",
+     "s8.1"
+    ]
+   }
+  },
+  {
+   "id": "d4-l2",
+   "type": "lesson",
+   "title": "Rule 7: who is told what, and when",
+   "minutes": 16,
+   "topic": "breach",
+   "screens": [
+    {
+     "point": "Each affected Data Principal: without delay, in plain language, with five items.",
+     "body": [
+      {
+       "tag": "Law",
+       "text": "Rule 7(1): on becoming aware, intimate each affected Data Principal, to the best of the Fiduciary's knowledge, concisely, clearly, plainly and without delay, through her user account or a registered mode of communication, giving (a) a description of the breach (nature, extent, timing); (b) relevant likely consequences; (c) mitigation measures taken or being taken; (d) safety measures she may take; (e) business contact information of a person who can respond to queries.",
+       "cite": [
+        "r7.1"
+       ]
+      },
+      {
+       "tag": "Interpretation",
+       "text": "\"To the best of its knowledge\" allows an early notice with incomplete facts, followed by updates. A notice that only says \"an incident occurred\" fails items (b) and (d).",
+       "cite": [
+        "r7.1"
+       ]
+      }
+     ],
+     "clause": [
+      "r7.1"
+     ],
+     "client": "Pre-approve customer notice templates by breach type (card data, account takeover, misdirected mail, outage) with the five Rule 7(1) items, in the main customer languages.",
+     "check": {
+      "q": "Which item must a Rule 7(1) notice to an affected customer include?",
+      "options": [
+       {
+        "t": "The name of the employee or vendor responsible for the breach.",
+        "why": "Not required in the customer notice; findings about the person go to the Board under Rule 7(2)(b)(iv)."
+       },
+       {
+        "t": "The safety measures she may take to protect her interests.",
+        "why": "Correct: Rule 7(1)(d)."
+       },
+       {
+        "t": "A copy of the report sent to CERT-In.",
+        "why": "Not required."
+       },
+       {
+        "t": "The penalty the Fiduciary expects the Board to impose.",
+        "why": "Not required."
+       }
+      ],
+      "answer": 1
+     }
+    },
+    {
+     "point": "The Board: an intimation without delay, then a detailed report within 72 hours.",
+     "body": [
+      {
+       "tag": "Law",
+       "text": "Rule 7(2)(a): without delay, a description of the breach including its nature, extent, timing and location, and the likely impact. Rule 7(2)(b): within seventy-two hours of becoming aware, or a longer period the Board allows on a written request: (i) updated and detailed information; (ii) broad facts on events, circumstances and reasons; (iii) mitigation measures; (iv) any findings about the person who caused the breach; (v) remedial measures to prevent recurrence; (vi) a report on the intimations given to affected Data Principals.",
+       "cite": [
+        "r7.2"
+       ]
+      },
+      {
+       "tag": "Interpretation",
+       "text": "Item (vi) means customer notices should normally go out within the 72 hours, so the report can describe them. The extension needs a written request; asking early, with reasons, is better than missing the deadline.",
+       "cite": [
+        "r7.2"
+       ]
+      }
+     ],
+     "clause": [
+      "r7.2"
+     ],
+     "client": "The incident runbook needs two Board outputs: a short first intimation within hours, and a detailed report by hour 72, which includes evidence of customer notices.",
+     "check": {
+      "q": "When is the detailed report to the Board due?",
+      "options": [
+       {
+        "t": "Within 6 hours of noticing the incident, as a full report.",
+        "why": "That is CERT-In's reporting window."
+       },
+       {
+        "t": "Within 30 days of the end of the internal investigation.",
+        "why": "No such period in Rule 7."
+       },
+       {
+        "t": "Within 72 hours of becoming aware, or longer if the Board allows.",
+        "why": "Correct: Rule 7(2)(b)."
+       },
+       {
+        "t": "Only when the Board asks for it after the first intimation.",
+        "why": "It is mandatory."
+       }
+      ],
+      "answer": 2
+     }
+    },
+    {
+     "point": "Who counts as \"affected\", and what if the Fiduciary cannot reach them?",
+     "body": [
+      {
+       "tag": "Interpretation",
+       "text": "\"Each affected Data Principal\" is not defined. A reasonable reading covers every person whose data was within the scope of the breach, not only those likely to suffer harm. Where scope is uncertain, notify the wider group.",
+       "cite": [
+        "s8.6",
+        "r7.1"
+       ],
+       "silent": true
+      },
+      {
+       "tag": "Interpretation",
+       "text": "Rule 7(1) requires notice through the user account or a registered mode of communication. The Rules give no substitute method (such as public notice) where contact details are missing or stale. Record the attempts and, where scale demands, consider public communication as a supplement.",
+       "cite": [
+        "r7.1"
+       ],
+       "silent": true
+      }
+     ],
+     "clause": [
+      "r7.1"
+     ],
+     "client": "Contact data quality is a breach-readiness control: stale phone numbers and emails make Rule 7(1) impossible to meet.",
+     "check": {
+      "q": "A breach exposes a database of 5 lakh customers, but only 20,000 records show signs of misuse. Whom should the Fiduciary notify?",
+      "options": [
+       {
+        "t": "All 5 lakh: every person whose data was within the breach is affected.",
+        "why": "Correct reading; no harm test exists."
+       },
+       {
+        "t": "Only the 20,000 with signs of misuse.",
+        "why": "Rule 7 has no harm filter."
+       },
+       {
+        "t": "Nobody, until misuse is confirmed by investigation.",
+        "why": "Notice is due without delay on becoming aware."
+       },
+       {
+        "t": "Only the Board; customers are notified only on the Board's direction.",
+        "why": "Rule 7(1) requires direct customer notice."
+       }
+      ],
+      "answer": 0
+     }
+    }
+   ],
+   "cxo": {
+    "text": "When a breach happens, we tell every affected customer without delay, in plain language, what happened, what it means for them and what they should do. We tell the Board immediately, then send a detailed report within 72 hours, including proof we have notified customers. Our playbook and templates must make that achievable on a weekend.",
+    "cite": [
+     "r7.1",
+     "r7.2"
+    ]
+   }
+  },
+  {
+   "id": "d4-l3",
+   "type": "lesson",
+   "title": "CERT-In and sector reporting alongside DPDP",
+   "minutes": 12,
+   "topic": "breach",
+   "screens": [
+    {
+     "point": "DPDP intimation, CERT-In reporting and sector reporting are separate duties with separate clocks.",
+     "body": [
+      {
+       "tag": "Law",
+       "text": "CERT-In's directions of 28 April 2022 require reporting of specified cyber incidents to CERT-In within six hours of noticing them. The Act applies in addition to other laws (s. 38(1)).",
+       "cite": [
+        "ext:certin-2022",
+        "s38.1"
+       ]
+      },
+      {
+       "tag": "Law",
+       "text": "For insurers, IRDAI's circular of 13 June 2023 reiterates that cyber incidents must be reported to CERT-In within six hours with a copy to IRDAI, and that details must be shared with IRDAI within 24 hours.",
+       "cite": [
+        "ext:irdai-circ-2023",
+        "ext:irdai-ics-2023"
+       ]
+      },
+      {
+       "tag": "Interpretation",
+       "text": "Banks, NBFCs and market intermediaries also have their own regulators' incident-reporting requirements. This app does not set out their timelines because they could not be confirmed from an official page; check the current RBI and SEBI directions for each client.",
+       "cite": [
+        "s38.1"
+       ],
+       "silent": true
+      }
+     ],
+     "clause": [
+      "s38.1"
+     ],
+     "client": "One incident can trigger four or more reports: CERT-In (6 hours), the sector regulator, the Board (without delay, then 72 hours) and every affected customer. A single incident log should drive all of them.",
+     "check": {
+      "q": "An insurer suffers a ransomware attack affecting policyholder data. Which set of reports is correct?",
+      "options": [
+       {
+        "t": "Only CERT-In, which then informs both the Board and IRDAI.",
+        "why": "Each duty is separate; CERT-In does not report for the insurer."
+       },
+       {
+        "t": "Only the Board, which replaces CERT-In reporting from May 2027.",
+        "why": "s. 38(1): the Act applies in addition."
+       },
+       {
+        "t": "CERT-In in 6 hours, copy to IRDAI; Board and each policyholder.",
+        "why": "Correct."
+       },
+       {
+        "t": "Only IRDAI, as the sector regulator that oversees all insurers.",
+        "why": "CERT-In and DPDP duties also apply."
+       }
+      ],
+      "answer": 2
+     }
+    },
+    {
+     "point": "Not every CERT-In incident is a DPDP breach, and not every DPDP breach is a CERT-In incident.",
+     "body": [
+      {
+       "tag": "Interpretation",
+       "text": "A DDoS attack with no effect on personal data may be a CERT-In reportable incident but not a DPDP breach. An employee emailing a customer list to her personal account is a DPDP breach (unauthorised processing) but may not be a listed CERT-In incident type. Triage must ask both questions.",
+       "cite": [
+        "s2.u",
+        "ext:certin-2022"
+       ],
+       "silent": true
+      }
+     ],
+     "clause": [
+      "s2.u"
+     ],
+     "client": "Add a single triage question to the incident form: \"Is personal data involved, in any way, including availability?\" If yes, the DPDP track starts.",
+     "check": {
+      "q": "Which event is a DPDP breach but may not be a CERT-In reportable incident?",
+      "options": [
+       {
+        "t": "A DDoS attack that slows the website but touches no personal data.",
+        "why": "No personal data involved."
+       },
+       {
+        "t": "Defacement of a marketing page that holds no personal data.",
+        "why": "No personal data involved."
+       },
+       {
+        "t": "Scanning of the bank's network ports by an unknown party.",
+        "why": "No personal data compromised."
+       },
+       {
+        "t": "A relationship manager taking a client list to a competitor.",
+        "why": "Correct: unauthorised processing under s. 2(u)."
+       }
+      ],
+      "answer": 3
+     }
+    }
+   ],
+   "cxo": {
+    "text": "A single incident can mean several reports: CERT-In within six hours, our sector regulator under its own rules, the Data Protection Board without delay and again within 72 hours, and every affected customer. These run in parallel, to different audiences, so our incident team needs one playbook that drives all of them from the same facts.",
+    "cite": [
+     "ext:certin-2022",
+     "r7",
+     "s38.1"
+    ]
+   }
+  },
+  {
+   "id": "d4-l4",
+   "type": "lesson",
+   "title": "The Data Protection Board",
+   "minutes": 16,
+   "topic": "board",
+   "screens": [
+    {
+     "point": "A digital-first adjudicator, not a supervisory regulator: it acts on intimations, complaints and references.",
+     "body": [
+      {
+       "tag": "Law",
+       "text": "s. 18: the Board is established by notification as a body corporate. s. 19: a Chairperson and Members appointed by the Central Government, with at least one legal expert. s. 28(1) and Rule 20: it functions as an independent body and, as far as practicable, as a digital office.",
+       "cite": [
+        "s18",
+        "s19",
+        "s28.1",
+        "r20"
+       ]
+      },
+      {
+       "tag": "Law",
+       "text": "s. 27(1): the Board acts (a) on a breach intimation under s. 8(6), directing urgent remedial measures and inquiring; (b) on a Data Principal's complaint, or a reference from Government or a court direction; (c) on complaints against Consent Managers; (d) on breaches of Consent Manager registration conditions; (e) on a Government reference about intermediaries under s. 37(2).",
+       "cite": [
+        "s27.1"
+       ]
+      },
+      {
+       "tag": "Interpretation",
+       "text": "The Board has no general power of audit or own-motion investigation in s. 27. Its triggers are intimations, complaints and references. This app found no official notice of appointment of the Chairperson or Members as of 22 December 2026.",
+       "cite": [
+        "s27.1"
+       ],
+       "silent": true
+      }
+     ],
+     "clause": [
+      "s27.1"
+     ],
+     "client": "The Board will learn about most clients through their own breach intimations and customer complaints. Grievance handling and breach reporting quality shape regulatory exposure more than anything else.",
+     "check": {
+      "q": "Which is NOT a trigger for Board action under s. 27(1)?",
+      "options": [
+       {
+        "t": "A Fiduciary's breach intimation under s. 8(6).",
+        "why": "s. 27(1)(a)."
+       },
+       {
+        "t": "A Data Principal's complaint about a breach of her rights.",
+        "why": "s. 27(1)(b)."
+       },
+       {
+        "t": "The Board's own decision to audit a randomly chosen bank.",
+        "why": "Correct: s. 27 gives no own-motion audit power."
+       },
+       {
+        "t": "A reference from the Central Government or a State Government.",
+        "why": "s. 27(1)(b)."
+       }
+      ],
+      "answer": 2
+     }
+    },
+    {
+     "point": "Inquiry: sufficient grounds, natural justice, civil-court powers, interim orders, then close or penalise.",
+     "body": [
+      {
+       "tag": "Law",
+       "text": "s. 28: the Board decides if there are sufficient grounds (else closes with reasons); inquires following natural justice; has civil court powers to summon, take evidence and inspect data and documents (s. 28(7)); must not take custody of equipment that disrupts day-to-day functioning (s. 28(8)); may issue interim orders after a hearing (s. 28(10)); and at the end either closes or proceeds to penalty under s. 33 (s. 28(11)). False or frivolous complaints can draw a warning or costs (s. 28(12)).",
+       "cite": [
+        "s28"
+       ]
+      },
+      {
+       "tag": "Law",
+       "text": "s. 27(2): after a hearing and with recorded reasons, the Board may issue binding directions. s. 27(1)(a): on a breach intimation, it may direct urgent remedial or mitigation measures.",
+       "cite": [
+        "s27.2",
+        "s27.1"
+       ]
+      }
+     ],
+     "clause": [
+      "s28"
+     ],
+     "client": "Evidence wins inquiries. Keep consent logs, notices, Rule 6 control evidence, incident timelines and grievance records in a form you can produce quickly.",
+     "check": {
+      "q": "During an inquiry, which action can the Board NOT take under s. 28?",
+      "options": [
+       {
+        "t": "Summon an officer of the Fiduciary and examine her on oath.",
+        "why": "s. 28(7)(a)."
+       },
+       {
+        "t": "Inspect any data, book, document or register.",
+        "why": "s. 28(7)(c)."
+       },
+       {
+        "t": "Issue interim orders after giving the person a hearing.",
+        "why": "s. 28(10)."
+       },
+       {
+        "t": "Seize servers in a way that halts the bank's daily operations.",
+        "why": "Correct: s. 28(8) bars this."
+       }
+      ],
+      "answer": 3
+     }
+    }
+   ],
+   "cxo": {
+    "text": "The Data Protection Board is a digital adjudicator, not an inspector. It acts when we report a breach, when a customer complains, or when government refers a matter. It has civil-court powers to summon people and inspect our records, so our best defence is clean evidence: consent logs, security controls, incident timelines and grievance records.",
+    "cite": [
+     "s27.1",
+     "s28"
+    ]
+   }
+  },
+  {
+   "id": "d4-l5",
+   "type": "lesson",
+   "title": "Penalties: the Schedule and the s. 33 factors",
+   "minutes": 14,
+   "topic": "penalties",
+   "screens": [
+    {
+     "point": "Seven penalty heads with fixed maximums. The Board imposes a penalty only if the breach is \"significant\".",
+     "body": [
+      {
+       "tag": "Law",
+       "text": "s. 33(1): if, on concluding an inquiry, the Board determines a breach is significant, it may, after a hearing, impose a monetary penalty specified in the Schedule. Schedule maximums: (1) security safeguards ₹250 crore; (2) breach notice ₹200 crore; (3) children ₹200 crore; (4) SDF obligations ₹150 crore; (5) Data Principal duties under s. 15 ₹10,000; (6) breach of a voluntary undertaking, up to the amount for the original breach; (7) any other breach ₹50 crore.",
+       "cite": [
+        "s33.1",
+        "asch"
+       ]
+      },
+      {
+       "tag": "Interpretation",
+       "text": "\"Significant\" is not defined. It gives the Board a threshold below which it may close proceedings without a penalty, but it is not a threshold for reporting a breach (s. 8(6) has none).",
+       "cite": [
+        "s33.1",
+        "s8.6"
+       ],
+       "silent": true
+      },
+      {
+       "tag": "Law",
+       "text": "s. 34: penalties are credited to the Consolidated Fund of India. The Act gives affected individuals no right to compensation.",
+       "cite": [
+        "s34"
+       ]
+      }
+     ],
+     "clause": [
+      "asch"
+     ],
+     "client": "Penalty exposure is per instance and capped by head, not by turnover. A single incident can attract item 1 (safeguards) and item 2 (notice) together.",
+     "check": {
+      "q": "A bank fails to protect data AND fails to notify affected customers of the resulting breach. What is the maximum exposure under the Schedule?",
+      "options": [
+       {
+        "t": "Up to ₹250 crore in total, because only the highest head applies.",
+        "why": "Different breaches fall under different heads."
+       },
+       {
+        "t": "Up to ₹250 crore under item 1 and up to ₹200 crore under item 2.",
+        "why": "Correct: two separate breaches, two heads."
+       },
+       {
+        "t": "Up to 4% of global turnover.",
+        "why": "GDPR concept; DPDP uses fixed maximums."
+       },
+       {
+        "t": "Up to ₹50 crore, because the residual head covers both.",
+        "why": "Items 1 and 2 are specific heads."
+       }
+      ],
+      "answer": 1
+     }
+    },
+    {
+     "point": "Seven factors decide the amount, including mitigation and proportionality.",
+     "body": [
+      {
+       "tag": "Law",
+       "text": "s. 33(2): the Board must have regard to (a) nature, gravity and duration; (b) type and nature of personal data affected; (c) repetitive nature; (d) gain realised or loss avoided; (e) mitigation action, and its timeliness and effectiveness; (f) whether the penalty is proportionate and effective, to secure observance and deter breach; (g) likely impact of the penalty on the person.",
+       "cite": [
+        "s33.2"
+       ]
+      },
+      {
+       "tag": "Interpretation",
+       "text": "Factor (e) rewards prompt, effective response, so a well-run incident response directly reduces exposure. Factor (b) is where the absence of a sensitive-data category is softened: health, financial and children's data will push penalties up.",
+       "cite": [
+        "s33.2"
+       ]
+      }
+     ],
+     "clause": [
+      "s33.2"
+     ],
+     "client": "Every hour of incident response is also penalty mitigation evidence. Log decisions and timings during the incident, not after.",
+     "check": {
+      "q": "Which factor is NOT listed in s. 33(2) for fixing a penalty?",
+      "options": [
+       {
+        "t": "Whether the person realised a gain or avoided a loss.",
+        "why": "s. 33(2)(d)."
+       },
+       {
+        "t": "The likely impact of the penalty on the person.",
+        "why": "s. 33(2)(g)."
+       },
+       {
+        "t": "The Fiduciary's global annual turnover.",
+        "why": "Correct: turnover is not a listed factor."
+       },
+       {
+        "t": "The timeliness and effectiveness of mitigation action.",
+        "why": "s. 33(2)(e)."
+       }
+      ],
+      "answer": 2
+     }
+    }
+   ],
+   "cxo": {
+    "text": "Penalties are fixed maximums per breach: up to ₹250 crore for weak security, ₹200 crore for failing to notify or for children's data, ₹150 crore for large-platform duties, ₹50 crore for the rest. One incident can trigger more than one. The Board weighs gravity, data type, repetition, gain, and how fast and well we responded.",
+    "cite": [
+     "asch",
+     "s33.2"
+    ]
+   }
+  },
+  {
+   "id": "d4-l6",
+   "type": "lesson",
+   "title": "Ways out: voluntary undertakings, mediation, appeals",
+   "minutes": 14,
+   "topic": "board",
+   "screens": [
+    {
+     "point": "A voluntary undertaking accepted by the Board bars further proceedings on its contents, unless it is breached.",
+     "body": [
+      {
+       "tag": "Law",
+       "text": "s. 32: at any stage of a s. 28 proceeding, the Board may accept a voluntary undertaking, which may include taking or refraining from action within a set time, and publicising it. Acceptance bars proceedings on its contents (s. 32(4)). Breaching a term is deemed a breach of the Act and can lead to a penalty up to the amount for the original breach (s. 32(5), Schedule item 6).",
+       "cite": [
+        "s32",
+        "asch.6"
+       ]
+      },
+      {
+       "tag": "Law",
+       "text": "s. 31: if the Board thinks a complaint can be resolved by mediation, it may direct the parties to attempt it, with a mediator they agree on or as provided by law.",
+       "cite": [
+        "s31"
+       ]
+      }
+     ],
+     "clause": [
+      "s32"
+     ],
+     "client": "A voluntary undertaking is a negotiated exit: commit to specific remediation by specific dates. It is only valuable if the client can deliver it.",
+     "check": {
+      "q": "What is the effect of the Board accepting a voluntary undertaking?",
+      "options": [
+       {
+        "t": "It bars proceedings on its contents, unless a term is breached.",
+        "why": "Correct: s. 32(4) and (5)."
+       },
+       {
+        "t": "It is an admission of guilt that fixes the maximum penalty.",
+        "why": "Not an admission; it bars proceedings on its contents."
+       },
+       {
+        "t": "It has no legal effect until the Appellate Tribunal confirms it.",
+        "why": "No confirmation is needed."
+       },
+       {
+        "t": "It exempts the Fiduciary from the Act for five years.",
+        "why": "No such exemption."
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "point": "Appeal to TDSAT within 60 days; no civil court jurisdiction; repeat offenders risk blocking.",
+     "body": [
+      {
+       "tag": "Law",
+       "text": "s. 29: appeal against a Board order or direction to the Appellate Tribunal (TDSAT, s. 2(a)) within sixty days, extendable for sufficient cause; the Tribunal endeavours to decide within six months. Rule 22: appeals are filed digitally. s. 30: Tribunal orders are executable as civil court decrees. s. 39: no civil court jurisdiction or injunction on matters within the Board's powers.",
+       "cite": [
+        "s29",
+        "r22",
+        "s30",
+        "s39"
+       ]
+      },
+      {
+       "tag": "Law",
+       "text": "s. 37: after penalties on a Fiduciary in two or more instances, the Board may refer the case and advise blocking in the public interest; the Central Government may, after a hearing, order public access to the Fiduciary's computer resource blocked.",
+       "cite": [
+        "s37.1"
+       ]
+      }
+     ],
+     "clause": [
+      "s29"
+     ],
+     "client": "For consumer-facing platforms, the s. 37 blocking power is the real deterrent: two penalties open the door to being switched off in India.",
+     "check": {
+      "q": "Within what period must an appeal against a Board order normally be filed?",
+      "options": [
+       {
+        "t": "30 days, before the Supreme Court.",
+        "why": "Appeals go to TDSAT, within 60 days."
+       },
+       {
+        "t": "90 days, before the High Court.",
+        "why": "Wrong forum and period."
+       },
+       {
+        "t": "60 days, before the Appellate Tribunal (TDSAT).",
+        "why": "Correct: s. 29(2)."
+       },
+       {
+        "t": "6 months, before the Central Government.",
+        "why": "Six months is the Tribunal's target for disposal."
+       }
+      ],
+      "answer": 2
+     }
+    }
+   ],
+   "cxo": {
+    "text": "If the Board opens a case, we have options: offer a voluntary undertaking to fix the issue, which ends proceedings on those points if we deliver; accept mediation where offered; or appeal any order to the telecom appellate tribunal within 60 days. Repeat penalties carry a real risk: the Government can block a platform's public access.",
+    "cite": [
+     "s32",
+     "s31",
+     "s29",
+     "s37.1"
+    ]
+   }
+  },
+  {
+   "id": "d4-sc1",
+   "type": "scenario",
+   "title": "Scenario: the bank's weekend ransomware attack",
+   "minutes": 10,
+   "ref": "sc-d4-1"
+  },
+  {
+   "id": "d4-q",
+   "type": "quiz",
+   "title": "Day 4 quiz",
+   "minutes": 10,
+   "ref": "q-d4"
+  },
+  {
+   "id": "d4-cards",
+   "type": "cards",
+   "title": "Day 4 flashcards",
+   "minutes": 10,
+   "filter": {
+    "day": 4
+   },
+   "limit": 25
+  },
+  {
+   "id": "d4-drill",
+   "type": "drill",
+   "title": "Day 4 clause drills",
+   "minutes": 12,
+   "filter": {
+    "day": 4
+   },
+   "limit": 12
+  },
+  {
+   "id": "d4-sc2",
+   "type": "scenario",
+   "title": "Scenario: the payments app and the insider",
+   "minutes": 12,
+   "ref": "sc-d4-2"
+  },
+  {
+   "id": "d4-sc3",
+   "type": "scenario",
+   "title": "Scenario: the hospital's Board inquiry",
+   "minutes": 12,
+   "ref": "sc-d4-3"
+  }
+ ]
+}

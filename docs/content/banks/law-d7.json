@@ -1,0 +1,891 @@
+{
+ "cards": [
+  {
+   "id": "c7-01",
+   "day": 7,
+   "topic": "boardroom",
+   "front": "The three dates to give a board.",
+   "back": "13 November 2025 (definitions, Board); 13 November 2026 (Consent Manager registration); 13 May 2027 (all duties, rights and penalties).",
+   "cite": [
+    "r1.2",
+    "r1.4"
+   ]
+  },
+  {
+   "id": "c7-02",
+   "day": 7,
+   "topic": "boardroom",
+   "front": "The penalty heads in one line.",
+   "back": "Security ₹250 cr; breach notice ₹200 cr; children ₹200 cr; SDF ₹150 cr; voluntary undertaking up to the original amount; individuals' duties ₹10,000; anything else ₹50 cr.",
+   "cite": [
+    "asch"
+   ]
+  },
+  {
+   "id": "c7-03",
+   "day": 7,
+   "topic": "boardroom",
+   "front": "The five GDPR habits to unlearn.",
+   "back": "Legitimate interests; sensitive data category; risk threshold for breach reporting; portability and objection rights; turnover-based fines.",
+   "cite": [
+    "s4.1",
+    "s2.t",
+    "s8.6",
+    "asch"
+   ]
+  },
+  {
+   "id": "c7-04",
+   "day": 7,
+   "topic": "boardroom",
+   "front": "Where is India stricter than GDPR?",
+   "back": "Breach reporting (every breach, to the Board and each individual) and children (everyone under 18, no tracking or targeted ads).",
+   "cite": [
+    "s8.6",
+    "s2.f",
+    "s9.3"
+   ]
+  },
+  {
+   "id": "c7-05",
+   "day": 7,
+   "topic": "boardroom",
+   "front": "Where is India lighter than GDPR?",
+   "back": "Transfers (negative list), DPOs (only for SDFs), individual rights (no portability or objection), and no compensation right.",
+   "cite": [
+    "s16.1",
+    "s10.2",
+    "s34"
+   ]
+  },
+  {
+   "id": "c7-06",
+   "day": 7,
+   "topic": "boardroom",
+   "front": "The key numbers in the Rules.",
+   "back": "72 hours (detailed breach report); 1 year (logs and data, Rule 8(3)); 90 days (grievance cap); 48 hours (erasure warning); 3 years (Third Schedule inactivity); 7 years (Consent Manager records).",
+   "cite": [
+    "r7.2",
+    "r8.3",
+    "r14.3",
+    "r8.2",
+    "rsch3",
+    "rsch1.B"
+   ]
+  },
+  {
+   "id": "c7-07",
+   "day": 7,
+   "topic": "boardroom",
+   "front": "What can a repeat offender face beyond penalties?",
+   "back": "Blocking of public access to its platform in India, on the Board's reference after penalties in two or more instances (s. 37).",
+   "cite": [
+    "s37.1"
+   ]
+  },
+  {
+   "id": "c7-08",
+   "day": 7,
+   "topic": "boardroom",
+   "front": "Who enforces DPDP, and how does it learn of problems?",
+   "back": "The Data Protection Board: through breach intimations, complaints, and Government or court references (s. 27(1)). No own-motion audit power.",
+   "cite": [
+    "s27.1"
+   ]
+  },
+  {
+   "id": "c7-09",
+   "day": 7,
+   "topic": "commencement",
+   "front": "What came into force on 6 October 2026?",
+   "back": "The Removal of Difficulties Order (S.O. 5458(E)): textual changes to s. 9(1) and s. 10(2)(c)(ii).",
+   "cite": [
+    "s43",
+    "s9.1",
+    "s10.2"
+   ]
+  },
+  {
+   "id": "c7-10",
+   "day": 7,
+   "topic": "structure",
+   "front": "What limits apply to the s. 43 power to remove difficulties?",
+   "back": "Orders must be consistent with the Act and made within three years of commencement; each order is laid before Parliament.",
+   "cite": [
+    "s43"
+   ]
+  },
+  {
+   "id": "c7-11",
+   "day": 7,
+   "topic": "structure",
+   "front": "What does s. 42 allow?",
+   "back": "The Government may amend the penalty Schedule by notification, but no penalty may be raised above twice the original amount.",
+   "cite": [
+    "s42"
+   ]
+  },
+  {
+   "id": "c7-12",
+   "day": 7,
+   "topic": "structure",
+   "front": "What does s. 44(1) do?",
+   "back": "Amends the TRAI Act so that TDSAT hears appeals under the DPDP Act. In force since 13 November 2025.",
+   "cite": [
+    "s44.1"
+   ]
+  },
+  {
+   "id": "c7-13",
+   "day": 7,
+   "topic": "definitions",
+   "front": "Which body is the Appellate Tribunal under the Act?",
+   "back": "The Telecom Disputes Settlement and Appellate Tribunal (TDSAT) (s. 2(a)).",
+   "cite": [
+    "s2.a"
+   ]
+  },
+  {
+   "id": "c7-14",
+   "day": 7,
+   "topic": "board",
+   "front": "Protection for the Board in good faith?",
+   "back": "No suit, prosecution or legal proceeding lies against the Government, the Board, its members or staff for anything done in good faith under the Act (s. 35).",
+   "cite": [
+    "s35"
+   ]
+  },
+  {
+   "id": "c7-15",
+   "day": 7,
+   "topic": "board",
+   "front": "What may the Board do on a representation about its directions?",
+   "back": "Modify, suspend, withdraw or cancel a direction, with conditions (s. 27(3)).",
+   "cite": [
+    "s27.3"
+   ]
+  },
+  {
+   "id": "c7-16",
+   "day": 7,
+   "topic": "definitions",
+   "front": "Define \"gain\" and \"loss\" in the Act.",
+   "back": "Gain or loss in property or supply of services, temporary or permanent, or an opportunity to earn remuneration or financial advantage (s. 2(o), 2(p)). Relevant to s. 33(2)(d).",
+   "cite": [
+    "s2.o",
+    "s2.p",
+    "s33.2"
+   ]
+  },
+  {
+   "id": "c7-17",
+   "day": 7,
+   "topic": "definitions",
+   "front": "Does \"person\" under the Act include the State?",
+   "back": "Yes. s. 2(s) includes individuals, HUFs, companies, firms, associations, the State and every artificial juristic person.",
+   "cite": [
+    "s2.s"
+   ]
+  }
+ ],
+ "drills": [
+  {
+   "id": "dr7-01",
+   "day": 7,
+   "topic": "structure",
+   "kind": "name",
+   "q": "Which provision caps increases to Schedule penalties at twice the original amount?",
+   "options": [
+    {
+     "t": "s. 43",
+     "why": "s. 43 is removing difficulties."
+    },
+    {
+     "t": "s. 40",
+     "why": "s. 40 is rule-making."
+    },
+    {
+     "t": "s. 42",
+     "why": "Correct."
+    },
+    {
+     "t": "s. 33(2)",
+     "why": "s. 33(2) lists factors."
+    }
+   ],
+   "answer": 2,
+   "cite": [
+    "s42"
+   ]
+  },
+  {
+   "id": "dr7-02",
+   "day": 7,
+   "topic": "board",
+   "kind": "name",
+   "q": "Which provision allows blocking a platform after repeated penalties?",
+   "options": [
+    {
+     "t": "s. 37",
+     "why": "Correct."
+    },
+    {
+     "t": "s. 28(10)",
+     "why": "s. 28(10) is interim orders."
+    },
+    {
+     "t": "s. 36",
+     "why": "s. 36 is calling for information."
+    },
+    {
+     "t": "s. 27(2)",
+     "why": "s. 27(2) is directions."
+    }
+   ],
+   "answer": 0,
+   "cite": [
+    "s37.1"
+   ]
+  },
+  {
+   "id": "dr7-03",
+   "day": 7,
+   "topic": "definitions",
+   "kind": "name",
+   "q": "Which provision names TDSAT as the Appellate Tribunal?",
+   "options": [
+    {
+     "t": "s. 29(1)",
+     "why": "s. 29(1) gives the right of appeal."
+    },
+    {
+     "t": "s. 44(1)",
+     "why": "s. 44(1) amends the TRAI Act."
+    },
+    {
+     "t": "Rule 22",
+     "why": "Rule 22 is the appeal procedure."
+    },
+    {
+     "t": "s. 2(a)",
+     "why": "Correct."
+    }
+   ],
+   "answer": 3,
+   "cite": [
+    "s2.a"
+   ]
+  },
+  {
+   "id": "dr7-04",
+   "day": 7,
+   "topic": "board",
+   "kind": "name",
+   "q": "Which provision protects the Board from suits for acts done in good faith?",
+   "options": [
+    {
+     "t": "s. 39",
+     "why": "s. 39 bars civil courts on Board matters."
+    },
+    {
+     "t": "s. 35",
+     "why": "Correct."
+    },
+    {
+     "t": "s. 28(1)",
+     "why": "s. 28(1) is independence and digital office."
+    },
+    {
+     "t": "s. 34",
+     "why": "s. 34 is the Consolidated Fund."
+    }
+   ],
+   "answer": 1,
+   "cite": [
+    "s35"
+   ]
+  },
+  {
+   "id": "dr7-05",
+   "day": 7,
+   "topic": "commencement",
+   "kind": "name",
+   "q": "Which provision says the Act comes into force on dates the Government notifies?",
+   "options": [
+    {
+     "t": "s. 1(2)",
+     "why": "Correct."
+    },
+    {
+     "t": "s. 40(1)",
+     "why": "s. 40(1) is rule-making."
+    },
+    {
+     "t": "Rule 1(4)",
+     "why": "Rule 1(4) concerns the Rules' commencement."
+    },
+    {
+     "t": "s. 18(1)",
+     "why": "s. 18(1) is the Board's establishment."
+    }
+   ],
+   "answer": 0,
+   "cite": [
+    "s1"
+   ]
+  },
+  {
+   "id": "dr7-06",
+   "day": 7,
+   "topic": "breach",
+   "kind": "tf",
+   "q": "A breach caught and contained within an hour still needs intimation to the Board and affected individuals.",
+   "answer": true,
+   "explain": "No duration or harm threshold in s. 8(6) or Rule 7.",
+   "cite": [
+    "s8.6",
+    "r7"
+   ]
+  },
+  {
+   "id": "dr7-07",
+   "day": 7,
+   "topic": "transfers",
+   "kind": "tf",
+   "q": "DPDP requires all personal data of Indian residents to be stored in India.",
+   "answer": false,
+   "explain": "No general localisation; s. 16(1) is a negative list, and Rule 13(4) applies only to SDFs for specified data.",
+   "cite": [
+    "s16.1",
+    "r13.4"
+   ]
+  },
+  {
+   "id": "dr7-08",
+   "day": 7,
+   "topic": "rights",
+   "kind": "tf",
+   "q": "The Act gives Data Principals a right to data portability.",
+   "answer": false,
+   "explain": "Not among the rights in ss. 11–14.",
+   "cite": [
+    "s11",
+    "s12",
+    "s13",
+    "s14"
+   ]
+  },
+  {
+   "id": "dr7-09",
+   "day": 7,
+   "topic": "structure",
+   "kind": "tf",
+   "q": "The Government may raise the ₹250 crore maximum to ₹600 crore by notification.",
+   "answer": false,
+   "explain": "s. 42 caps increases at twice the original: ₹500 crore at most for item 1.",
+   "cite": [
+    "s42"
+   ]
+  },
+  {
+   "id": "dr7-10",
+   "day": 7,
+   "topic": "consent",
+   "kind": "tf",
+   "q": "Consent given through a Consent Manager can be withdrawn through the same Consent Manager.",
+   "answer": true,
+   "explain": "s. 6(7): a Data Principal may give, manage, review or withdraw consent through a Consent Manager.",
+   "cite": [
+    "s6.7"
+   ]
+  },
+  {
+   "id": "dr7-11",
+   "day": 7,
+   "topic": "boardroom",
+   "kind": "error",
+   "q": "Find the error: \"DPDP is like GDPR: legitimate interests is available, breaches are reported only if risky, and fines reach 4% of turnover.\"",
+   "options": [
+    {
+     "t": "Only the turnover-based fines are wrong; the rest matches GDPR.",
+     "why": "All three statements are wrong."
+    },
+    {
+     "t": "All three are wrong: no such ground, every breach reported, fixed maximums.",
+     "why": "Correct."
+    },
+    {
+     "t": "Only legitimate interests is wrong; the other two statements are right.",
+     "why": "All three are wrong."
+    },
+    {
+     "t": "Only breach reporting is wrong; the other two statements are right.",
+     "why": "All three are wrong."
+    }
+   ],
+   "answer": 1,
+   "cite": [
+    "s4.1",
+    "s8.6",
+    "asch"
+   ]
+  },
+  {
+   "id": "dr7-12",
+   "day": 7,
+   "topic": "commencement",
+   "kind": "error",
+   "q": "Find the error: \"The Rules came into force fully on 13 November 2025, and only the Act's duties wait for May 2027.\"",
+   "options": [
+    {
+     "t": "The Rules were phased too: Rules 3, 5–16, 22 and 23 start in May 2027.",
+     "why": "Correct: Rule 1(4)."
+    },
+    {
+     "t": "The Rules came into force on 1 January 2026, not in November 2025.",
+     "why": "No such date."
+    },
+    {
+     "t": "The Act's duties started in November 2026, with Consent Managers.",
+     "why": "Phase 2 covered only Consent Manager registration."
+    },
+    {
+     "t": "The Rules have not been notified yet; only drafts have been issued.",
+     "why": "G.S.R. 846(E), 13 November 2025."
+    }
+   ],
+   "answer": 0,
+   "cite": [
+    "r1.4"
+   ]
+  },
+  {
+   "id": "dr7-13",
+   "day": 7,
+   "topic": "board",
+   "kind": "error",
+   "q": "Find the error: \"After two penalties, the Board itself can block a company's app in India.\"",
+   "options": [
+    {
+     "t": "Blocking is possible only after five penalties, not two.",
+     "why": "Two or more instances."
+    },
+    {
+     "t": "Blocking applies only to foreign companies offering services here.",
+     "why": "No such limit."
+    },
+    {
+     "t": "Blocking is permanent once ordered and can never be lifted.",
+     "why": "The order is the Government's; terms vary."
+    },
+    {
+     "t": "The Board only advises; the Government orders blocking after a hearing.",
+     "why": "Correct: s. 37(1)."
+    }
+   ],
+   "answer": 3,
+   "cite": [
+    "s37.1"
+   ]
+  },
+  {
+   "id": "dr7-14",
+   "day": 7,
+   "topic": "exemptions",
+   "kind": "error",
+   "q": "Find the error: \"All processing by government bodies is outside the DPDP Act.\"",
+   "options": [
+    {
+     "t": "Only State-owned banks are outside the Act; other bodies are in.",
+     "why": "No such rule."
+    },
+    {
+     "t": "Government bodies are Significant Data Fiduciaries by default.",
+     "why": "No such rule."
+    },
+    {
+     "t": "Only bodies notified under s. 17(2)(a) are outside; others get partial relief.",
+     "why": "Correct."
+    },
+    {
+     "t": "Government bodies need the Board's approval before any processing.",
+     "why": "No such rule."
+    }
+   ],
+   "answer": 2,
+   "cite": [
+    "s17.2",
+    "s17.4"
+   ]
+  },
+  {
+   "id": "dr7-15",
+   "day": 7,
+   "topic": "definitions",
+   "kind": "name",
+   "q": "Which provision defines \"person\" to include the State?",
+   "options": [
+    {
+     "t": "s. 2(zb)",
+     "why": "s. 2(zb) defines State."
+    },
+    {
+     "t": "s. 2(i)",
+     "why": "s. 2(i) defines Data Fiduciary."
+    },
+    {
+     "t": "s. 2(s)",
+     "why": "Correct."
+    },
+    {
+     "t": "s. 2(y)",
+     "why": "s. 2(y) is the gender clause."
+    }
+   ],
+   "answer": 2,
+   "cite": [
+    "s2.s"
+   ]
+  },
+  {
+   "id": "dr7-16",
+   "day": 7,
+   "topic": "board",
+   "kind": "name",
+   "q": "Which provision makes Appellate Tribunal orders executable as civil court decrees?",
+   "options": [
+    {
+     "t": "s. 29(4)",
+     "why": "s. 29(4) is the Tribunal's power on appeal."
+    },
+    {
+     "t": "s. 39",
+     "why": "s. 39 bars civil courts."
+    },
+    {
+     "t": "s. 28(7)",
+     "why": "s. 28(7) is the Board's civil-court powers."
+    },
+    {
+     "t": "s. 30",
+     "why": "Correct."
+    }
+   ],
+   "answer": 3,
+   "cite": [
+    "s30"
+   ]
+  }
+ ],
+ "scenarios": [
+  {
+   "id": "sc-d7-1",
+   "day": 7,
+   "sector": "Bank",
+   "minutes": 10,
+   "title": "The merger that brings two privacy regimes",
+   "situation": "**Fictional.** Deccan Bank (fictional) is merging with Sagar Small Finance Bank (fictional) under a scheme approved by the competent authority, effective July 2027. Sagar's consent records are on paper, its vendor contracts have no security terms, and it had two unreported misdirected-email incidents in June 2027. The integration lead wants to move all Sagar customers into Deccan's marketing database on day one.",
+   "ask": "Give Deccan's CEO the DPDP view of the merger and day-one plan.",
+   "model": "- **Data transfer in the scheme:** processing necessary for the approved scheme is exempt from most of Chapter II and III under s. 17(1)(e); s. 8(1) and s. 8(5) still apply.\n- **Marketing on day one:** moving Sagar customers into marketing is not necessary for the scheme. It needs consent covering marketing by Deccan (s. 6(1)), with a Rule 3 notice. Sagar's paper consents may not prove that (s. 6(10)).\n- **Unreported incidents:** misdirected emails are breaches (s. 2(u)); they should have been intimated under s. 8(6) and Rule 7. After the merger, Deccan inherits the exposure (up to ₹200 crore, item 2); report now and document mitigation (s. 33(2)(e)).\n- **Vendor contracts:** add security terms (s. 8(2), Rule 6(1)(f)) at once.\n- **Legacy notices:** Sagar's pre-May 2027 consents need s. 5(2) notices if not already given.\n- **Uncertainty:** whether liability for pre-merger breaches passes depends on the scheme's terms and company law, not on the DPDP Act.\n- **Day-one plan:** integrate for servicing only; quarantine marketing; report incidents; fix contracts; consent campaign for Deccan products.",
+   "cite": [
+    "s17.1",
+    "s6.1",
+    "r3",
+    "s6.10",
+    "s2.u",
+    "s8.6",
+    "r7",
+    "asch.2",
+    "s33.2",
+    "s8.2",
+    "r6.1.f",
+    "s5.2"
+   ],
+   "checklist": {
+    "issue": "Merger exemption is narrow; inherited breaches; marketing needs consent.",
+    "clause": "s. 17(1)(e), s. 6, s. 8(6), Rule 7, s. 8(2), s. 5(2).",
+    "uncertainty": "Who bears pre-merger liability.",
+    "action": "Service-only integration, report incidents, fix contracts, consent campaign.",
+    "business": "Protects deal value from regulatory surprises."
+   }
+  },
+  {
+   "id": "sc-d7-2",
+   "day": 7,
+   "sector": "Fintech",
+   "minutes": 15,
+   "title": "The super-app's launch",
+   "situation": "**Fictional.** Kirana Pay (fictional) is launching a super-app in June 2027: payments, small loans from partner NBFCs, insurance from a partner insurer, a teen prepaid card, and a rewards programme that profiles spending. Data will be hosted in Singapore. Sign-up has one consent screen covering everything.",
+   "ask": "Give the founder a prioritised DPDP issue list.",
+   "model": "- **1. Consent design:** one screen for everything fails specific, unbundled consent (s. 6(1)). Separate necessary processing per product from optional rewards profiling; one-tap withdrawal (s. 6(4)); Rule 3 notice per product; logs for s. 6(10).\n- **2. Teen card:** under-18s need verifiable parental consent with adult checks (s. 9(1), Rule 10); no profiling or targeted rewards for teens (s. 9(3)); exposure up to ₹200 crore.\n- **3. Roles with partners:** for loans and insurance, Kirana Pay may be a Fiduciary (own purposes), a Processor (acting for the NBFC or insurer), or both. Map each flow; contracts under s. 8(2).\n- **4. Hosting in Singapore:** allowed unless notified (s. 16(1)); check payment and other sector data-location rules (s. 16(2)).\n- **5. Security and breach:** Rule 6 floor; Rule 7 playbook with CERT-In alignment.\n- **6. Rights and grievance:** access must list partner recipients (s. 11(1)(b)); publish a grievance period up to 90 days (Rule 14(3)).\n- **Uncertainty:** whether rewards profiling can rely on anything other than consent (unlikely); SDF notification risk if scale grows.\n- **Launch blockers:** items 1, 2 and 3.",
+   "cite": [
+    "s6.1",
+    "s6.4",
+    "r3",
+    "s6.10",
+    "s9.1",
+    "r10.1",
+    "s9.3",
+    "s8.2",
+    "s16.1",
+    "s16.2",
+    "r6",
+    "r7",
+    "s11.1",
+    "r14.3"
+   ],
+   "checklist": {
+    "issue": "Bundled consent, teen card, partner roles, hosting.",
+    "clause": "s. 6, s. 9, Rule 10, s. 8(2), s. 16.",
+    "uncertainty": "Basis for profiling; SDF risk.",
+    "action": "Prioritised list with launch blockers.",
+    "business": "Lets the founder launch safely."
+   }
+  },
+  {
+   "id": "sc-d7-3",
+   "day": 7,
+   "sector": "Insurer",
+   "minutes": 15,
+   "title": "The insurer's AI claims engine",
+   "situation": "**Fictional.** Varuna General (fictional) uses an AI model built by a vendor to approve or reject motor claims automatically. The vendor trains the model on Varuna's claims data and also on data from other insurers. Rejected customers receive no explanation. Varuna has been told it may be notified as an SDF.",
+   "ask": "Assess Varuna's DPDP position and what to change.",
+   "model": "- **Accuracy:** claim decisions affect customers, so data used must be complete, accurate and consistent (s. 8(3)).\n- **Vendor role:** for scoring Varuna's claims, the vendor is a Processor (contract under s. 8(2), Rule 6(1)(f)). Training a pooled model on several insurers' data for the vendor's own product makes it a Fiduciary for that use, needing its own ground; Varuna's disclosure for that purpose needs a basis too.\n- **No explanation:** the Act has no right to an explanation of automated decisions, unlike GDPR. But customers can seek access (a summary of processing), correction (s. 12(2)) and grievance redressal (s. 13). Poor answers will reach the Board.\n- **If notified as an SDF:** algorithmic due diligence that the model does not risk customers' rights (Rule 13(3)); annual DPIA and audit with a report to the Board (Rule 13(1)–(2)); DPO and independent data auditor (s. 10(2)).\n- **Uncertainty:** what \"risk to the rights of Data Principals\" means for model bias is untested; insurance-sector rules on claims handling apply alongside.\n- **Actions:** stop pooled training on Varuna data until a basis exists; model validation and data-quality controls; human review for rejections; reason codes in grievance replies; SDF readiness plan.",
+   "cite": [
+    "s8.3",
+    "s8.2",
+    "r6.1.f",
+    "s2.i",
+    "s11.1",
+    "s12.2",
+    "s13",
+    "r13.3",
+    "r13.1",
+    "r13.2",
+    "s10.2"
+   ],
+   "checklist": {
+    "issue": "Accuracy, vendor's dual role, no explanation, SDF algorithm duty.",
+    "clause": "s. 8(3), s. 8(2), s. 2(i), s. 12, Rule 13.",
+    "uncertainty": "Meaning of algorithmic risk; sector rules.",
+    "action": "Stop pooled training, validation, human review, SDF plan.",
+    "business": "Reduces claim disputes and regulatory risk."
+   }
+  },
+  {
+   "id": "sc-d7-4",
+   "day": 7,
+   "sector": "Broker",
+   "minutes": 15,
+   "title": "The broker's data breach and the regulator's call",
+   "situation": "**Fictional.** Sindhu Securities (fictional) discovers on a Friday evening that an API flaw exposed 3 lakh clients' PAN, bank details and holdings for two months. A journalist has the dataset. SEBI's cyber framework applies. The MD wants to say nothing until the journalist publishes.",
+   "ask": "Advise the MD on the next 72 hours and the exposure.",
+   "model": "- **Breach:** unauthorised access compromising confidentiality (s. 2(u)); reporting is mandatory regardless of what the journalist does.\n- **Reports:** CERT-In within six hours; SEBI as its framework requires (check current text); the Board without delay (Rule 7(2)(a)); every affected client without delay with the five Rule 7(1) items, including safety steps (watch for phishing, check bank accounts); the detailed Board report within 72 hours.\n- **Exposure:** security failure for two months (item 1, up to ₹250 crore); any notice failure (item 2, up to ₹200 crore). Factors: financial data, two-month duration, mitigation speed (s. 33(2)).\n- **Saying nothing is the worst option:** it adds a notice breach and destroys mitigation credit.\n- **Uncertainty:** \"becoming aware\" (Friday evening) and SEBI's exact timelines.\n- **Actions:** fix the API; preserve logs (Rule 6(1)(e)); notify; prepare for a Board inquiry and consider a voluntary undertaking (s. 32).",
+   "cite": [
+    "s2.u",
+    "ext:certin-2022",
+    "ext:sebi-cscrf-2024",
+    "r7.1",
+    "r7.2",
+    "asch.1",
+    "asch.2",
+    "s33.2",
+    "r6.1.e",
+    "s32"
+   ],
+   "checklist": {
+    "issue": "Large breach; silence is not an option.",
+    "clause": "s. 2(u), Rule 7, Schedule, s. 33(2), s. 32.",
+    "uncertainty": "Awareness timing; SEBI timelines.",
+    "action": "Fix, preserve, notify all, prepare for inquiry.",
+    "business": "Frames the cost of silence clearly."
+   }
+  },
+  {
+   "id": "sc-d7-5",
+   "day": 7,
+   "sector": "Healthcare",
+   "minutes": 15,
+   "title": "The diagnostics chain's research and marketing",
+   "situation": "**Fictional.** Pulse Diagnostics (fictional) has 1 crore patient records. It wants to (1) sell de-identified test results to a pharma company for drug research, (2) use patient phone numbers to market wellness packages, and (3) keep all records forever \"for research\".",
+   "ask": "Assess the three plans.",
+   "model": "- **1. Sale to pharma:** if individuals remain identifiable, it is personal data (s. 2(t)) and disclosure needs consent covering it (s. 6(1)). The research exemption (s. 17(2)(b), Rule 16) is about processing necessary for research meeting Second Schedule standards and not used for individual decisions; a commercial sale may not fit, and Pulse's disclosure is its own processing. The Act does not define anonymisation.\n- **2. Marketing:** a new purpose; needs consent with a Rule 3 notice. Children's records cannot be used for targeted marketing (s. 9(3)).\n- **3. Keeping records forever:** s. 8(7) requires erasure once the purpose is served, unless law requires retention (medical-records rules may). \"Research\" is not a general retention purpose unless the processing meets the exemption's conditions.\n- **Uncertainty:** anonymisation standard; scope of the research exemption for commercial research.\n- **Actions:** consent-based research programme or true anonymisation with expert review; marketing opt-in; retention schedule with legal bases.",
+   "cite": [
+    "s2.t",
+    "s6.1",
+    "s17.2",
+    "r16",
+    "rsch2",
+    "r3",
+    "s9.3",
+    "s8.7"
+   ],
+   "checklist": {
+    "issue": "Identifiability, new purposes, indefinite retention.",
+    "clause": "s. 2(t), s. 6(1), s. 17(2)(b), s. 8(7), s. 9(3).",
+    "uncertainty": "Anonymisation; commercial research.",
+    "action": "Consent or anonymisation, opt-in, retention schedule.",
+    "business": "Keeps the research revenue possible."
+   }
+  },
+  {
+   "id": "sc-d7-6",
+   "day": 7,
+   "sector": "Government",
+   "minutes": 15,
+   "title": "The State pension portal",
+   "situation": "**Fictional.** A State pensions department (fictional) runs a portal through a private IT vendor. The portal leaked 50,000 pensioners' bank details. The department says the Act does not apply to government, and the vendor says it is only a contractor.",
+   "ask": "Advise the department's secretary.",
+   "model": "- **The Act applies to the State:** \"person\" includes the State (s. 2(s)). Only instrumentalities specifically notified under s. 17(2)(a) for sovereignty, security and similar interests are outside the Act; a pensions department is unlikely to be one.\n- **State relief is partial:** s. 17(4) disapplies erasure duties (s. 8(7), s. 12(3)) and, where no decision is made, correction (s. 12(2)). Security (s. 8(5)) and breach intimation (s. 8(6)) still apply.\n- **Pension processing:** fits s. 7(b) (benefits) with Second Schedule standards, including reasonable security.\n- **The vendor:** a Processor; the department is responsible (s. 8(1)) and needed a valid contract with security terms (s. 8(2), Rule 6(1)(f)).\n- **Now:** intimate the Board and each pensioner without delay; detailed report within 72 hours; CERT-In within six hours.\n- **Uncertainty:** how the Board will approach penalties on government bodies is untested.",
+   "cite": [
+    "s2.s",
+    "s17.2",
+    "s17.4",
+    "s8.5",
+    "s8.6",
+    "s7",
+    "rsch2",
+    "s8.1",
+    "s8.2",
+    "r6.1.f",
+    "r7",
+    "ext:certin-2022"
+   ],
+   "checklist": {
+    "issue": "State is covered; partial relief only; vendor is a Processor.",
+    "clause": "s. 2(s), s. 17(2), (4), s. 8(1), (5), (6), Rule 7.",
+    "uncertainty": "Penalties on government bodies.",
+    "action": "Report now, fix the vendor contract.",
+    "business": "Corrects a dangerous assumption quickly."
+   }
+  }
+ ],
+ "boardroom": [
+  {
+   "id": "br-35",
+   "day": 7,
+   "role": "Independent Director",
+   "q": "Give me the two-minute version: what is DPDP and what do you need from us?",
+   "model": "India's data protection law applies fully from 13 May 2027. Our biggest exposure is a security failure, up to ₹250 crore per instance, plus breach reporting with no threshold. We are partly ready; the gaps are consent, breach response and vendors. I need an owner, budget and quarterly oversight by the risk committee.",
+   "followup": {
+    "q": "What could go wrong first?",
+    "a": "An unreported small breach, invalid consent in a digital journey, or a vendor incident we hear about late."
+   },
+   "cite": [
+    "r1.4",
+    "asch.1",
+    "s8.6"
+   ]
+  },
+  {
+   "id": "br-36",
+   "day": 7,
+   "role": "CEO",
+   "q": "Is this just another compliance project we can hand to Legal?",
+   "model": "No. It touches every customer journey, every vendor and every incident. Legal interprets, but product, technology, operations and procurement deliver. It needs a business owner and board oversight, because the penalties are large and repeat failures can lead to a platform being blocked.",
+   "followup": {
+    "q": "Who should own it?",
+    "a": "A senior business executive, with the DPO or privacy lead running the programme and Legal and the CISO as core members."
+   },
+   "cite": [
+    "s8.4",
+    "s37.1"
+   ]
+  },
+  {
+   "id": "br-37",
+   "day": 7,
+   "role": "CFO",
+   "q": "How much should we budget?",
+   "model": "It depends on our gaps, but the cost drivers are clear: consent and notice redesign across journeys, vendor contract remediation, breach response, retention and erasure tooling, rights handling, and training. Compare it to exposure of up to ₹250 crore per instance for security failure.",
+   "followup": {
+    "q": "What is the cheapest high-value step?",
+    "a": "A breach playbook with templates and a vendor notice clause: low cost, high penalty reduction."
+   },
+   "cite": [
+    "asch",
+    "s33.2"
+   ]
+  },
+  {
+   "id": "br-38",
+   "day": 7,
+   "role": "CISO",
+   "q": "Our cyber programme is mature. What extra does DPDP need from security?",
+   "model": "Three things: evidence mapped to each Rule 6 safeguard, one-year retention of logs with personal data, and a breach process that notifies the Board and every affected customer, not just CERT-In. Plus vendor security terms in every processor contract.",
+   "followup": {
+    "q": "Is a breach automatically a penalty?",
+    "a": "No; the test is reasonable safeguards. But every breach invites that question, so evidence matters."
+   },
+   "cite": [
+    "r6.1",
+    "r8.3",
+    "r7",
+    "r6.1.f"
+   ]
+  },
+  {
+   "id": "br-39",
+   "day": 7,
+   "role": "General Counsel",
+   "q": "What are the biggest legal uncertainties?",
+   "model": "Whether s. 7(a) can carry routine product processing; what \"becoming aware\" and \"affected\" mean for breach notice; how erasure fits with the one-year retention rule; and the scope of the defaulter and research exemptions. We should document our positions and revisit them when the Board issues decisions.",
+   "followup": {
+    "q": "Any guidance yet from the Board?",
+    "a": "None that this programme has found; we should monitor its publications."
+   },
+   "cite": [
+    "s7",
+    "r7",
+    "r8.3",
+    "s17.1"
+   ]
+  },
+  {
+   "id": "br-40",
+   "day": 7,
+   "role": "CMO",
+   "q": "What can marketing still do after May 2027?",
+   "model": "Plenty, with clean consent: separate, unticked opt-ins per purpose, clear notices, and easy withdrawal. No profiling or targeting of under-18s. Existing customers' consent stands, but they get a new notice, and any new purpose needs fresh consent.",
+   "followup": {
+    "q": "Can we buy third-party lists?",
+    "a": "Only if the seller has consent covering our use; we must check, because we will need to show a ground for our own processing."
+   },
+   "cite": [
+    "s6.1",
+    "s9.3",
+    "s5.2"
+   ]
+  },
+  {
+   "id": "br-41",
+   "day": 7,
+   "role": "DPO",
+   "q": "What metrics should I report to the board each quarter?",
+   "model": "Readiness against the 12 May 2027 date; breaches with time to Board intimation and customer notice; grievances and rights requests with response times against our published period; vendor contracts remediated; consent journeys fixed; and top open risks with owners.",
+   "followup": {
+    "q": "Which one matters most?",
+    "a": "Time from awareness to Board intimation and customer notice, because it drives both the notice penalty and mitigation credit."
+   },
+   "cite": [
+    "r7",
+    "r14.3",
+    "s33.2"
+   ]
+  },
+  {
+   "id": "br-42",
+   "day": 7,
+   "role": "CFO",
+   "q": "Can we insure against DPDP penalties?",
+   "model": "Cyber insurance can cover incident response and some liabilities. Whether regulatory penalties are insurable depends on the policy wording and public policy, and is not settled. Do not treat insurance as a substitute for controls.",
+   "followup": {
+    "q": "Does the Act say anything about it?",
+    "a": "No. The Act is silent on insurance."
+   },
+   "cite": [
+    "s33.1"
+   ]
+  }
+ ]
+}

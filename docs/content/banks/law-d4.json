@@ -1,0 +1,1023 @@
+{
+ "cards": [
+  {
+   "id": "c4-01",
+   "day": 4,
+   "topic": "breach",
+   "front": "Who must be told of a personal data breach under s. 8(6)?",
+   "back": "The Board and each affected Data Principal, in the prescribed form and manner (Rule 7).",
+   "cite": [
+    "s8.6"
+   ]
+  },
+  {
+   "id": "c4-02",
+   "day": 4,
+   "topic": "breach",
+   "front": "Is there a harm or materiality threshold for DPDP breach intimation?",
+   "back": "No. Neither s. 8(6) nor Rule 7 contains one. Every personal data breach is reportable.",
+   "cite": [
+    "s8.6",
+    "r7"
+   ]
+  },
+  {
+   "id": "c4-03",
+   "day": 4,
+   "topic": "breach",
+   "front": "Rule 7(1): five items in the notice to each affected Data Principal?",
+   "back": "(a) description: nature, extent, timing; (b) likely consequences for her; (c) mitigation measures; (d) safety measures she may take; (e) business contact for queries.",
+   "cite": [
+    "r7.1"
+   ]
+  },
+  {
+   "id": "c4-04",
+   "day": 4,
+   "topic": "breach",
+   "front": "Rule 7(1): how and when must the Data Principal be told?",
+   "back": "Concisely, clearly and plainly, without delay, through her user account or a registered mode of communication, to the best of the Fiduciary's knowledge.",
+   "cite": [
+    "r7.1"
+   ]
+  },
+  {
+   "id": "c4-05",
+   "day": 4,
+   "topic": "breach",
+   "front": "Rule 7(2)(a): what goes to the Board without delay?",
+   "back": "A description of the breach: nature, extent, timing and location of occurrence, and the likely impact.",
+   "cite": [
+    "r7.2"
+   ]
+  },
+  {
+   "id": "c4-06",
+   "day": 4,
+   "topic": "breach",
+   "front": "Rule 7(2)(b): what is due to the Board within 72 hours?",
+   "back": "Updated detailed information; broad facts and reasons; mitigation measures; findings about the person who caused it; remedial measures against recurrence; a report on intimations to Data Principals. Longer if the Board allows on written request.",
+   "cite": [
+    "r7.2"
+   ]
+  },
+  {
+   "id": "c4-07",
+   "day": 4,
+   "topic": "breach",
+   "front": "From when do the Rule 7 clocks run?",
+   "back": "From becoming aware of the breach. \"Becoming aware\" is not defined.",
+   "cite": [
+    "r7.1",
+    "r7.2"
+   ]
+  },
+  {
+   "id": "c4-08",
+   "day": 4,
+   "topic": "breach",
+   "front": "Maximum penalty for failing to notify the Board or affected individuals?",
+   "back": "₹200 crore (Schedule item 2).",
+   "cite": [
+    "asch.2"
+   ]
+  },
+  {
+   "id": "c4-09",
+   "day": 4,
+   "topic": "breach",
+   "front": "CERT-In reporting window for specified cyber incidents?",
+   "back": "Six hours from noticing or being told of the incident (CERT-In directions, 28 April 2022).",
+   "cite": [
+    "ext:certin-2022"
+   ]
+  },
+  {
+   "id": "c4-10",
+   "day": 4,
+   "topic": "breach",
+   "front": "What do IRDAI's 2023 instruments add for insurers?",
+   "back": "Report cyber incidents to CERT-In within 6 hours with a copy to IRDAI; share details with IRDAI within 24 hours (IRDAI circular, 13 June 2023).",
+   "cite": [
+    "ext:irdai-circ-2023"
+   ]
+  },
+  {
+   "id": "c4-11",
+   "day": 4,
+   "topic": "board",
+   "front": "What triggers Board action under s. 27(1)?",
+   "back": "Breach intimations; Data Principal complaints; references from Government or court directions; complaints against Consent Managers; breaches of registration conditions; Government references on intermediaries under s. 37(2).",
+   "cite": [
+    "s27.1"
+   ]
+  },
+  {
+   "id": "c4-12",
+   "day": 4,
+   "topic": "board",
+   "front": "What can the Board do on receiving a breach intimation?",
+   "back": "Direct urgent remedial or mitigation measures, inquire, and impose a penalty (s. 27(1)(a)).",
+   "cite": [
+    "s27.1"
+   ]
+  },
+  {
+   "id": "c4-13",
+   "day": 4,
+   "topic": "board",
+   "front": "What civil-court powers does the Board have?",
+   "back": "Summon and examine on oath; receive evidence on affidavit and require documents; inspect any data, book, document or register; other prescribed matters (s. 28(7)).",
+   "cite": [
+    "s28.7"
+   ]
+  },
+  {
+   "id": "c4-14",
+   "day": 4,
+   "topic": "board",
+   "front": "What limit does s. 28(8) put on the Board?",
+   "back": "It must not prevent access to premises or take custody of equipment in a way that may adversely affect the person's day-to-day functioning.",
+   "cite": [
+    "s28.8"
+   ]
+  },
+  {
+   "id": "c4-15",
+   "day": 4,
+   "topic": "board",
+   "front": "What can the Board do about a false or frivolous complaint?",
+   "back": "Issue a warning or impose costs on the complainant (s. 28(12)).",
+   "cite": [
+    "s28.12"
+   ]
+  },
+  {
+   "id": "c4-16",
+   "day": 4,
+   "topic": "penalties",
+   "front": "When may the Board impose a penalty?",
+   "back": "On concluding an inquiry, if it determines the breach is significant, after a hearing (s. 33(1)).",
+   "cite": [
+    "s33.1"
+   ]
+  },
+  {
+   "id": "c4-17",
+   "day": 4,
+   "topic": "penalties",
+   "front": "List the seven s. 33(2) factors.",
+   "back": "Nature, gravity and duration; type of data; repetition; gain or loss avoided; mitigation and its timeliness; proportionality and deterrence; likely impact of the penalty on the person.",
+   "cite": [
+    "s33.2"
+   ]
+  },
+  {
+   "id": "c4-18",
+   "day": 4,
+   "topic": "penalties",
+   "front": "Where do DPDP penalties go?",
+   "back": "To the Consolidated Fund of India (s. 34). No compensation to individuals.",
+   "cite": [
+    "s34"
+   ]
+  },
+  {
+   "id": "c4-19",
+   "day": 4,
+   "topic": "penalties",
+   "front": "Penalty for breaching a voluntary undertaking?",
+   "back": "Up to the amount applicable to the breach for which the s. 28 proceedings began (Schedule item 6).",
+   "cite": [
+    "asch.6",
+    "s32.5"
+   ]
+  },
+  {
+   "id": "c4-20",
+   "day": 4,
+   "topic": "board",
+   "front": "Where and when is an appeal against a Board order filed?",
+   "back": "With the Appellate Tribunal (TDSAT), within 60 days of receipt of the order, extendable for sufficient cause; digital filing (s. 29, Rule 22).",
+   "cite": [
+    "s29.2",
+    "r22"
+   ]
+  },
+  {
+   "id": "c4-21",
+   "day": 4,
+   "topic": "board",
+   "front": "When can blocking under s. 37 be considered?",
+   "back": "After the Board has penalised a Fiduciary in two or more instances and advises blocking in the public interest; the Central Government decides after a hearing.",
+   "cite": [
+    "s37.1"
+   ]
+  },
+  {
+   "id": "c4-22",
+   "day": 4,
+   "topic": "board",
+   "front": "Can a civil court hear a DPDP matter or grant an injunction?",
+   "back": "No, for matters within the Board's powers (s. 39).",
+   "cite": [
+    "s39"
+   ]
+  }
+ ],
+ "drills": [
+  {
+   "id": "dr4-01",
+   "day": 4,
+   "topic": "breach",
+   "kind": "name",
+   "q": "Which provision sets the content of the notice to affected Data Principals?",
+   "options": [
+    {
+     "t": "Rule 7(2)",
+     "why": "Rule 7(2) is the Board intimation."
+    },
+    {
+     "t": "Rule 7(1)",
+     "why": "Correct."
+    },
+    {
+     "t": "s. 8(6)",
+     "why": "s. 8(6) creates the duty; Rule 7 prescribes form."
+    },
+    {
+     "t": "Rule 9",
+     "why": "Rule 9 is contact information."
+    }
+   ],
+   "answer": 1,
+   "cite": [
+    "r7.1"
+   ]
+  },
+  {
+   "id": "dr4-02",
+   "day": 4,
+   "topic": "board",
+   "kind": "name",
+   "q": "Which provision lets the Board accept a voluntary undertaking?",
+   "options": [
+    {
+     "t": "s. 31",
+     "why": "s. 31 is mediation."
+    },
+    {
+     "t": "s. 28(10)",
+     "why": "s. 28(10) is interim orders."
+    },
+    {
+     "t": "s. 27(2)",
+     "why": "s. 27(2) is directions."
+    },
+    {
+     "t": "s. 32",
+     "why": "Correct."
+    }
+   ],
+   "answer": 3,
+   "cite": [
+    "s32"
+   ]
+  },
+  {
+   "id": "dr4-03",
+   "day": 4,
+   "topic": "penalties",
+   "kind": "name",
+   "q": "Which provision lists the factors for fixing the amount of a penalty?",
+   "options": [
+    {
+     "t": "s. 33(2)",
+     "why": "Correct."
+    },
+    {
+     "t": "s. 33(1)",
+     "why": "s. 33(1) is the power to impose."
+    },
+    {
+     "t": "s. 34",
+     "why": "s. 34 is the Consolidated Fund."
+    },
+    {
+     "t": "s. 28(11)",
+     "why": "s. 28(11) is the end of the inquiry."
+    }
+   ],
+   "answer": 0,
+   "cite": [
+    "s33.2"
+   ]
+  },
+  {
+   "id": "dr4-04",
+   "day": 4,
+   "topic": "board",
+   "kind": "name",
+   "q": "Which provision bars civil courts from matters within the Board's powers?",
+   "options": [
+    {
+     "t": "s. 38(2)",
+     "why": "s. 38(2) is overriding effect."
+    },
+    {
+     "t": "s. 30",
+     "why": "s. 30 makes Tribunal orders decrees."
+    },
+    {
+     "t": "s. 39",
+     "why": "Correct."
+    },
+    {
+     "t": "s. 29(9)",
+     "why": "s. 29(9) is appeals from TDSAT."
+    }
+   ],
+   "answer": 2,
+   "cite": [
+    "s39"
+   ]
+  },
+  {
+   "id": "dr4-05",
+   "day": 4,
+   "topic": "board",
+   "kind": "name",
+   "q": "Which provision lets the Board issue interim orders during an inquiry?",
+   "options": [
+    {
+     "t": "s. 27(3)",
+     "why": "s. 27(3) is modifying directions."
+    },
+    {
+     "t": "s. 28(10)",
+     "why": "Correct."
+    },
+    {
+     "t": "s. 28(4)",
+     "why": "s. 28(4) is closing for insufficient grounds."
+    },
+    {
+     "t": "s. 32(3)",
+     "why": "s. 32(3) is varying an undertaking."
+    }
+   ],
+   "answer": 1,
+   "cite": [
+    "s28.10"
+   ]
+  },
+  {
+   "id": "dr4-06",
+   "day": 4,
+   "topic": "breach",
+   "kind": "tf",
+   "q": "A breach affecting a single customer need not be reported to the Board.",
+   "answer": false,
+   "explain": "s. 8(6) and Rule 7 have no volume or harm threshold.",
+   "cite": [
+    "s8.6",
+    "r7"
+   ]
+  },
+  {
+   "id": "dr4-07",
+   "day": 4,
+   "topic": "breach",
+   "kind": "tf",
+   "q": "The Board can extend the 72-hour deadline for the detailed report on a written request.",
+   "answer": true,
+   "explain": "Rule 7(2)(b): \"or within such longer period as the Board may allow on a request made in writing\".",
+   "cite": [
+    "r7.2"
+   ]
+  },
+  {
+   "id": "dr4-08",
+   "day": 4,
+   "topic": "penalties",
+   "kind": "tf",
+   "q": "Affected individuals receive a share of penalties imposed by the Board.",
+   "answer": false,
+   "explain": "s. 34: penalties are credited to the Consolidated Fund of India.",
+   "cite": [
+    "s34"
+   ]
+  },
+  {
+   "id": "dr4-09",
+   "day": 4,
+   "topic": "board",
+   "kind": "tf",
+   "q": "The Board must conduct inquiries following the principles of natural justice.",
+   "answer": true,
+   "explain": "s. 28(6).",
+   "cite": [
+    "s28.6"
+   ]
+  },
+  {
+   "id": "dr4-10",
+   "day": 4,
+   "topic": "penalties",
+   "kind": "tf",
+   "q": "The Board may impose a penalty for any breach, however minor, once an inquiry concludes.",
+   "answer": false,
+   "explain": "s. 33(1) requires the Board to determine that the breach is significant.",
+   "cite": [
+    "s33.1"
+   ]
+  },
+  {
+   "id": "dr4-11",
+   "day": 4,
+   "topic": "breach",
+   "kind": "error",
+   "q": "Find the error: \"The Fiduciary must report a breach to the Board within 72 hours; individuals need be told only if the Board directs.\"",
+   "options": [
+    {
+     "t": "The Board deadline is 6 hours from noticing, not 72 hours.",
+     "why": "Six hours is CERT-In."
+    },
+    {
+     "t": "Breaches are reported only to CERT-In, which informs the Board.",
+     "why": "DPDP intimation is separate."
+    },
+    {
+     "t": "Individuals must be told directly and without delay under Rule 7(1).",
+     "why": "Correct."
+    },
+    {
+     "t": "Breach reporting applies only to Significant Data Fiduciaries.",
+     "why": "It applies to all Fiduciaries."
+    }
+   ],
+   "answer": 2,
+   "cite": [
+    "r7.1",
+    "r7.2"
+   ]
+  },
+  {
+   "id": "dr4-12",
+   "day": 4,
+   "topic": "penalties",
+   "kind": "error",
+   "q": "Find the error: \"The maximum DPDP penalty is ₹500 crore per breach, scaled to turnover.\"",
+   "options": [
+    {
+     "t": "The top head is ₹250 crore, and amounts are fixed maximums, not turnover-based.",
+     "why": "Correct."
+    },
+    {
+     "t": "The maximum is ₹50 crore per breach for every kind of breach.",
+     "why": "₹50 crore is the residual head."
+    },
+    {
+     "t": "Penalties are imposed by MeitY on the Board's recommendation.",
+     "why": "The Board imposes penalties."
+    },
+    {
+     "t": "There are no monetary penalties under the Act, only directions.",
+     "why": "s. 33 provides penalties."
+    }
+   ],
+   "answer": 0,
+   "cite": [
+    "asch",
+    "s33.1"
+   ]
+  },
+  {
+   "id": "dr4-13",
+   "day": 4,
+   "topic": "board",
+   "kind": "error",
+   "q": "Find the error: \"Appeals against Board orders go to the High Court within 30 days.\"",
+   "options": [
+    {
+     "t": "Appeals go to the Supreme Court directly.",
+     "why": "First appeal is to TDSAT."
+    },
+    {
+     "t": "No appeal is possible from Board orders.",
+     "why": "s. 29 provides one."
+    },
+    {
+     "t": "Appeals go to MeitY within 90 days.",
+     "why": "Wrong forum."
+    },
+    {
+     "t": "Appeals go to the Appellate Tribunal (TDSAT) within 60 days.",
+     "why": "Correct: s. 29."
+    }
+   ],
+   "answer": 3,
+   "cite": [
+    "s29"
+   ]
+  },
+  {
+   "id": "dr4-14",
+   "day": 4,
+   "topic": "breach",
+   "kind": "error",
+   "q": "Find the error: \"Our CERT-In report within six hours satisfies the DPDP duty to inform the Board.\"",
+   "options": [
+    {
+     "t": "CERT-In reports are due within 72 hours, not six hours.",
+     "why": "CERT-In is six hours."
+    },
+    {
+     "t": "Board and individual intimation is a separate duty under Rule 7.",
+     "why": "Correct."
+    },
+    {
+     "t": "CERT-In forwards every report to the Board automatically.",
+     "why": "No such mechanism in the Act or Rules."
+    },
+    {
+     "t": "Only Significant Data Fiduciaries must report to CERT-In.",
+     "why": "CERT-In directions are not limited to SDFs."
+    }
+   ],
+   "answer": 1,
+   "cite": [
+    "r7",
+    "ext:certin-2022"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "q4-01",
+   "set": "q-d4",
+   "day": 4,
+   "topic": "breach",
+   "applied": true,
+   "q": "On Saturday at 10 pm, an NBFC confirms that a misconfigured storage bucket exposed 2 lakh borrowers' KYC files. Which timeline is correct?",
+   "options": [
+    {
+     "t": "Board intimation without delay; customers without delay; detailed Board report by Tuesday 10 pm.",
+     "why": "Correct: Rule 7(1), 7(2)(a), 7(2)(b)."
+    },
+    {
+     "t": "Board report within 30 days of the investigation closing; customers if harm is likely.",
+     "why": "No such period or harm test."
+    },
+    {
+     "t": "Customers within 72 hours; Board only if more than 1 lakh affected.",
+     "why": "No volume threshold; Board intimation is immediate."
+    },
+    {
+     "t": "CERT-In within 6 hours; Board and customers on CERT-In's advice.",
+     "why": "DPDP duties are separate and direct."
+    }
+   ],
+   "answer": 0,
+   "cite": [
+    "r7.1",
+    "r7.2"
+   ]
+  },
+  {
+   "id": "q4-02",
+   "set": "q-d4",
+   "day": 4,
+   "topic": "breach",
+   "applied": true,
+   "q": "A bank's breach notice to customers says: \"We experienced a security incident. We take your privacy seriously.\" What is wrong?",
+   "options": [
+    {
+     "t": "Nothing, provided it is sent within 72 hours of the breach.",
+     "why": "Content fails Rule 7(1)."
+    },
+    {
+     "t": "It is not in all 22 Eighth Schedule languages by default.",
+     "why": "Rule 7(1) does not mandate languages."
+    },
+    {
+     "t": "It omits consequences, mitigation, safety steps and a contact (Rule 7(1)(b)–(e)).",
+     "why": "Correct."
+    },
+    {
+     "t": "It should have been sent by the Board, not by the bank.",
+     "why": "The Fiduciary must send it."
+    }
+   ],
+   "answer": 2,
+   "cite": [
+    "r7.1"
+   ]
+  },
+  {
+   "id": "q4-03",
+   "set": "q-d4",
+   "day": 4,
+   "topic": "penalties",
+   "applied": true,
+   "q": "Which response after a breach will most help a Fiduciary under s. 33(2)?",
+   "options": [
+    {
+     "t": "Waiting for the full forensic report before taking any action.",
+     "why": "Delay hurts factor (e) and breaches Rule 7."
+    },
+    {
+     "t": "Prompt, effective mitigation with a documented timeline.",
+     "why": "Correct: s. 33(2)(e)."
+    },
+    {
+     "t": "Offering affected customers a gift voucher in exchange for not complaining.",
+     "why": "A term barring complaints is invalid (s. 6(2)) and looks bad."
+    },
+    {
+     "t": "Pointing out that the breach was caused by a vendor.",
+     "why": "s. 8(1): the Fiduciary is responsible."
+    }
+   ],
+   "answer": 1,
+   "cite": [
+    "s33.2"
+   ]
+  },
+  {
+   "id": "q4-04",
+   "set": "q-d4",
+   "day": 4,
+   "topic": "board",
+   "applied": false,
+   "q": "What happens if the Board finds insufficient grounds to proceed with an inquiry?",
+   "options": [
+    {
+     "t": "It must refer the matter to the Central Government.",
+     "why": "No such duty."
+    },
+    {
+     "t": "It must impose a minimum penalty of ₹1 crore.",
+     "why": "No minimum penalty exists."
+    },
+    {
+     "t": "It must forward the complaint to TDSAT.",
+     "why": "TDSAT hears appeals."
+    },
+    {
+     "t": "It may close the proceedings, recording reasons in writing.",
+     "why": "Correct: s. 28(4)."
+    }
+   ],
+   "answer": 3,
+   "cite": [
+    "s28.4"
+   ]
+  },
+  {
+   "id": "q4-05",
+   "set": "q-d4",
+   "day": 4,
+   "topic": "breach",
+   "applied": true,
+   "q": "An insurer's employee mistakenly uploads 300 policyholders' health declarations to a public folder for two hours. Which reports are required?",
+   "options": [
+    {
+     "t": "None, because the exposure lasted only two hours.",
+     "why": "No duration threshold."
+    },
+    {
+     "t": "Only an internal log entry, since it was accidental.",
+     "why": "Accidental disclosure is within s. 2(u)."
+    },
+    {
+     "t": "The Board and each of the 300 policyholders under Rule 7; assess CERT-In and IRDAI duties.",
+     "why": "Correct."
+    },
+    {
+     "t": "Only IRDAI, as insurers report to their sector regulator.",
+     "why": "DPDP duties apply too."
+    }
+   ],
+   "answer": 2,
+   "cite": [
+    "s2.u",
+    "r7",
+    "ext:irdai-circ-2023"
+   ]
+  },
+  {
+   "id": "q4-06",
+   "set": "q-d4",
+   "day": 4,
+   "topic": "board",
+   "applied": true,
+   "q": "During an inquiry, a bank offers to complete encryption of all customer databases within six months. What can the Board do?",
+   "options": [
+    {
+     "t": "Accept it as a voluntary undertaking, barring proceedings on its contents if honoured.",
+     "why": "Correct: s. 32."
+    },
+    {
+     "t": "Nothing: the Board must complete the inquiry and impose a penalty.",
+     "why": "s. 32 allows acceptance at any stage."
+    },
+    {
+     "t": "Refer it to the RBI for approval first.",
+     "why": "No such requirement."
+    },
+    {
+     "t": "Accept it only after the Appellate Tribunal approves.",
+     "why": "No approval needed."
+    }
+   ],
+   "answer": 0,
+   "cite": [
+    "s32"
+   ]
+  },
+  {
+   "id": "q4-07",
+   "set": "q-d4",
+   "day": 4,
+   "topic": "penalties",
+   "applied": false,
+   "q": "Which statement about the word \"significant\" in s. 33(1) is correct?",
+   "options": [
+    {
+     "t": "It sets a threshold for reporting breaches to the Board.",
+     "why": "Reporting has no threshold."
+    },
+    {
+     "t": "It is defined in s. 2 by reference to the number of people affected.",
+     "why": "It is not defined."
+    },
+    {
+     "t": "It means the breach must involve an SDF.",
+     "why": "Unrelated to SDF status."
+    },
+    {
+     "t": "It is a threshold for imposing a penalty, and it is not defined.",
+     "why": "Correct."
+    }
+   ],
+   "answer": 3,
+   "cite": [
+    "s33.1"
+   ]
+  },
+  {
+   "id": "q4-08",
+   "set": "q-d4",
+   "day": 4,
+   "topic": "board",
+   "applied": true,
+   "q": "A customer sues her bank in a civil court for a DPDP breach and seeks an injunction. What is the likely outcome?",
+   "options": [
+    {
+     "t": "The court hears it, as civil courts have concurrent jurisdiction.",
+     "why": "s. 39 bars civil courts."
+    },
+    {
+     "t": "The court lacks jurisdiction on matters within the Board's powers; she should go to the Board.",
+     "why": "Correct: s. 39."
+    },
+    {
+     "t": "The court transfers it to the Appellate Tribunal.",
+     "why": "TDSAT hears appeals from the Board."
+    },
+    {
+     "t": "The court may grant an injunction but not damages.",
+     "why": "s. 39 also bars injunctions."
+    }
+   ],
+   "answer": 1,
+   "cite": [
+    "s39"
+   ]
+  },
+  {
+   "id": "q4-09",
+   "set": "q-d4",
+   "day": 4,
+   "topic": "breach",
+   "applied": true,
+   "q": "A DDoS attack takes a broker's marketing site offline. No personal data is stored there. Which statement is correct?",
+   "options": [
+    {
+     "t": "It is a DPDP breach because availability was affected.",
+     "why": "Availability of personal data is the test; none was involved."
+    },
+    {
+     "t": "It must be reported to the Board within 72 hours.",
+     "why": "Not a personal data breach."
+    },
+    {
+     "t": "It may be a CERT-In reportable incident but is not a DPDP breach.",
+     "why": "Correct."
+    },
+    {
+     "t": "It is neither a CERT-In incident nor a DPDP breach.",
+     "why": "DDoS can be a CERT-In reportable incident type."
+    }
+   ],
+   "answer": 2,
+   "cite": [
+    "s2.u",
+    "ext:certin-2022"
+   ]
+  },
+  {
+   "id": "q4-10",
+   "set": "q-d4",
+   "day": 4,
+   "topic": "penalties",
+   "applied": false,
+   "q": "What is the maximum penalty for a Data Principal who breaches her duties under s. 15?",
+   "options": [
+    {
+     "t": "₹50 crore",
+     "why": "Residual head for others."
+    },
+    {
+     "t": "₹1 lakh",
+     "why": "Not the Schedule amount."
+    },
+    {
+     "t": "₹10,000",
+     "why": "Correct: Schedule item 5."
+    },
+    {
+     "t": "No penalty applies to Data Principals.",
+     "why": "Item 5 applies."
+    }
+   ],
+   "answer": 2,
+   "cite": [
+    "asch.5"
+   ]
+  }
+ ],
+ "scenarios": [
+  {
+   "id": "sc-d4-1",
+   "day": 4,
+   "sector": "Bank",
+   "minutes": 10,
+   "title": "The bank's weekend ransomware attack",
+   "situation": "**Fictional.** At 2 am on a Sunday in June 2027, Sahyadri Urban Bank (fictional) finds ransomware has encrypted its core banking servers. Backups are intact; restoration will take 18 hours. Forensics cannot yet say whether data was exfiltrated. The CEO wants to \"wait for forensics before telling anyone, to avoid panic\".",
+   "ask": "Give the CEO the reporting plan for the next 72 hours.",
+   "model": "- **It is a breach now.** Loss of access to personal data that compromises availability is a personal data breach (s. 2(u)), whether or not data left the network.\n- **Hour 0–6:** report to CERT-In within six hours of noticing. Check the bank's sector regulator's incident-reporting requirements and meet them.\n- **Without delay:** intimate the Board under Rule 7(2)(a): nature, extent, timing, location, likely impact (to the best of current knowledge).\n- **Without delay:** notify each affected customer through registered channels (Rule 7(1)): what happened, likely consequences (service disruption; possible data exposure under investigation), mitigation, steps they can take (watch for phishing), and a contact.\n- **By hour 72:** detailed Board report under Rule 7(2)(b), including findings so far and a report on customer notices. If forensics will not be ready, request an extension in writing early.\n- **Why not wait:** the duty has no harm threshold, and delay hurts mitigation under s. 33(2)(e) and risks up to ₹200 crore for notice failure.\n- **Uncertainty:** \"becoming aware\" and \"affected\" are undefined; treat all customers whose data sits on the encrypted servers as affected unless scope can be narrowed.",
+   "cite": [
+    "s2.u",
+    "ext:certin-2022",
+    "r7.1",
+    "r7.2",
+    "s33.2",
+    "asch.2"
+   ],
+   "checklist": {
+    "issue": "Outage is a breach; waiting is not an option.",
+    "clause": "s. 2(u), Rule 7(1), 7(2), CERT-In.",
+    "uncertainty": "Becoming aware; who is affected; exfiltration unknown.",
+    "action": "Hour-by-hour plan with extension request.",
+    "business": "Ties speed to lower penalty and customer trust."
+   }
+  },
+  {
+   "id": "sc-d4-2",
+   "day": 4,
+   "sector": "Fintech",
+   "minutes": 12,
+   "title": "The payments app and the insider",
+   "situation": "**Fictional.** PayNest (fictional), a payments app, learns that a customer support agent at its outsourced call centre photographed 1,200 customers' account screens and sold them. The call centre found out three weeks ago and only told PayNest today. The call centre says it handled the matter by dismissing the agent.",
+   "ask": "Advise PayNest's General Counsel.",
+   "model": "- **Breach:** unauthorised processing and disclosure (s. 2(u)).\n- **Responsibility:** PayNest is the Fiduciary and answers for its processor's processing (s. 8(1)); security safeguards cover processing on its behalf (s. 8(5)).\n- **Clock:** PayNest's Rule 7 duties run from becoming aware: today. Act now: Board intimation without delay, customer notices without delay, detailed report within 72 hours.\n- **The three-week delay:** will be examined under s. 33(2) (duration, mitigation). PayNest should document when it learnt of the breach and its contract terms.\n- **Contract:** check s. 8(2) and Rule 6(1)(f) terms; enforce breach-notice and audit clauses; consider whether access controls and screen-capture protections were reasonable (Rule 6(1)(b), (c)).\n- **Other duties:** CERT-In and any sector reporting for a payments business; law enforcement complaint for the theft.\n- **Uncertainty:** whether a processor's knowledge counts as the Fiduciary's awareness is not settled; a Board may treat PayNest as aware from when its agent knew.",
+   "cite": [
+    "s2.u",
+    "s8.1",
+    "s8.5",
+    "r7",
+    "s33.2",
+    "s8.2",
+    "r6.1.f",
+    "r6.1.b"
+   ],
+   "checklist": {
+    "issue": "Insider breach at a processor, with delayed notice.",
+    "clause": "s. 8(1), 8(5), Rule 7, Rule 6(1).",
+    "uncertainty": "Whether processor's knowledge is imputed.",
+    "action": "Notify now, enforce contract, fix controls.",
+    "business": "Responsibility cannot be outsourced."
+   }
+  },
+  {
+   "id": "sc-d4-3",
+   "day": 4,
+   "sector": "Healthcare",
+   "minutes": 12,
+   "title": "The hospital's Board inquiry",
+   "situation": "**Fictional.** CareFirst Hospitals (fictional) reported a breach of 50,000 patient records in August 2027. In November, the Board opened an inquiry. CareFirst has since encrypted all databases and replaced its vendor. The Board's notice asks for documents and summons the CIO. The CEO asks: can we stop this, and what will it cost?",
+   "ask": "Brief the CEO on options and exposure.",
+   "model": "- **Exposure:** up to ₹250 crore if safeguards were not reasonable (item 1); up to ₹200 crore if notices were late or incomplete (item 2). The Board imposes a penalty only if the breach is significant (s. 33(1)).\n- **Factors:** health data pushes type and nature (s. 33(2)(b)) up; prompt encryption and vendor change support mitigation (s. 33(2)(e)).\n- **Cooperate:** the Board has civil-court powers to summon the CIO and inspect documents (s. 28(7)). Produce evidence of controls, incident timeline and notices.\n- **Voluntary undertaking:** offer specific remediation commitments under s. 32; if accepted, it bars proceedings on those contents unless breached (penalty up to the original amount, item 6).\n- **If penalised:** appeal to TDSAT within 60 days (s. 29). Civil courts cannot intervene (s. 39).\n- **Uncertainty:** \"significant\" is undefined; no Board penalty decisions exist yet to benchmark amounts.",
+   "cite": [
+    "asch.1",
+    "asch.2",
+    "s33.1",
+    "s33.2",
+    "s28.7",
+    "s32",
+    "asch.6",
+    "s29",
+    "s39"
+   ],
+   "checklist": {
+    "issue": "Live inquiry: exposure and exits.",
+    "clause": "s. 33, Schedule, s. 28(7), s. 32, s. 29, s. 39.",
+    "uncertainty": "\"Significant\" undefined; no precedents.",
+    "action": "Cooperate, evidence pack, offer undertaking, appeal plan.",
+    "business": "Clear exposure range and a path to closure."
+   }
+  }
+ ],
+ "boardroom": [
+  {
+   "id": "br-20",
+   "day": 4,
+   "role": "CEO",
+   "q": "If we get breached, do we really have to tell every customer?",
+   "model": "Yes. Every affected customer must be told without delay, with what happened, what it means for them and what to do. There is no seriousness filter. Not doing it can cost up to ₹200 crore on top of the breach penalty, and a fast, honest notice reduces the penalty.",
+   "followup": {
+    "q": "Can we wait until we know the full facts?",
+    "a": "No. The Rules expect notice to the best of our knowledge, then updates. The Board's detailed report is due within 72 hours."
+   },
+   "cite": [
+    "r7.1",
+    "asch.2",
+    "s33.2"
+   ]
+  },
+  {
+   "id": "br-21",
+   "day": 4,
+   "role": "CISO",
+   "q": "Walk me through the first 72 hours of a breach under DPDP.",
+   "model": "Hour 0: triage confirms personal data is involved. Within 6 hours: CERT-In report. Without delay: short intimation to the Board and notices to each affected customer. By hour 72: detailed Board report covering causes, mitigation, findings, remediation and proof of customer notices; request more time in writing if needed.",
+   "followup": {
+    "q": "What starts the clock?",
+    "a": "Becoming aware of the breach. It is undefined, so we treat reasonable certainty, not full forensics, as the trigger."
+   },
+   "cite": [
+    "r7.2",
+    "r7.1",
+    "ext:certin-2022"
+   ]
+  },
+  {
+   "id": "br-22",
+   "day": 4,
+   "role": "General Counsel",
+   "q": "Can customers sue us for compensation after a breach?",
+   "model": "Not under the DPDP Act. Penalties go to the Consolidated Fund, and civil courts cannot hear matters within the Board's powers. Customers complain to the Board. Other legal routes, such as consumer law or contract, are outside this Act and must be assessed separately.",
+   "followup": {
+    "q": "Can we appeal a Board penalty?",
+    "a": "Yes, to the telecom appellate tribunal within 60 days, and from there to the Supreme Court."
+   },
+   "cite": [
+    "s34",
+    "s39",
+    "s29"
+   ]
+  },
+  {
+   "id": "br-23",
+   "day": 4,
+   "role": "Independent Director",
+   "q": "How does the Board decide the size of a penalty?",
+   "model": "It considers seven factors: gravity and duration, the type of data, repetition, any gain to us, how quickly and effectively we mitigated, proportionality and deterrence, and the impact of the penalty on us. It must first find the breach significant. Turnover is not a factor.",
+   "followup": {
+    "q": "What can we control?",
+    "a": "Mitigation speed and quality, repetition, and the evidence we keep."
+   },
+   "cite": [
+    "s33.1",
+    "s33.2"
+   ]
+  },
+  {
+   "id": "br-24",
+   "day": 4,
+   "role": "CEO",
+   "q": "Is there any way to settle with the Board?",
+   "model": "Yes. At any stage of an inquiry we can offer a voluntary undertaking, committing to specific actions by specific dates. If the Board accepts it, proceedings on those points stop. If we then fail to deliver, the penalty can be as high as for the original breach.",
+   "followup": {
+    "q": "Does it have to be public?",
+    "a": "The undertaking may include publicising it; the Board decides the terms with us."
+   },
+   "cite": [
+    "s32",
+    "asch.6"
+   ]
+  }
+ ]
+}

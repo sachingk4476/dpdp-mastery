@@ -8,7 +8,7 @@ const SHOTS = process.argv.includes('--shots');
 const WIDTHS = (process.env.WIDTHS || '390').split(',').map(Number);
 const DATE = process.env.DATE || '2026-12-23';
 const ROUTES = (process.env.ROUTES || [
-  'today', 'learn', 'day/1', 'day/2', 'block/d1-l1', 'block/d2-l3', 'block/d1-sc1', 'block/d1-q', 'practise', 'cards',
+  'today', 'learn', 'day/1', 'day/2', 'day/3', 'day/4', 'day/5', 'day/6', 'day/7', 'block/d3-l3', 'block/d4-l2', 'block/d5-l3', 'block/d6-l5', 'block/d7-l1', 'block/d7-mock1', 'block/d7-br', 'block/d7-rev', 'test/mock', 'block/d1-l1', 'block/d2-l3', 'block/d1-sc1', 'block/d1-q', 'practise', 'cards',
   'drills', 'scenarios', 'boardroom', 'tests', 'test/diag', 'clauses', 'clause/s8', 'clause/r7', 'clause/asch', 'clause/rsch1',
   'readiness', 'settings', 'mistakes', 'deliverables', 'labs', 'summary', 'topic/consent', 'revision'
 ].join(',')).split(',');

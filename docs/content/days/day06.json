@@ -1,0 +1,740 @@
+{
+ "day": 6,
+ "date": "2026-12-28",
+ "theme": "Transfers, exemptions, sector overlap",
+ "status": "ready",
+ "part": "A",
+ "summary": "Cross-border transfers under a negative list, the exemptions in s. 17, research and startups, how the Act sits with RBI, SEBI, IRDAI and CERT-In rules, the Government's power to call for information, and a point-by-point comparison with GDPR.",
+ "core": [
+  "d6-l1",
+  "d6-l2",
+  "d6-l3",
+  "d6-l4",
+  "d6-l5",
+  "d6-sc1",
+  "d6-q"
+ ],
+ "deeper": [
+  "d6-l6",
+  "d6-cards",
+  "d6-drill",
+  "d6-sc2",
+  "d6-sc3"
+ ],
+ "blocks": [
+  {
+   "id": "d6-l1",
+   "type": "lesson",
+   "title": "Transfers outside India",
+   "minutes": 14,
+   "topic": "transfers",
+   "screens": [
+    {
+     "point": "Transfers are allowed unless the Government restricts a country by notification. Stricter laws still apply.",
+     "body": [
+      {
+       "tag": "Law",
+       "text": "s. 16(1): the Central Government may, by notification, restrict transfer of personal data by a Fiduciary to any notified country or territory. s. 16(2): nothing in s. 16 restricts any other law providing a higher degree of protection for, or restriction on, transfers of personal data outside India.",
+       "cite": [
+        "s16.1",
+        "s16.2"
+       ]
+      },
+      {
+       "tag": "Interpretation",
+       "text": "This is a negative list: no adequacy finding, contract clauses or approval is required. No country had been notified as restricted as of 22 December 2026. s. 41 requires notifications under s. 16 to be laid before Parliament.",
+       "cite": [
+        "s16.1",
+        "s41"
+       ],
+       "silent": true
+      },
+      {
+       "tag": "Interpretation",
+       "text": "s. 16(2) preserves sector data-location rules. Financial Services clients must check their regulators' current rules on where specified data (for example, payment system data) must be stored; this app does not set those rules out because they could not be confirmed from an official page.",
+       "cite": [
+        "s16.2"
+       ],
+       "silent": true
+      }
+     ],
+     "clause": [
+      "s16.1"
+     ],
+     "client": "For most clients the DPDP transfer analysis is short: no restricted country, so focus on sector rules and on Rule 15 for requests from foreign governments.",
+     "check": {
+      "q": "A bank wants to use a Singapore data centre for analytics on customer data. Under DPDP, what is required?",
+      "options": [
+       {
+        "t": "An adequacy decision for Singapore issued by the Board.",
+        "why": "No adequacy mechanism exists."
+       },
+       {
+        "t": "Standard contractual clauses approved in advance by MeitY.",
+        "why": "No SCC requirement in the Act."
+       },
+       {
+        "t": "Nothing under s. 16 unless Singapore is restricted; sector rules apply.",
+        "why": "Correct: s. 16(1) and (2)."
+       },
+       {
+        "t": "Prior consent of each customer to the cross-border transfer.",
+        "why": "No transfer-specific consent is required."
+       }
+      ],
+      "answer": 2
+     }
+    },
+    {
+     "point": "Rule 15: the Government may set requirements on making data available to foreign States and entities they control.",
+     "body": [
+      {
+       "tag": "Law",
+       "text": "Rule 15: personal data may be transferred outside India subject to meeting requirements the Central Government may specify by general or special order regarding making it available to any foreign State, or any person or entity under the control of or any agency of such a State.",
+       "cite": [
+        "r15"
+       ]
+      },
+      {
+       "tag": "Interpretation",
+       "text": "Rule 15 targets access by foreign governments, not ordinary commercial transfers. No order under Rule 15 had been issued as of 22 December 2026. Clients with state-owned foreign partners or exposure to foreign government data requests should track it.",
+       "cite": [
+        "r15"
+       ],
+       "silent": true
+      }
+     ],
+     "clause": [
+      "r15"
+     ],
+     "client": "Add \"foreign government access\" to vendor due diligence: who controls the vendor, and which governments can compel it to hand over data.",
+     "check": {
+      "q": "What does Rule 15 address?",
+      "options": [
+       {
+        "t": "Making personal data available to foreign States or their entities.",
+        "why": "Correct."
+       },
+       {
+        "t": "Localisation of all financial data within the territory of India.",
+        "why": "Not in Rule 15."
+       },
+       {
+        "t": "Adequacy assessments of foreign countries by the Central Government.",
+        "why": "No adequacy process exists."
+       },
+       {
+        "t": "Consent requirements for transfers between group companies.",
+        "why": "Not in Rule 15."
+       }
+      ],
+      "answer": 0
+     }
+    }
+   ],
+   "cxo": {
+    "text": "We can move data abroad freely unless the Government blacklists a country, and none is blacklisted today. The Government can also set conditions on making data available to foreign governments. The real constraint for us is sector rules on where certain financial data must stay, which the DPDP Act expressly preserves.",
+    "cite": [
+     "s16.1",
+     "r15",
+     "s16.2"
+    ]
+   }
+  },
+  {
+   "id": "d6-l2",
+   "type": "lesson",
+   "title": "The s. 17(1) exemptions",
+   "minutes": 15,
+   "topic": "exemptions",
+   "screens": [
+    {
+     "point": "Six situations switch off most duties and all rights, but never s. 8(1) responsibility or s. 8(5) security.",
+     "body": [
+      {
+       "tag": "Law",
+       "text": "s. 17(1): Chapter II (except s. 8(1) and (5)), Chapter III and s. 16 do not apply where processing is: (a) necessary for enforcing a legal right or claim; (b) by a court, tribunal or body with judicial, quasi-judicial, regulatory or supervisory functions, where necessary for those functions; (c) in the interest of prevention, detection, investigation or prosecution of offences or contraventions; (d) of non-Indian Data Principals under contract with a foreign person; (e) necessary for a court- or tribunal-approved compromise, arrangement, merger, amalgamation, demerger or transfer of undertaking; (f) to ascertain financial information, assets and liabilities of a loan defaulter of a financial institution, subject to disclosure rules in other laws.",
+       "cite": [
+        "s17.1"
+       ]
+      },
+      {
+       "tag": "Interpretation",
+       "text": "Because s. 8(6) breach intimation is in Chapter II and is not preserved, it does not apply to processing covered by s. 17(1). Security safeguards (s. 8(5)) still do, with up to ₹250 crore exposure.",
+       "cite": [
+        "s17.1",
+        "s8.6",
+        "s8.5"
+       ],
+       "silent": true
+      }
+     ],
+     "clause": [
+      "s17.1"
+     ],
+     "client": "Exemptions apply to specific processing, not to the whole organisation. A bank recovering a defaulted loan is exempt for that recovery processing only.",
+     "check": {
+      "q": "Which duty still applies to processing exempted under s. 17(1)?",
+      "options": [
+       {
+        "t": "Giving a notice under s. 5.",
+        "why": "Chapter II, not preserved."
+       },
+       {
+        "t": "Responding to an access request under s. 11.",
+        "why": "Chapter III, not applicable."
+       },
+       {
+        "t": "Breach intimation under s. 8(6).",
+        "why": "Not preserved by s. 17(1)."
+       },
+       {
+        "t": "Reasonable security safeguards under s. 8(5).",
+        "why": "Correct: preserved."
+       }
+      ],
+      "answer": 3
+     }
+    },
+    {
+     "point": "In Financial Services, three exemptions matter most: legal claims, offences and loan defaulters.",
+     "body": [
+      {
+       "tag": "Law",
+       "text": "s. 17(1)(f) illustration: X defaults on a bank loan instalment; the bank may process X's personal data to ascertain her financial information, assets and liabilities. \"Default\" and \"financial institution\" take their meanings from the Insolvency and Bankruptcy Code, 2016.",
+       "cite": [
+        "s17.1"
+       ]
+      },
+      {
+       "tag": "Interpretation",
+       "text": "s. 17(1)(f) covers ascertaining a defaulter's financial position. It does not obviously cover collection calls, contacting the borrower's relatives or sharing data with recovery agents beyond that purpose. s. 17(1)(a) (enforcing a legal claim) may cover litigation and recovery proceedings. Fraud investigation may fall under s. 17(1)(c).",
+       "cite": [
+        "s17.1"
+       ],
+       "silent": true
+      },
+      {
+       "tag": "Interpretation",
+       "text": "s. 17(1)(b) covers regulators exercising supervisory functions. Data a bank gives the RBI during an inspection is processed by the RBI under this exemption; the bank's own disclosure to the regulator rests on s. 7(d) or the relevant law.",
+       "cite": [
+        "s17.1",
+        "s7"
+       ],
+       "silent": true
+      }
+     ],
+     "clause": [
+      "s17.1.f"
+     ],
+     "client": "Collections practices are a pressure point: the exemption for defaulters is narrow, and recovery agents remain the lender's processors.",
+     "check": {
+      "q": "A bank's recovery agent calls a defaulting borrower's colleagues to pressure her. Does s. 17(1)(f) cover this?",
+      "options": [
+       {
+        "t": "Yes, any processing about a defaulter is exempt from the Act.",
+        "why": "s. 17(1)(f) is limited to ascertaining financial information and assets."
+       },
+       {
+        "t": "Yes, because the recovery agent is the bank's Data Processor.",
+        "why": "Processor status does not create an exemption."
+       },
+       {
+        "t": "Unlikely: it covers ascertaining her finances, not calling colleagues.",
+        "why": "Correct: Interpretation."
+       },
+       {
+        "t": "No, because s. 17 applies only to processing by the State.",
+        "why": "s. 17(1) applies to private Fiduciaries too."
+       }
+      ],
+      "answer": 2
+     }
+    }
+   ],
+   "cxo": {
+    "text": "Some processing is largely exempt: enforcing legal claims, regulators' supervision, crime investigation, offshore client work, court-approved mergers, and checking a loan defaulter's assets. Rights and notices fall away, but security obligations never do. The defaulter exemption is narrow: it covers finding out a borrower's financial position, not aggressive collection practices.",
+    "cite": [
+     "s17.1",
+     "s8.5"
+    ]
+   }
+  },
+  {
+   "id": "d6-l3",
+   "type": "lesson",
+   "title": "State, research and startup exemptions",
+   "minutes": 13,
+   "topic": "exemptions",
+   "screens": [
+    {
+     "point": "Notified State instrumentalities and research meeting the standards are outside the Act entirely.",
+     "body": [
+      {
+       "tag": "Law",
+       "text": "s. 17(2): the Act does not apply to processing (a) by a State instrumentality the Central Government notifies in the interests of sovereignty and integrity, security of the State, friendly relations with foreign States, public order or preventing incitement to related cognizable offences; and (b) necessary for research, archiving or statistical purposes, if not used to take any decision specific to a Data Principal and carried on in accordance with prescribed standards.",
+       "cite": [
+        "s17.2"
+       ]
+      },
+      {
+       "tag": "Law",
+       "text": "Rule 16: the Act does not apply to processing necessary for research, archiving or statistical purposes carried on in accordance with the Second Schedule standards (lawful, purpose-limited, necessary data, accuracy, retention limits, security, accountability).",
+       "cite": [
+        "r16",
+        "rsch2"
+       ]
+      },
+      {
+       "tag": "Interpretation",
+       "text": "Rule 16 does not repeat the Act's condition that the data is not used for decisions about a specific individual. The Act's condition still applies, because a rule cannot widen a statutory exemption.",
+       "cite": [
+        "s17.2",
+        "r16"
+       ],
+       "silent": true
+      }
+     ],
+     "clause": [
+      "s17.2"
+     ],
+     "client": "Bank analytics teams often call model building \"research\". If the model scores individual customers, the research exemption does not apply.",
+     "check": {
+      "q": "An insurer builds a statistical model on claims data and then uses it to price individual renewals. Does the research exemption apply to the pricing?",
+      "options": [
+       {
+        "t": "Yes, because the model was built for statistical purposes.",
+        "why": "Using it for individual decisions takes it outside s. 17(2)(b)."
+       },
+       {
+        "t": "No: s. 17(2)(b) excludes data used for decisions specific to a Data Principal.",
+        "why": "Correct."
+       },
+       {
+        "t": "Yes, if the model meets Second Schedule standards.",
+        "why": "The Act's decision condition still applies."
+       },
+       {
+        "t": "No, because insurers cannot do research.",
+        "why": "Any Fiduciary may rely on it if the conditions are met."
+       }
+      ],
+      "answer": 1
+     }
+    },
+    {
+     "point": "Startups and other notified classes may be relieved of some duties. The State gets relief from erasure.",
+     "body": [
+      {
+       "tag": "Law",
+       "text": "s. 17(3): the Government may notify Fiduciaries or classes, including startups, to which s. 5 (notice), s. 8(3) (accuracy), s. 8(7) (erasure), s. 10 (SDF) and s. 11 (access) do not apply, having regard to volume and nature of data. s. 17(4): for State processing, s. 8(7) and s. 12(3) do not apply, nor s. 12(2) where no decision affecting the person is made. s. 17(5): within five years of commencement, the Government may declare any provision inapplicable to any Fiduciary or class for a specified period.",
+       "cite": [
+        "s17.3",
+        "s17.4",
+        "s17.5"
+       ]
+      },
+      {
+       "tag": "Interpretation",
+       "text": "No s. 17(3) or s. 17(5) notification had been issued as of 22 December 2026. Even if a startup is notified under s. 17(3), consent (s. 6), security (s. 8(5)) and breach intimation (s. 8(6)) still apply.",
+       "cite": [
+        "s17.3",
+        "s17.5"
+       ],
+       "silent": true
+      }
+     ],
+     "clause": [
+      "s17.3"
+     ],
+     "client": "Fintech startups should not plan on a s. 17(3) exemption: none exists yet, and it would not cover consent, security or breach duties anyway.",
+     "check": {
+      "q": "If a fintech startup were notified under s. 17(3), which duty would still apply?",
+      "options": [
+       {
+        "t": "Giving a notice under s. 5.",
+        "why": "Listed in s. 17(3)."
+       },
+       {
+        "t": "Erasure under s. 8(7).",
+        "why": "Listed in s. 17(3)."
+       },
+       {
+        "t": "Breach intimation under s. 8(6).",
+        "why": "Correct: not listed in s. 17(3)."
+       },
+       {
+        "t": "Access under s. 11.",
+        "why": "Listed in s. 17(3)."
+       }
+      ],
+      "answer": 2
+     }
+    }
+   ],
+   "cxo": {
+    "text": "Some processing sits outside the law: notified security agencies, and genuine research that never drives decisions about individuals. The Government can also lighten duties for startups and others, but has not done so yet, and even then consent, security and breach reporting would still apply. Our model building counts as research only until it scores customers.",
+    "cite": [
+     "s17.2",
+     "s17.3"
+    ]
+   }
+  },
+  {
+   "id": "d6-l4",
+   "type": "lesson",
+   "title": "DPDP alongside RBI, SEBI, IRDAI and CERT-In",
+   "minutes": 14,
+   "topic": "sector",
+   "screens": [
+    {
+     "point": "The Act adds to sector rules; where they truly conflict, the Act prevails.",
+     "body": [
+      {
+       "tag": "Law",
+       "text": "s. 38(1): the Act is in addition to, and not in derogation of, any other law. s. 38(2): in a conflict between the Act and another law, the Act prevails to the extent of the conflict. s. 16(2) separately preserves stricter laws on transfers.",
+       "cite": [
+        "s38.1",
+        "s38.2",
+        "s16.2"
+       ]
+      },
+      {
+       "tag": "Interpretation",
+       "text": "Most sector rules do not conflict with DPDP: they add requirements (retention periods, incident reporting, outsourcing controls, data location). Where a sector rule requires retention, s. 8(7) allows it. True conflicts are rare; s. 38(2) is a tie-breaker, not a licence to ignore sector rules.",
+       "cite": [
+        "s38.2",
+        "s8.7"
+       ],
+       "silent": true
+      }
+     ],
+     "clause": [
+      "s38"
+     ],
+     "client": "Build one integrated control set: DPDP plus sector rules, mapped together. Separate programmes for each regulator create duplicate work and gaps.",
+     "check": {
+      "q": "A bank must keep transaction records for a period under banking law. A customer asks for erasure under DPDP. Which statement is correct?",
+      "options": [
+       {
+        "t": "DPDP prevails under s. 38(2), so the records must be erased.",
+        "why": "There is no conflict: s. 8(7) and s. 12(3) allow retention required by law."
+       },
+       {
+        "t": "Banking law prevails because it is the special law.",
+        "why": "There is no conflict to resolve."
+       },
+       {
+        "t": "The bank must ask the Board which law applies.",
+        "why": "No such procedure."
+       },
+       {
+        "t": "No conflict: DPDP allows retention required by law, so the records are kept.",
+        "why": "Correct: s. 8(7), s. 12(3), s. 38(1)."
+       }
+      ],
+      "answer": 3
+     }
+    },
+    {
+     "point": "What is confirmed for this app: CERT-In's six-hour rule and 180-day logs; IRDAI's 24-hour detail requirement; SEBI and RBI frameworks by name.",
+     "body": [
+      {
+       "tag": "Law",
+       "text": "Confirmed from official pages: CERT-In directions of 28 April 2022 (six-hour incident reporting; ICT logs for a rolling 180 days in India); IRDAI circular of 13 June 2023 (six hours to CERT-In with a copy to IRDAI; details to IRDAI within 24 hours) referring to the IRDAI Information and Cyber Security Guidelines, 2023.",
+       "cite": [
+        "ext:certin-2022",
+        "ext:irdai-circ-2023",
+        "ext:irdai-ics-2023"
+       ]
+      },
+      {
+       "tag": "Interpretation",
+       "text": "Cited by title and date only, because their detailed requirements were not checked against official text for this app: SEBI's Cybersecurity and Cyber Resilience Framework circular of 20 August 2024, and the RBI (Digital Lending) Directions, 2025 of 8 May 2025. Check the current text before advising on either.",
+       "cite": [
+        "ext:sebi-cscrf-2024",
+        "ext:rbi-dl-2025"
+       ],
+       "silent": true
+      }
+     ],
+     "clause": [
+      "s38.1"
+     ],
+     "client": "For each Financial Services client, list the sector instruments that touch personal data, and map each requirement against the DPDP control it supports or extends.",
+     "check": {
+      "q": "Which statement about sector rules and DPDP is most accurate?",
+      "options": [
+       {
+        "t": "Sector rules stop applying to personal data from 13 May 2027.",
+        "why": "s. 38(1): the Act is in addition."
+       },
+       {
+        "t": "They apply alongside DPDP; DPDP prevails only in a genuine conflict.",
+        "why": "Correct: s. 38."
+       },
+       {
+        "t": "DPDP applies only to entities without a sector regulator.",
+        "why": "No such limit."
+       },
+       {
+        "t": "Sector regulators enforce DPDP for their regulated entities.",
+        "why": "The Board enforces DPDP."
+       }
+      ],
+      "answer": 1
+     }
+    }
+   ],
+   "cxo": {
+    "text": "DPDP sits on top of our existing RBI, SEBI, IRDAI and CERT-In obligations; it does not replace them. Where a sector rule requires us to keep data or report incidents, we still do. The Act only overrides another law in a genuine conflict, which is rare. The efficient approach is one integrated control set, not separate programmes per regulator.",
+    "cite": [
+     "s38",
+     "ext:certin-2022"
+    ]
+   }
+  },
+  {
+   "id": "d6-l5",
+   "type": "lesson",
+   "title": "DPDP against GDPR, point by point",
+   "minutes": 14,
+   "topic": "gdpr",
+   "screens": [
+    {
+     "point": "Grounds, sensitive data and breach reporting: where GDPR habits mislead most.",
+     "body": [
+      {
+       "tag": "Interpretation",
+       "text": "**Background on GDPR (not from this app's sources):** GDPR offers six lawful bases including contract, legal obligation and legitimate interests; DPDP offers consent or nine listed legitimate uses (s. 4, s. 7). GDPR has special categories of data with stricter conditions; DPDP has none (s. 2(t)). GDPR requires notifying the authority only where a breach is likely to result in a risk, and individuals only where the risk is high; DPDP requires both for every breach (s. 8(6), Rule 7).",
+       "cite": [
+        "s4.1",
+        "s7",
+        "s2.t",
+        "s8.6",
+        "r7"
+       ]
+      },
+      {
+       "tag": "Interpretation",
+       "text": "GDPR treats paper filing systems as in scope; DPDP covers only digital personal data, or data digitised later (s. 3(a)). GDPR's territorial reach includes monitoring behaviour in the EU; DPDP's s. 3(b) has only the offering limb.",
+       "cite": [
+        "s3"
+       ]
+      }
+     ],
+     "clause": [
+      "s4"
+     ],
+     "client": "Global privacy teams must not import GDPR records of processing, lawful-basis assessments or breach-risk matrices unchanged. Each needs re-mapping to DPDP.",
+     "check": {
+      "q": "Which statement correctly contrasts DPDP with GDPR?",
+      "options": [
+       {
+        "t": "Both require breach notice to individuals only when the risk is high.",
+        "why": "DPDP requires notice for every breach."
+       },
+       {
+        "t": "DPDP has no legitimate-interests ground and no special categories of data.",
+        "why": "Correct."
+       },
+       {
+        "t": "Both allow processing necessary for a contract without consent.",
+        "why": "DPDP has no contract ground."
+       },
+       {
+        "t": "DPDP's territorial scope includes monitoring behaviour in India.",
+        "why": "s. 3(b) has only the offering limb."
+       }
+      ],
+      "answer": 1
+     }
+    },
+    {
+     "point": "Rights, DPO, transfers, children and penalties: the rest of the comparison.",
+     "body": [
+      {
+       "tag": "Interpretation",
+       "text": "**Background on GDPR (not from this app's sources):** GDPR gives portability, objection and rights on automated decisions; DPDP gives access (a summary), correction, erasure, grievance and nomination (ss. 11–14). GDPR requires DPOs for public bodies and large-scale monitoring; DPDP requires them only for SDFs (s. 10(2)). GDPR restricts transfers without adequacy or safeguards; DPDP uses a negative list (s. 16). GDPR's default age for children's consent to online services is 16 (member states may lower it to 13); DPDP's child is anyone under 18 (s. 2(f)). GDPR fines reach 4% of global turnover; DPDP penalties are fixed maximums per instance, up to ₹250 crore (Schedule).",
+       "cite": [
+        "s11.1",
+        "s14",
+        "s10.2",
+        "s16.1",
+        "s2.f",
+        "asch"
+       ]
+      },
+      {
+       "tag": "Interpretation",
+       "text": "DPDP also imposes duties on individuals (s. 15) and gives no compensation right (s. 34); GDPR gives individuals a right to compensation. DPDP's Board is an adjudicator acting on intimations and complaints; GDPR authorities have wide investigative and audit powers.",
+       "cite": [
+        "s15",
+        "s34",
+        "s27.1"
+       ]
+      }
+     ],
+     "clause": [
+      "s2.f"
+     ],
+     "client": "A one-page DPDP-versus-GDPR table is one of the most requested items by multinational clients' global privacy offices.",
+     "check": {
+      "q": "Which is true of DPDP but NOT of GDPR?",
+      "options": [
+       {
+        "t": "Individuals have a right to compensation for breaches.",
+        "why": "GDPR gives this; DPDP does not (s. 34)."
+       },
+       {
+        "t": "Individuals have statutory duties, with a penalty for breaching them.",
+        "why": "Correct: s. 15 and Schedule item 5."
+       },
+       {
+        "t": "Data portability is a right of the individual.",
+        "why": "GDPR has it; DPDP does not."
+       },
+       {
+        "t": "Penalties may be a percentage of global turnover.",
+        "why": "GDPR uses turnover; DPDP uses fixed maximums."
+       }
+      ],
+      "answer": 1
+     }
+    }
+   ],
+   "cxo": {
+    "text": "If you know GDPR, unlearn five things: there is no legitimate-interests ground, no sensitive data category, no risk threshold for breach reporting, no portability right, and no turnover-based fines. India is stricter on breach reporting and children, who are everyone under 18, and lighter on transfers, DPOs and individual rights.",
+    "cite": [
+     "s4",
+     "s8.6",
+     "s2.f",
+     "asch"
+    ]
+   }
+  },
+  {
+   "id": "d6-l6",
+   "type": "lesson",
+   "title": "The Government's power to call for information",
+   "minutes": 12,
+   "topic": "sector",
+   "screens": [
+    {
+     "point": "The Government may require any Fiduciary or intermediary to furnish information, sometimes in confidence.",
+     "body": [
+      {
+       "tag": "Law",
+       "text": "s. 36: the Central Government may require the Board and any Data Fiduciary or intermediary to furnish such information as it may call for. Rule 23(1): for Seventh Schedule purposes, through the authorised person listed, the Government may require information within a specified period.",
+       "cite": [
+        "s36",
+        "r23.1"
+       ]
+      },
+      {
+       "tag": "Law",
+       "text": "Seventh Schedule purposes: (1) State use in the interest of sovereignty and integrity or security of the State; (2) State use for performing functions under law or for disclosure to meet legal obligations; (3) assessment for SDF notification. Rule 23(2): where disclosure of the request would prejudice sovereignty, integrity or security, the Government may require the Fiduciary not to tell the Data Principal or anyone else without written permission.",
+       "cite": [
+        "rsch7",
+        "r23.2"
+       ]
+      },
+      {
+       "tag": "Interpretation",
+       "text": "The Rule 8(3) one-year retention exists to serve these purposes. Rule 23(2) confidentiality may conflict with s. 11 access answers; s. 11(2) and s. 17(1)(c) cover some of this, but not every case.",
+       "cite": [
+        "r8.3",
+        "r23.2",
+        "s11.2"
+       ],
+       "silent": true
+      }
+     ],
+     "clause": [
+      "r23"
+     ],
+     "client": "Clients need a government-request procedure: verify the authorised person and purpose, log requests, apply confidentiality orders, and route through legal.",
+     "check": {
+      "q": "What may the Government require under Rule 23(2)?",
+      "options": [
+       {
+        "t": "That the Fiduciary delete the data immediately after furnishing it.",
+        "why": "Not in Rule 23."
+       },
+       {
+        "t": "That the Fiduciary pay a processing fee for each request it receives.",
+        "why": "Not in Rule 23."
+       },
+       {
+        "t": "That the Fiduciary localise all of its customer data within India.",
+        "why": "Localisation is Rule 13(4) for SDFs."
+       },
+       {
+        "t": "That the Fiduciary not tell the customer, where security is at stake.",
+        "why": "Correct."
+       }
+      ],
+      "answer": 3
+     }
+    }
+   ],
+   "cxo": {
+    "text": "The Government can require us to hand over information for national security, legal functions, or to assess whether we should be a Significant Data Fiduciary, and can order us not to tell the customer. We need a controlled process to verify and log such requests. The one-year retention rule keeps that data available when asked for.",
+    "cite": [
+     "s36",
+     "r23",
+     "rsch7",
+     "r8.3"
+    ]
+   }
+  },
+  {
+   "id": "d6-sc1",
+   "type": "scenario",
+   "title": "Scenario: the bank's offshore analytics and collections",
+   "minutes": 10,
+   "ref": "sc-d6-1"
+  },
+  {
+   "id": "d6-q",
+   "type": "quiz",
+   "title": "Day 6 quiz",
+   "minutes": 10,
+   "ref": "q-d6"
+  },
+  {
+   "id": "d6-cards",
+   "type": "cards",
+   "title": "Day 6 flashcards",
+   "minutes": 12,
+   "filter": {
+    "day": 6
+   },
+   "limit": 25
+  },
+  {
+   "id": "d6-drill",
+   "type": "drill",
+   "title": "Day 6 clause drills",
+   "minutes": 12,
+   "filter": {
+    "day": 6
+   },
+   "limit": 12
+  },
+  {
+   "id": "d6-sc2",
+   "type": "scenario",
+   "title": "Scenario: the European parent's GDPR playbook",
+   "minutes": 12,
+   "ref": "sc-d6-2"
+  },
+  {
+   "id": "d6-sc3",
+   "type": "scenario",
+   "title": "Scenario: the government scheme and the research lab",
+   "minutes": 12,
+   "ref": "sc-d6-3"
+  }
+ ]
+}

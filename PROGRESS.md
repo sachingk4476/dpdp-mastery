@@ -28,12 +28,17 @@ Before every commit: `python tools/check_content.py && python tools/leak_check.p
 ## Stage 3 — Days 3–7, law mock, one-page summary, test, publish
 - [x] Day 3 (day03.json, law-d3.json, q-d3)
 - [x] Day 4 (day04.json, law-d4.json, q-d4)
-- [ ] Day 5 rights, children, SDFs (day05.json, law-d5.json, q-d5)
-- [ ] Day 6 transfers, exemptions, sector, GDPR (day06.json, law-d6.json, q-d6)
-- [ ] Day 7 boardroom and mock (day07.json, law-d7.json: 6+ scenarios, mock 50 Qs set 'mock', boardroom to 40+)
-- [ ] totals: cards ≥150, drills ≥100; summary bank (content/banks/summary.json)
-- [ ] check, leak check, build, smoke + flows, commit, push
+- [x] Day 5 rights, children, SDFs (day05.json, law-d5.json, q-d5)
+- [x] Day 6 transfers, exemptions, sector, GDPR (day06.json, law-d6.json, q-d6)
+- [x] Day 7 boardroom and mock (day07.json, law-d7.json: 6+ scenarios, mock 50 Qs set 'mock', boardroom to 40+)
+- [x] totals: 153 law cards, 102 drills, 24 scenarios, 42 boardroom, 24 mistakes; content/banks/summary.json; mock in law-mock.json (sets mock1–3)
+- [x] check, leak check, build, smoke + flows passed; committed and pushed
 ## Stage 4 — Days 8–12, deliverable library, labs, test, publish
+- [ ] content/deliverables/*.json or banks/deliv-*.json: 18 deliverable lessons (9 parts each), cards ≥8 each (part 'B')
+- [ ] labs: 3 gap report, 3 application assessment, 1 each for other 16, plus 2 final-test labs
+- [ ] consistency + build-order drills; quizzes q-d8..q-d11 (part 'B'); final test (20 Qs + 2 labs)
+- [ ] day08–day12.json (core includes a 10-min revision block)
+- [ ] check, leak check, build, tests, commit, push
 ## Stage 5 — Private content from deliverables/ (confirmed) → private/ ; pack tool; ADD-PRIVATE-CONTENT.md
 ## Stage 6 — Section 9 checks (scripts, subagent review, Playwright at 4 widths, offline, schedule dates, leak search)
 ## Stage 7 — Final message

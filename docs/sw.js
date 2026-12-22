@@ -1,7 +1,7 @@
 // Service worker: caches the whole app and all public content on install.
 // One cache per version. Old and new files are never mixed: the active worker serves only its own cache.
 // A new version waits until the user taps "Update now" (SKIP_WAITING); it never activates mid-session on its own.
-const VERSION = "2026.12.22.2119-61bf378d";
+const VERSION = "2026.12.22.2142-23c7d507";
 const FILES = [
 "./",
 "./index.html",
@@ -34,9 +34,21 @@ const FILES = [
 "./content/banks/common.json",
 "./content/banks/law-d1.json",
 "./content/banks/law-d2.json",
+"./content/banks/law-d3.json",
+"./content/banks/law-d4.json",
+"./content/banks/law-d5.json",
+"./content/banks/law-d6.json",
+"./content/banks/law-d7.json",
+"./content/banks/law-mock.json",
+"./content/banks/summary.json",
 "./content/banks/tests.json",
 "./content/days/day01.json",
 "./content/days/day02.json",
+"./content/days/day03.json",
+"./content/days/day04.json",
+"./content/days/day05.json",
+"./content/days/day06.json",
+"./content/days/day07.json",
 "./content/law/act.json",
 "./content/law/commencement.json",
 "./content/law/notes.json",

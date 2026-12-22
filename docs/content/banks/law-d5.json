@@ -1,0 +1,1026 @@
+{
+ "cards": [
+  {
+   "id": "c5-01",
+   "day": 5,
+   "topic": "rights",
+   "front": "What three things can a Data Principal obtain under s. 11(1)?",
+   "back": "(a) A summary of personal data and processing activities; (b) identities of all other Fiduciaries and Processors it was shared with, and what was shared; (c) other prescribed information.",
+   "cite": [
+    "s11.1"
+   ]
+  },
+  {
+   "id": "c5-02",
+   "day": 5,
+   "topic": "rights",
+   "front": "Which sharing is carved out of the s. 11 access answer?",
+   "back": "Sharing with a Fiduciary authorised by law, on its written request, for prevention, detection or investigation of offences or cyber incidents, or prosecution or punishment (s. 11(2)).",
+   "cite": [
+    "s11.2"
+   ]
+  },
+  {
+   "id": "c5-03",
+   "day": 5,
+   "topic": "rights",
+   "front": "To which processing do access, correction and erasure rights apply?",
+   "back": "Processing based on consent, including s. 7(a) voluntary provision (s. 11(1), s. 12(1)).",
+   "cite": [
+    "s11.1",
+    "s12.1"
+   ]
+  },
+  {
+   "id": "c5-04",
+   "day": 5,
+   "topic": "rights",
+   "front": "What must a Fiduciary do on a correction request?",
+   "back": "Correct inaccurate or misleading data, complete incomplete data, and update data (s. 12(2)).",
+   "cite": [
+    "s12.2"
+   ]
+  },
+  {
+   "id": "c5-05",
+   "day": 5,
+   "topic": "rights",
+   "front": "When may a Fiduciary refuse an erasure request?",
+   "back": "When retention is necessary for the specified purpose or for compliance with law (s. 12(3)).",
+   "cite": [
+    "s12.3"
+   ]
+  },
+  {
+   "id": "c5-06",
+   "day": 5,
+   "topic": "rights",
+   "front": "Rule 14(1): what must be published for rights requests?",
+   "back": "The means to make a request, and any identifier (username, customer ID) needed to identify the Data Principal.",
+   "cite": [
+    "r14.1"
+   ]
+  },
+  {
+   "id": "c5-07",
+   "day": 5,
+   "topic": "grievance",
+   "front": "Must a Data Principal use the Fiduciary's grievance route before going to the Board?",
+   "back": "Yes. She must exhaust it first (s. 13(3)).",
+   "cite": [
+    "s13.3"
+   ]
+  },
+  {
+   "id": "c5-08",
+   "day": 5,
+   "topic": "grievance",
+   "front": "What does Rule 14(3) require on grievances?",
+   "back": "Publish a response period not exceeding 90 days, and implement measures to make the system effective within it. Applies to Fiduciaries and Consent Managers.",
+   "cite": [
+    "r14.3"
+   ]
+  },
+  {
+   "id": "c5-09",
+   "day": 5,
+   "topic": "rights",
+   "front": "What does the s. 14 nomination right allow?",
+   "back": "Nominating an individual to exercise the Data Principal's rights on her death or incapacity (unsoundness of mind or infirmity of body).",
+   "cite": [
+    "s14"
+   ]
+  },
+  {
+   "id": "c5-10",
+   "day": 5,
+   "topic": "rights",
+   "front": "Five duties of a Data Principal under s. 15?",
+   "back": "Comply with law; no impersonation; no suppression of material information for State documents; no false or frivolous grievances; only verifiably authentic information for correction or erasure.",
+   "cite": [
+    "s15"
+   ]
+  },
+  {
+   "id": "c5-11",
+   "day": 5,
+   "topic": "children",
+   "front": "What must happen before processing a child's personal data?",
+   "back": "Verifiable consent of the parent (or lawful guardian), as prescribed in Rule 10 (s. 9(1)).",
+   "cite": [
+    "s9.1",
+    "r10.1"
+   ]
+  },
+  {
+   "id": "c5-12",
+   "day": 5,
+   "topic": "children",
+   "front": "Rule 10: how is a parent checked?",
+   "back": "Due diligence that the parent is an identifiable adult, using reliable identity and age details already held, or details or a virtual token from an authorised entity (including DigiLocker).",
+   "cite": [
+    "r10.1"
+   ]
+  },
+  {
+   "id": "c5-13",
+   "day": 5,
+   "topic": "children",
+   "front": "What three things are banned for children's data?",
+   "back": "Processing likely to cause detrimental effect on well-being (s. 9(2)); tracking or behavioural monitoring; targeted advertising directed at children (s. 9(3)).",
+   "cite": [
+    "s9.2",
+    "s9.3"
+   ]
+  },
+  {
+   "id": "c5-14",
+   "day": 5,
+   "topic": "children",
+   "front": "Can s. 9(2) (no detrimental processing) be exempted?",
+   "back": "No. s. 9(4) and Rule 12 lift only s. 9(1) and (3).",
+   "cite": [
+    "s9.4",
+    "r12"
+   ]
+  },
+  {
+   "id": "c5-15",
+   "day": 5,
+   "topic": "children",
+   "front": "Fourth Schedule Part A classes?",
+   "back": "Clinical and mental health establishments and healthcare professionals; allied healthcare professionals; educational institutions; crèches and day care; school transport providers. Each limited by conditions.",
+   "cite": [
+    "rsch4.A"
+   ]
+  },
+  {
+   "id": "c5-16",
+   "day": 5,
+   "topic": "children",
+   "front": "Fourth Schedule Part B purposes?",
+   "back": "Functions under law in the child's interest; s. 7(b) benefits; email-only accounts; real-time location for safety; blocking detrimental content and ads; confirming a user is not a child.",
+   "cite": [
+    "rsch4.B"
+   ]
+  },
+  {
+   "id": "c5-17",
+   "day": 5,
+   "topic": "children",
+   "front": "Who may be a lawful guardian of a person with disability under Rule 11?",
+   "back": "One appointed by a court, a designated authority or a local level committee under the RPwD Act, 2016 or the National Trust Act, 1999.",
+   "cite": [
+    "r11.1",
+    "r11.2"
+   ]
+  },
+  {
+   "id": "c5-18",
+   "day": 5,
+   "topic": "children",
+   "front": "Maximum penalty for breaching children's obligations?",
+   "back": "₹200 crore (Schedule item 3).",
+   "cite": [
+    "asch.3"
+   ]
+  },
+  {
+   "id": "c5-19",
+   "day": 5,
+   "topic": "sdf",
+   "front": "Six factors for SDF notification?",
+   "back": "Volume and sensitivity of data; risk to rights; sovereignty and integrity; electoral democracy; security of the State; public order (s. 10(1)).",
+   "cite": [
+    "s10.1"
+   ]
+  },
+  {
+   "id": "c5-20",
+   "day": 5,
+   "topic": "sdf",
+   "front": "Four requirements for an SDF's DPO?",
+   "back": "Represents the SDF; based in India; responsible to the Board of Directors or similar body; point of contact for grievances (s. 10(2)(a)).",
+   "cite": [
+    "s10.2"
+   ]
+  },
+  {
+   "id": "c5-21",
+   "day": 5,
+   "topic": "sdf",
+   "front": "How often must an SDF do a DPIA and audit, and who gets the report?",
+   "back": "Once every twelve months from notification; significant observations reported to the Board (Rule 13(1)–(2)).",
+   "cite": [
+    "r13.1",
+    "r13.2"
+   ]
+  },
+  {
+   "id": "c5-22",
+   "day": 5,
+   "topic": "sdf",
+   "front": "What does Rule 13(4) require on data location?",
+   "back": "Personal data specified by the Government on a committee's recommendation, and its traffic data, must not be transferred outside India.",
+   "cite": [
+    "r13.4"
+   ]
+  },
+  {
+   "id": "c5-23",
+   "day": 5,
+   "topic": "sdf",
+   "front": "Maximum penalty for breaching SDF obligations?",
+   "back": "₹150 crore (Schedule item 4).",
+   "cite": [
+    "asch.4"
+   ]
+  }
+ ],
+ "drills": [
+  {
+   "id": "dr5-01",
+   "day": 5,
+   "topic": "grievance",
+   "kind": "name",
+   "q": "Which provision requires exhausting the Fiduciary's grievance route before approaching the Board?",
+   "options": [
+    {
+     "t": "s. 13(3)",
+     "why": "Correct."
+    },
+    {
+     "t": "s. 27(1)(b)",
+     "why": "s. 27(1)(b) lets the Board act on complaints."
+    },
+    {
+     "t": "Rule 14(3)",
+     "why": "Rule 14(3) sets the response period."
+    },
+    {
+     "t": "s. 15(d)",
+     "why": "s. 15(d) bars frivolous complaints."
+    }
+   ],
+   "answer": 0,
+   "cite": [
+    "s13.3"
+   ]
+  },
+  {
+   "id": "dr5-02",
+   "day": 5,
+   "topic": "children",
+   "kind": "name",
+   "q": "Which rule sets out how verifiable parental consent is checked?",
+   "options": [
+    {
+     "t": "Rule 11",
+     "why": "Rule 11 is guardians of persons with disability."
+    },
+    {
+     "t": "Rule 12",
+     "why": "Rule 12 is exemptions."
+    },
+    {
+     "t": "Rule 10",
+     "why": "Correct."
+    },
+    {
+     "t": "Rule 3",
+     "why": "Rule 3 is notice."
+    }
+   ],
+   "answer": 2,
+   "cite": [
+    "r10"
+   ]
+  },
+  {
+   "id": "dr5-03",
+   "day": 5,
+   "topic": "sdf",
+   "kind": "name",
+   "q": "Which provision requires an SDF to verify that algorithmic software does not risk Data Principals' rights?",
+   "options": [
+    {
+     "t": "s. 10(2)(c)(i)",
+     "why": "That is the DPIA."
+    },
+    {
+     "t": "Rule 13(1)",
+     "why": "Rule 13(1) is the annual DPIA and audit."
+    },
+    {
+     "t": "s. 8(4)",
+     "why": "s. 8(4) is general measures."
+    },
+    {
+     "t": "Rule 13(3)",
+     "why": "Correct."
+    }
+   ],
+   "answer": 3,
+   "cite": [
+    "r13.3"
+   ]
+  },
+  {
+   "id": "dr5-04",
+   "day": 5,
+   "topic": "rights",
+   "kind": "name",
+   "q": "Which provision gives the right to know who the data was shared with?",
+   "options": [
+    {
+     "t": "s. 12(1)",
+     "why": "s. 12(1) is correction and erasure."
+    },
+    {
+     "t": "s. 11(1)(b)",
+     "why": "Correct."
+    },
+    {
+     "t": "s. 5(1)",
+     "why": "s. 5(1) is the notice."
+    },
+    {
+     "t": "Rule 14(2)",
+     "why": "Rule 14(2) is how to request."
+    }
+   ],
+   "answer": 1,
+   "cite": [
+    "s11.1"
+   ]
+  },
+  {
+   "id": "dr5-05",
+   "day": 5,
+   "topic": "children",
+   "kind": "name",
+   "q": "Which provision lets the Government notify a safe-processing age for a Fiduciary?",
+   "options": [
+    {
+     "t": "s. 9(4)",
+     "why": "s. 9(4) covers prescribed classes and purposes."
+    },
+    {
+     "t": "s. 17(3)",
+     "why": "s. 17(3) is startup exemptions."
+    },
+    {
+     "t": "s. 9(5)",
+     "why": "Correct."
+    },
+    {
+     "t": "Rule 12(2)",
+     "why": "Rule 12(2) is Part B purposes."
+    }
+   ],
+   "answer": 2,
+   "cite": [
+    "s9.5"
+   ]
+  },
+  {
+   "id": "dr5-06",
+   "day": 5,
+   "topic": "rights",
+   "kind": "tf",
+   "q": "The access right under s. 11 gives a full copy of all personal data, like GDPR.",
+   "answer": false,
+   "explain": "s. 11(1)(a) gives a summary of data and processing activities, not a full copy.",
+   "cite": [
+    "s11.1"
+   ]
+  },
+  {
+   "id": "dr5-07",
+   "day": 5,
+   "topic": "children",
+   "kind": "tf",
+   "q": "An educational institution may track children's behaviour for safety without parental consent.",
+   "answer": true,
+   "explain": "Fourth Schedule Part A item 3: tracking and behavioural monitoring for educational activities or safety.",
+   "cite": [
+    "rsch4.A"
+   ]
+  },
+  {
+   "id": "dr5-08",
+   "day": 5,
+   "topic": "sdf",
+   "kind": "tf",
+   "q": "An SDF's Data Protection Officer may be based in Singapore if she reports to the Board of Directors.",
+   "answer": false,
+   "explain": "s. 10(2)(a)(ii): the DPO must be based in India.",
+   "cite": [
+    "s10.2"
+   ]
+  },
+  {
+   "id": "dr5-09",
+   "day": 5,
+   "topic": "rights",
+   "kind": "tf",
+   "q": "Data Principals can be penalised for filing frivolous complaints with the Board.",
+   "answer": true,
+   "explain": "s. 15(d) duty; up to ₹10,000 (Schedule item 5); also s. 28(12) warning or costs.",
+   "cite": [
+    "s15",
+    "asch.5",
+    "s28.12"
+   ]
+  },
+  {
+   "id": "dr5-10",
+   "day": 5,
+   "topic": "children",
+   "kind": "tf",
+   "q": "Banks are listed in the Fourth Schedule as exempt from parental consent for minors' accounts.",
+   "answer": false,
+   "explain": "No Financial Services class or purpose is listed.",
+   "cite": [
+    "rsch4"
+   ]
+  },
+  {
+   "id": "dr5-11",
+   "day": 5,
+   "topic": "grievance",
+   "kind": "error",
+   "q": "Find the error: \"Fiduciaries must resolve grievances within 30 days, as fixed by Rule 14.\"",
+   "options": [
+    {
+     "t": "Rule 14(3) caps the published period at 90 days; it does not fix 30.",
+     "why": "Correct."
+    },
+    {
+     "t": "Grievances go directly to the Board, not to the Fiduciary first.",
+     "why": "s. 13(3) requires the Fiduciary route first."
+    },
+    {
+     "t": "Rule 14 applies only to Consent Managers, not to Fiduciaries.",
+     "why": "It applies to Fiduciaries and Consent Managers."
+    },
+    {
+     "t": "The Act contains no grievance duty for Data Fiduciaries at all.",
+     "why": "s. 8(10) and s. 13."
+    }
+   ],
+   "answer": 0,
+   "cite": [
+    "r14.3"
+   ]
+  },
+  {
+   "id": "dr5-12",
+   "day": 5,
+   "topic": "children",
+   "kind": "error",
+   "q": "Find the error: \"Under DPDP a child is anyone under 16, and parents must show a court guardianship order.\"",
+   "options": [
+    {
+     "t": "Only the age is wrong; parents do need a court guardianship order.",
+     "why": "Court orders are for guardians of persons with disability."
+    },
+    {
+     "t": "A child is under 18; Rule 10 checks the parent is an identifiable adult.",
+     "why": "Correct."
+    },
+    {
+     "t": "A child is anyone under 13, following the US approach to consent.",
+     "why": "Under 18 in s. 2(f)."
+    },
+    {
+     "t": "Parental consent is not required for children's data at all.",
+     "why": "s. 9(1) requires it."
+    }
+   ],
+   "answer": 1,
+   "cite": [
+    "s2.f",
+    "r10.1"
+   ]
+  },
+  {
+   "id": "dr5-13",
+   "day": 5,
+   "topic": "sdf",
+   "kind": "error",
+   "q": "Find the error: \"All banks with over 1 crore customers are SDFs from 13 May 2027.\"",
+   "options": [
+    {
+     "t": "The threshold is 2 crore customers, not 1 crore customers.",
+     "why": "No numerical threshold exists."
+    },
+    {
+     "t": "Banks are exempt from SDF status because the RBI regulates them.",
+     "why": "No such exemption."
+    },
+    {
+     "t": "SDF status for banks started on 13 November 2025 with Phase 1.",
+     "why": "s. 10 is in Phase 3, and needs notification."
+    },
+    {
+     "t": "SDFs exist only once notified under s. 10(1); none has been.",
+     "why": "Correct."
+    }
+   ],
+   "answer": 3,
+   "cite": [
+    "s10.1"
+   ]
+  },
+  {
+   "id": "dr5-14",
+   "day": 5,
+   "topic": "rights",
+   "kind": "error",
+   "q": "Find the error: \"A customer's erasure request must always be granted within 90 days.\"",
+   "options": [
+    {
+     "t": "Erasure is refused where the purpose or law needs retention (s. 12(3)).",
+     "why": "Correct."
+    },
+    {
+     "t": "Erasure must always be granted within 72 hours of the request.",
+     "why": "No such deadline."
+    },
+    {
+     "t": "Erasure requests must be sent to the Board, not the Fiduciary.",
+     "why": "They go to the Fiduciary."
+    },
+    {
+     "t": "The erasure right applies only to children's personal data.",
+     "why": "It applies to all consent-based data."
+    }
+   ],
+   "answer": 0,
+   "cite": [
+    "s12.3"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "q5-01",
+   "set": "q-d5",
+   "day": 5,
+   "topic": "rights",
+   "applied": true,
+   "q": "An employee asks her bank employer for a summary of her personal data processed for payroll under s. 7(i). Must the bank provide it under s. 11?",
+   "options": [
+    {
+     "t": "Yes, s. 11 applies to every Fiduciary and every ground.",
+     "why": "s. 11 is limited to consent and s. 7(a)."
+    },
+    {
+     "t": "No, s. 11 covers consent and s. 7(a) only; good practice may still be to help.",
+     "why": "Correct."
+    },
+    {
+     "t": "Yes, but only after she files a grievance first.",
+     "why": "The right's scope is the issue, not sequence."
+    },
+    {
+     "t": "No, employees are excluded from the Act.",
+     "why": "Employees are Data Principals."
+    }
+   ],
+   "answer": 1,
+   "cite": [
+    "s11.1",
+    "s7"
+   ]
+  },
+  {
+   "id": "q5-02",
+   "set": "q-d5",
+   "day": 5,
+   "topic": "children",
+   "applied": true,
+   "q": "A wealth app lets 16-year-olds open investment accounts with a parent's OTP from any phone number. What is the main DPDP gap?",
+   "options": [
+    {
+     "t": "Minors cannot hold investment accounts under any law.",
+     "why": "Not a DPDP point."
+    },
+    {
+     "t": "The app must be notified as an SDF first.",
+     "why": "Unrelated."
+    },
+    {
+     "t": "Nothing: an OTP is verifiable parental consent.",
+     "why": "An OTP does not check that the person is an identifiable adult parent."
+    },
+    {
+     "t": "No due diligence that the consenting person is an identifiable adult (Rule 10).",
+     "why": "Correct."
+    }
+   ],
+   "answer": 3,
+   "cite": [
+    "r10.1",
+    "s9.1"
+   ]
+  },
+  {
+   "id": "q5-03",
+   "set": "q-d5",
+   "day": 5,
+   "topic": "sdf",
+   "applied": false,
+   "q": "Who receives the report of significant observations from an SDF's annual DPIA and audit?",
+   "options": [
+    {
+     "t": "The Data Protection Board.",
+     "why": "Correct: Rule 13(2)."
+    },
+    {
+     "t": "The SDF's sector regulator only.",
+     "why": "Rule 13(2) names the Board."
+    },
+    {
+     "t": "MeitY's committee under Rule 13(4).",
+     "why": "That committee recommends localised data."
+    },
+    {
+     "t": "Every Data Principal of the SDF.",
+     "why": "No such duty."
+    }
+   ],
+   "answer": 0,
+   "cite": [
+    "r13.2"
+   ]
+  },
+  {
+   "id": "q5-04",
+   "set": "q-d5",
+   "day": 5,
+   "topic": "grievance",
+   "applied": true,
+   "q": "A customer complains straight to the Board that her bank ignored her correction request, without contacting the bank's grievance channel. What is likely?",
+   "options": [
+    {
+     "t": "The Board must inquire, as every complaint triggers an inquiry.",
+     "why": "s. 13(3) requires exhausting the grievance route."
+    },
+    {
+     "t": "The Board fines the bank for not answering within 30 days.",
+     "why": "No 30-day rule; route not exhausted."
+    },
+    {
+     "t": "The Board is likely to require her to use the bank's grievance route first.",
+     "why": "Correct: s. 13(3)."
+    },
+    {
+     "t": "The Board refers it to the Appellate Tribunal.",
+     "why": "TDSAT hears appeals from Board orders."
+    }
+   ],
+   "answer": 2,
+   "cite": [
+    "s13.3"
+   ]
+  },
+  {
+   "id": "q5-05",
+   "set": "q-d5",
+   "day": 5,
+   "topic": "children",
+   "applied": true,
+   "q": "Which of these is permitted for a 14-year-old's data without parental consent?",
+   "options": [
+    {
+     "t": "A food delivery app showing her personalised promotions.",
+     "why": "Targeted advertising; not exempt."
+    },
+    {
+     "t": "A hospital processing her data to treat her, to the extent necessary for her health.",
+     "why": "Correct: Fourth Schedule Part A item 1."
+    },
+    {
+     "t": "A bank cross-selling a youth credit card to her based on her spending.",
+     "why": "Not exempt; s. 9(3)."
+    },
+    {
+     "t": "A social app monitoring her browsing to suggest friends.",
+     "why": "Behavioural monitoring; not exempt."
+    }
+   ],
+   "answer": 1,
+   "cite": [
+    "rsch4.A"
+   ]
+  },
+  {
+   "id": "q5-06",
+   "set": "q-d5",
+   "day": 5,
+   "topic": "sdf",
+   "applied": true,
+   "q": "A large private bank's board asks whether it is an SDF today. What is the accurate answer in December 2026?",
+   "options": [
+    {
+     "t": "Yes, all banks are SDFs under the Rules.",
+     "why": "No class has been notified."
+    },
+    {
+     "t": "Yes, because it processes sensitive financial data at volume.",
+     "why": "Factors alone do not make it an SDF; notification is needed."
+    },
+    {
+     "t": "No, banks can never be SDFs because the RBI regulates them.",
+     "why": "No such bar."
+    },
+    {
+     "t": "No: only notified Fiduciaries are SDFs, and none has been notified.",
+     "why": "Correct."
+    }
+   ],
+   "answer": 3,
+   "cite": [
+    "s10.1"
+   ]
+  },
+  {
+   "id": "q5-07",
+   "set": "q-d5",
+   "day": 5,
+   "topic": "rights",
+   "applied": true,
+   "q": "The police ask an insurer in writing for a policyholder's data for a fraud investigation. Later the policyholder makes an access request. What must the insurer disclose about that sharing?",
+   "options": [
+    {
+     "t": "Full details of the police request and data shared.",
+     "why": "s. 11(2) carves this out."
+    },
+    {
+     "t": "It need not include that sharing under s. 11(1)(b) or (c).",
+     "why": "Correct: s. 11(2)."
+    },
+    {
+     "t": "It must refuse the whole access request.",
+     "why": "Only the carved-out sharing is excluded."
+    },
+    {
+     "t": "It must ask the Board whether to disclose.",
+     "why": "No such procedure."
+    }
+   ],
+   "answer": 1,
+   "cite": [
+    "s11.2"
+   ]
+  },
+  {
+   "id": "q5-08",
+   "set": "q-d5",
+   "day": 5,
+   "topic": "children",
+   "applied": false,
+   "q": "Which statement about s. 9(2) is correct?",
+   "options": [
+    {
+     "t": "It can be disapplied for classes listed in the Fourth Schedule.",
+     "why": "Only s. 9(1) and (3) can be disapplied."
+    },
+    {
+     "t": "It applies only to SDFs.",
+     "why": "It applies to all Fiduciaries."
+    },
+    {
+     "t": "It bans processing likely to cause detrimental effect on a child's well-being, with no exemption.",
+     "why": "Correct."
+    },
+    {
+     "t": "It is the definition of a child.",
+     "why": "That is s. 2(f)."
+    }
+   ],
+   "answer": 2,
+   "cite": [
+    "s9.2",
+    "s9.4"
+   ]
+  },
+  {
+   "id": "q5-09",
+   "set": "q-d5",
+   "day": 5,
+   "topic": "sdf",
+   "applied": true,
+   "q": "A notified SDF wants its group DPO in Dubai to cover India. What applies?",
+   "options": [
+    {
+     "t": "Allowed, if the DPO reports to the Indian board.",
+     "why": "Must also be based in India."
+    },
+    {
+     "t": "Not allowed: the DPO must be based in India, among other conditions.",
+     "why": "Correct: s. 10(2)(a)(ii)."
+    },
+    {
+     "t": "Allowed, with the Board's prior approval.",
+     "why": "No approval route exists."
+    },
+    {
+     "t": "Allowed, because DPO location rules start in 2028.",
+     "why": "No such date."
+    }
+   ],
+   "answer": 1,
+   "cite": [
+    "s10.2"
+   ]
+  },
+  {
+   "id": "q5-10",
+   "set": "q-d5",
+   "day": 5,
+   "topic": "rights",
+   "applied": false,
+   "q": "Which right is NOT given to Data Principals by the Act?",
+   "options": [
+    {
+     "t": "Correction and updating of data.",
+     "why": "s. 12."
+    },
+    {
+     "t": "Nomination for death or incapacity.",
+     "why": "s. 14."
+    },
+    {
+     "t": "Grievance redressal.",
+     "why": "s. 13."
+    },
+    {
+     "t": "Data portability to another Fiduciary.",
+     "why": "Correct: not in the Act."
+    }
+   ],
+   "answer": 3,
+   "cite": [
+    "s11",
+    "s12",
+    "s13",
+    "s14"
+   ]
+  }
+ ],
+ "scenarios": [
+  {
+   "id": "sc-d5-1",
+   "day": 5,
+   "sector": "Insurer",
+   "minutes": 10,
+   "title": "The insurer's child plans",
+   "situation": "**Fictional.** Kalpataru Life (fictional) sells child education plans where the child is the life assured and the parent is the proposer. Its app also sends teen-focused savings tips to children aged 13–17 based on their app usage. Underwriting collects the child's health history. Marketing wants to expand the teen tips into personalised offers.",
+   "ask": "Advise the Chief Distribution Officer.",
+   "model": "- **Parental consent:** the child's data (including health history) needs verifiable consent of the parent (s. 9(1)). The proposer parent is usually a KYC-verified customer, so Rule 10 Illustration Case 3 fits: confirm reliable identity and age details of the parent.\n- **Teen tips based on usage:** this is behavioural monitoring of children, banned by s. 9(3) unless a Fourth Schedule exemption applies. None does for insurance.\n- **Personalised offers:** targeted advertising directed at children, also banned by s. 9(3).\n- **Well-being:** s. 9(2) cannot be exempted; aggressive selling to minors risks it.\n- **Exposure:** up to ₹200 crore (Schedule item 3).\n- **Uncertainty:** \"tracking\" and \"behavioural monitoring\" are undefined; generic, non-profiled educational content to all users is likely outside s. 9(3).\n- **Actions:** stop usage-based teen features; age-gate the app; offer generic content only; build the Rule 10 consent flow into the proposal journey; restrict health data access.",
+   "cite": [
+    "s9.1",
+    "r10.1",
+    "s9.3",
+    "s9.2",
+    "asch.3",
+    "rsch4"
+   ],
+   "checklist": {
+    "issue": "Parental consent for child life assured; ban on monitoring and targeting.",
+    "clause": "s. 9(1)–(3), Rule 10, Fourth Schedule.",
+    "uncertainty": "Undefined tracking and monitoring.",
+    "action": "Stop teen profiling, consent flow, age gate.",
+    "business": "Keeps the product, drops the risky marketing."
+   }
+  },
+  {
+   "id": "sc-d5-2",
+   "day": 5,
+   "sector": "Bank",
+   "minutes": 12,
+   "title": "The bank expecting SDF notification",
+   "situation": "**Fictional.** Pratham National Bank (fictional) has 6 crore customers, a large digital lending book and AI-driven fraud and credit models. Its CRO expects SDF notification within a year. The bank has a privacy head reporting to the CIO and no DPIA process.",
+   "ask": "Set out the SDF readiness plan for the board.",
+   "model": "- **Status:** no SDF has been notified (s. 10(1)), but volume and sensitivity make the bank a likely candidate.\n- **DPO:** appoint an individual based in India, responsible to the Board of Directors, representing the bank under the Act and acting as grievance point of contact (s. 10(2)(a)). A privacy head reporting to the CIO will not meet \"responsible to the Board of Directors\".\n- **Independent data auditor:** select and contract one (s. 10(2)(b)); independence from the bank's own teams.\n- **DPIA and audit:** design a DPIA method covering rights, purposes and risk management (s. 10(2)(c)(i)); plan the first annual cycle and Board report of significant observations (Rule 13(1)–(2)).\n- **Algorithms:** inventory credit, fraud and underwriting models; run due diligence that they are not likely to pose a risk to customers' rights (Rule 13(3)).\n- **Localisation:** map data flows outside India; be ready to localise data the Government specifies (Rule 13(4)).\n- **Exposure:** up to ₹150 crore (Schedule item 4).\n- **Uncertainty:** timing and scope of notification; which data will be specified for localisation.",
+   "cite": [
+    "s10.1",
+    "s10.2",
+    "r13",
+    "asch.4"
+   ],
+   "checklist": {
+    "issue": "SDF readiness gaps: DPO reporting line, DPIA, auditor, algorithms.",
+    "clause": "s. 10(2), Rule 13(1)–(4).",
+    "uncertainty": "Timing; localisation scope.",
+    "action": "DPO to board, auditor, DPIA method, model inventory, flow map.",
+    "business": "Board-level plan with exposure."
+   }
+  },
+  {
+   "id": "sc-d5-3",
+   "day": 5,
+   "sector": "Education",
+   "minutes": 12,
+   "title": "The edtech's student tracking",
+   "situation": "**Fictional.** LearnLoop (fictional), an edtech company, sells a learning app directly to parents and also licenses it to schools. The app tracks children's learning behaviour to adapt lessons and shows ads for premium courses. LearnLoop claims the educational-institution exemption.",
+   "ask": "Assess LearnLoop's position.",
+   "model": "- **The exemption is for educational institutions:** Fourth Schedule Part A item 3 covers an \"institution of learning that imparts education\" (note (d)), for tracking and behavioural monitoring for its educational activities or children's safety. LearnLoop selling directly to parents is unlikely to be an educational institution in its own right.\n- **When licensed to schools:** LearnLoop may be the school's Processor, processing for the school's educational activities; the school's exemption may then cover the tracking. That needs a valid contract (s. 8(2)) and processing limited to the school's purpose.\n- **Direct-to-parent app:** needs verifiable parental consent (s. 9(1), Rule 10), and adaptive tracking is behavioural monitoring banned by s. 9(3).\n- **Ads for premium courses:** targeted advertising directed at children is banned by s. 9(3); no exemption covers it.\n- **Uncertainty:** whether an edtech platform can itself be an \"educational institution\" is untested.\n- **Actions:** split the products; school version as processor only; consumer version without behavioural tracking or targeted ads; parental consent flow.",
+   "cite": [
+    "rsch4.A",
+    "s8.2",
+    "s9.1",
+    "r10.1",
+    "s9.3"
+   ],
+   "checklist": {
+    "issue": "Exemption claimed too widely; ads not exempt.",
+    "clause": "Fourth Schedule Part A item 3, s. 9(1), (3), s. 8(2).",
+    "uncertainty": "Is an edtech an educational institution?",
+    "action": "Split products, processor role for schools, remove targeted ads.",
+    "business": "Keeps the school business viable."
+   }
+  }
+ ],
+ "boardroom": [
+  {
+   "id": "br-25",
+   "day": 5,
+   "role": "CMO",
+   "q": "Can we market our youth account to teenagers based on their app behaviour?",
+   "model": "No. The law bans tracking, behavioural monitoring and targeted advertising directed at anyone under 18, and there is no banking exemption. We can offer generic content and market to parents, but not profile or target minors. Penalties go up to ₹200 crore.",
+   "followup": {
+    "q": "Can parents consent to it?",
+    "a": "No. Parental consent covers processing; the ban on tracking and targeting applies regardless."
+   },
+   "cite": [
+    "s9.3",
+    "asch.3"
+   ]
+  },
+  {
+   "id": "br-26",
+   "day": 5,
+   "role": "DPO",
+   "q": "What changes if we are notified as a Significant Data Fiduciary?",
+   "model": "I would need to be based in India and report to the board, not to IT. We would appoint an independent data auditor, run a DPIA and audit every year and report significant findings to the Board, check our algorithms for risks to customers, and localise any data the Government specifies.",
+   "followup": {
+    "q": "How long would that take?",
+    "a": "The DPIA method, auditor selection and model inventory realistically take six to nine months; we should start before notification."
+   },
+   "cite": [
+    "s10.2",
+    "r13"
+   ]
+  },
+  {
+   "id": "br-27",
+   "day": 5,
+   "role": "General Counsel",
+   "q": "Must we hand customers a full copy of their data on request, like in Europe?",
+   "model": "No. The Act gives a summary of the data and processing, the identities of everyone we shared it with, and a description of what was shared. Sharing with law enforcement on a written request is excluded. The hard part is knowing every recipient.",
+   "followup": {
+    "q": "Is there a deadline?",
+    "a": "None for access itself; our published grievance period, capped at 90 days, is the practical limit."
+   },
+   "cite": [
+    "s11.1",
+    "s11.2",
+    "r14.3"
+   ]
+  },
+  {
+   "id": "br-28",
+   "day": 5,
+   "role": "CEO",
+   "q": "Do we need parental consent for children's savings accounts?",
+   "model": "Yes. Any processing of a child's data needs verifiable parental consent, with checks that the parent is an adult. Our KYC on the parent usually covers that check. There is no banking exemption, and we cannot profile or target those children.",
+   "followup": {
+    "q": "What about 17-year-olds?",
+    "a": "Still children; the threshold is 18."
+   },
+   "cite": [
+    "s9.1",
+    "r10.1",
+    "s2.f"
+   ]
+  },
+  {
+   "id": "br-29",
+   "day": 5,
+   "role": "Independent Director",
+   "q": "Should the DPO report to the board?",
+   "model": "If we are notified as a Significant Data Fiduciary, the law requires the DPO to be responsible to the board and based in India. Until then it is a choice, but a direct line gives the board real visibility of privacy risk and avoids a scramble later.",
+   "followup": {
+    "q": "What should the DPO bring to the board?",
+    "a": "Readiness status, breach and grievance metrics, top risks and the DPIA and audit findings."
+   },
+   "cite": [
+    "s10.2"
+   ]
+  }
+ ]
+}
