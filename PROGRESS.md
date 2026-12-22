@@ -40,8 +40,13 @@ Before every commit: `python tools/check_content.py && python tools/leak_check.p
 - [x] day08–day12.json (each core path starts with a 10-min law revision block)
 - [x] check --strict, leak check, build, smoke (390/1440) and flows (all 4 widths, incl. lab and consistency) passed; committed and pushed
 ## Stage 5 — Private content from deliverables/ (confirmed) → private/ ; pack tool; ADD-PRIVATE-CONTENT.md
+- [x] 8 files scanned (text extracted to git-ignored private/extract/); all 8 held back under rule 2 (client names; 3 with personal emails) — see private/exclusions.json (DECISIONS #32)
+- [x] private/content/00-pack.json (status note only); leak-terms extended (13 terms)
+- [x] tools/build_private_pack.mjs; tools/test/pack.mjs — 23 checks pass with fictional content (correct/wrong/damaged/short, offline, no requests, safe text, encrypted notes, cold-start unlock, replace, remove)
+- [x] ADD-PRIVATE-CONTENT.md
 ## Stage 6 — Section 9 checks (scripts, subagent review, Playwright at 4 widths, offline, schedule dates, leak search)
 ## Stage 7 — Final message
 
 ## Leftover files to delete manually (deletion is blocked in this environment)
+- `private/extract/` (plain-text extracts of the 8 samples; git-ignored; used only by the leak check — delete once you no longer need the leak check against them)
 - `docs/content/deliverables/` (19 stale JSON files from before the folder was renamed to `content/partb/`; git-ignored, not precached, not published)

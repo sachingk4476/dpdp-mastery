@@ -135,7 +135,17 @@ export async function importNotesBackup(file) {
 }
 
 // ---- Public API
-export async function hasPack() { try { return !!(await kvGet('pack')); } catch { return false; } }
+// Read-only checks must not create the store (so "Remove" leaves nothing behind).
+async function storeExists() {
+  try { if (indexedDB.databases) return (await indexedDB.databases()).some(d => d.name === DB); } catch { /* fall through */ }
+  return new Promise((resolve) => {
+    const r = indexedDB.open(DB);
+    r.onupgradeneeded = () => { r.transaction.abort(); };
+    r.onsuccess = () => { r.result.close(); resolve(true); };
+    r.onerror = () => resolve(false);
+  });
+}
+export async function hasPack() { try { return (await storeExists()) && !!(await kvGet('pack')); } catch { return false; } }
 export function isUnlocked() { return !!C.priv; }
 
 export async function loadPackFile(file, passphrase) {
@@ -180,7 +190,7 @@ export async function removePack() {
   await new Promise((resolve, reject) => { const r = indexedDB.deleteDatabase(DB); r.onsuccess = resolve; r.onerror = () => reject(r.error); r.onblocked = resolve; });
 }
 
-export async function packInfo() { try { return await kvGet('packInfo'); } catch { return null; } }
+export async function packInfo() { try { return (await storeExists()) ? await kvGet('packInfo') : null; } catch { return null; } }
 
 export function promptUnlock(after) {
   const input = h('input', { type: 'password', autocomplete: 'off', 'aria-label': 'Passphrase', placeholder: 'Passphrase' });

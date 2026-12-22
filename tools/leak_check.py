@@ -36,7 +36,19 @@ terms = []
 if terms_file.exists():
     terms = [l.strip() for l in terms_file.read_text(encoding='utf-8').splitlines() if l.strip() and not l.startswith('#')]
 
-law = ' '.join(words((ROOT / 'content/law/act.json').read_text(encoding='utf-8') + (ROOT / 'content/law/rules.json').read_text(encoding='utf-8')))
+def _strings(x):
+    if isinstance(x, str):
+        yield x
+    elif isinstance(x, dict):
+        for v in x.values():
+            yield from _strings(v)
+    elif isinstance(x, list):
+        for v in x:
+            yield from _strings(v)
+
+
+import json
+law = ' '.join(words(' '.join(s for p in ('content/law/act.json', 'content/law/rules.json') for s in _strings(json.loads((ROOT / p).read_text(encoding='utf-8'))))))
 shingles = set()
 priv = ROOT / 'private'
 if priv.exists():
@@ -48,10 +60,20 @@ if priv.exists():
                 if s not in law:
                     shingles.add(s)
 
+import subprocess
+_all = list(public_files())
+_ign = set()
+try:
+    r = subprocess.run(['git', 'check-ignore', '--stdin', '-z'], cwd=ROOT, input='\0'.join(str(f.relative_to(ROOT)).replace('\\', '/') for f in _all), capture_output=True, text=True)
+    _ign = {l for l in r.stdout.split('\0') if l}
+except OSError:
+    pass
+if _ign:
+    print(f'Skipping {len(_ign)} git-ignored file(s) that cannot be published.')
 hits = 0
 self_path = Path(__file__).resolve()
-for f in public_files():
-    if f.resolve() == self_path:
+for f in _all:
+    if str(f.relative_to(ROOT)).replace('\\', '/') in _ign or f.resolve() == self_path:
         continue
     text = f.read_text(encoding='utf-8', errors='ignore')
     low = text.lower()
