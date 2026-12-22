@@ -1,0 +1,658 @@
+{
+ "deliverables": [
+  {
+   "id": "d-inventory",
+   "n": 3,
+   "short": "Data inventory",
+   "title": "Personal data inventory",
+   "phase": "Discover",
+   "lawBasis": "Not required by law; supports s. 5, s. 8, s. 11",
+   "oneLine": "Records what personal data the client holds, about whom, why, on what ground, where, for how long and who receives it.",
+   "dependsOn": [
+    "d-applicability"
+   ],
+   "feeds": [
+    "d-flows",
+    "d-appassess",
+    "d-retention",
+    "d-notice"
+   ],
+   "what": {
+    "purpose": "A structured register of processing activities: data categories, Data Principals, purposes, grounds, systems, recipients, locations and retention.",
+    "reader": "DPO or privacy lead, process owners, internal audit; the project team as the base for all assessments.",
+    "decision": "Agree the factual baseline on which gaps, notices, retention and rights handling are designed."
+   },
+   "why": {
+    "notes": [
+     {
+      "tag": "Interpretation",
+      "text": "The Act does not require a record of processing as GDPR does. But a Fiduciary cannot give an itemised notice (Rule 3(b)), answer an access request with a summary of data and recipients (s. 11(1)), or erase data when the purpose ends (s. 8(7)) without knowing what it holds.",
+      "cite": [
+       "r3",
+       "s11.1",
+       "s8.7"
+      ]
+     },
+     {
+      "tag": "Practice",
+      "text": "On a project, the inventory is the single source of truth. Every later deliverable should trace back to an inventory row."
+     }
+    ]
+   },
+   "how": [
+    {
+     "step": "Inputs",
+     "text": "Applicability matrix, process list, application list, existing records (for example, data classification or outsourcing registers).",
+     "who": "Manager agrees the template and scope."
+    },
+    {
+     "step": "Interviews",
+     "text": "Process owners walk through each process: what data, from whom, why, where it goes, how long it is kept.",
+     "who": "Consultants run workshops; manager attends key ones."
+    },
+    {
+     "step": "Evidence",
+     "text": "Forms, screens, database schemas, data dictionaries, vendor lists, retention schedules.",
+     "who": "Consultants; client IT provides schemas."
+    },
+    {
+     "step": "Analysis",
+     "text": "Normalise data categories; map each purpose to a ground (consent or a s. 7 use); flag children's data, cross-border flows and processors.",
+     "who": "Senior consultant; privacy specialist checks grounds."
+    },
+    {
+     "step": "Drafting",
+     "text": "Inventory rows per processing activity, with owner and source evidence for each.",
+     "who": "Consultants."
+    },
+    {
+     "step": "Internal review",
+     "text": "Sample rows against evidence; test completeness against the application list.",
+     "who": "Manager, then Partner on a sample."
+    },
+    {
+     "step": "Client validation",
+     "text": "Each process owner confirms their rows in writing.",
+     "who": "Process owners; manager tracks."
+    },
+    {
+     "step": "Sign-off",
+     "text": "DPO accepts the inventory as the baseline; agree who maintains it after the project.",
+     "who": "DPO or privacy lead."
+    }
+   ],
+   "anatomy": [
+    {
+     "section": "Processing activity",
+     "must": "A named activity at a useful level (for example, \"home loan origination\"), owner, business line.",
+     "good": "One row per activity, not per system or per field.",
+     "weak": "Rows like \"CRM\" with no activity."
+    },
+    {
+     "section": "Data Principals and data",
+     "must": "Who the data is about and itemised data categories, including children's data.",
+     "good": "\"Applicant, co-applicant, guarantor; name, PAN, income, bank statements.\"",
+     "weak": "\"Customer data.\"",
+     "cite": [
+      "r3"
+     ]
+    },
+    {
+     "section": "Purpose and ground",
+     "must": "Specified purpose and the ground: consent or a specific s. 7 clause.",
+     "good": "\"Credit decision: consent; regulatory reporting: s. 7(d) where a law requires disclosure to the State.\"",
+     "weak": "\"Legitimate interest\" or \"contract\".",
+     "cite": [
+      "s4.1",
+      "s7"
+     ]
+    },
+    {
+     "section": "Systems, recipients and location",
+     "must": "Applications, processors, other Fiduciaries, and countries.",
+     "good": "Names each recipient and its role.",
+     "weak": "\"Shared with partners.\"",
+     "cite": [
+      "s11.1"
+     ]
+    },
+    {
+     "section": "Retention",
+     "must": "Retention period and its basis (purpose, law, or Rule 8(3) minimum).",
+     "good": "\"8 years after closure: law X (confirm); then erase.\"",
+     "weak": "\"As per policy.\"",
+     "cite": [
+      "s8.7",
+      "r8.3"
+     ]
+    },
+    {
+     "section": "Evidence and confirmation",
+     "must": "Source evidence and the owner's confirmation date.",
+     "good": "Link to the form and schema; confirmed 14 January 2027.",
+     "weak": "No source."
+    }
+   ],
+   "defects": [
+    {
+     "defect": "\"Legitimate interest\" or \"contract\" recorded as the ground",
+     "consequence": "These grounds do not exist under DPDP; every downstream design rests on an unlawful basis.",
+     "cite": [
+      "s4.1"
+     ]
+    },
+    {
+     "defect": "Rows per system, not per processing activity",
+     "consequence": "Purposes and grounds cannot be assessed; notices cannot be itemised."
+    },
+    {
+     "defect": "Data categories too vague",
+     "consequence": "Rule 3 itemised notices and s. 11 access summaries cannot be produced.",
+     "cite": [
+      "r3",
+      "s11.1"
+     ]
+    },
+    {
+     "defect": "Employees, vendors and prospects missing",
+     "consequence": "Whole areas unassessed."
+    },
+    {
+     "defect": "Children's data not flagged",
+     "consequence": "Parental consent and s. 9(3) bans missed.",
+     "cite": [
+      "s9.1"
+     ]
+    },
+    {
+     "defect": "Recipients and processors missing",
+     "consequence": "Contracts, transfers and breach notification chains are incomplete.",
+     "cite": [
+      "s8.2"
+     ]
+    },
+    {
+     "defect": "Retention left as \"per policy\"",
+     "consequence": "Erasure duties cannot be met or tested.",
+     "cite": [
+      "s8.7"
+     ]
+    },
+    {
+     "defect": "No owner confirmation",
+     "consequence": "The inventory is the team's guess, not a client record; findings will be disputed."
+    },
+    {
+     "defect": "No maintenance owner after the project",
+     "consequence": "The inventory decays within months and stops supporting rights handling."
+    }
+   ],
+   "review": {
+    "five": [
+     "Is it organised by processing activity?",
+     "Does every row have a ground that exists in the Act?",
+     "Are staff, vendors and children covered?",
+     "Has each owner confirmed?"
+    ],
+    "twenty": [
+     "Take five rows and trace them to forms, schemas and contracts.",
+     "Check grounds against s. 7 clause by clause.",
+     "Check every recipient appears in the processor list.",
+     "Check retention has a basis and a period."
+    ],
+    "full": [
+     "Completeness against the application list and process map.",
+     "Consistency with the applicability matrix and data flow maps.",
+     "Legal accuracy of grounds.",
+     "Assumptions marked where evidence was missing.",
+     "Limits: what was sampled.",
+     "Tone: factual."
+    ]
+   },
+   "teamQs": [
+    {
+     "q": "How did we know we had every process?",
+     "good": "Reconciled against the process map and application list; gaps listed.",
+     "worry": "\"We covered everyone who came to the workshops.\""
+    },
+    {
+     "q": "Which rows rely on a s. 7 use, and which clause?",
+     "good": "Each row names the exact clause and the facts.",
+     "worry": "\"Legitimate use\" with no clause."
+    },
+    {
+     "q": "Where are children's data?",
+     "good": "Rows flagged, with products listed.",
+     "worry": "\"None; customers are adults.\""
+    },
+    {
+     "q": "Did process owners confirm?",
+     "good": "Yes, with dates; outstanding ones listed.",
+     "worry": "\"We will send it at the end.\""
+    },
+    {
+     "q": "How did we treat employee data?",
+     "good": "Separate HR activities with s. 7(i) or consent noted.",
+     "worry": "\"HR is out of scope.\""
+    },
+    {
+     "q": "Which rows have no evidence?",
+     "good": "Marked as interview-only, with follow-up.",
+     "worry": "\"All rows are evidenced\" with no links."
+    },
+    {
+     "q": "Who maintains this after we leave?",
+     "good": "A named owner and an update trigger (new product, new vendor).",
+     "worry": "\"The client will.\""
+    },
+    {
+     "q": "How did we record retention?",
+     "good": "Period plus basis, including the one-year Rule 8(3) minimum.",
+     "worry": "\"As per policy.\""
+    }
+   ],
+   "clientQs": [
+    {
+     "q": "Does the law require this inventory?",
+     "a": "Not in terms. But you cannot give itemised notices, answer access requests or erase data on time without it. It is the cheapest way to meet those duties.",
+     "cite": [
+      "r3",
+      "s11.1",
+      "s8.7"
+     ]
+    },
+    {
+     "q": "Can we use our GDPR record of processing?",
+     "a": "Yes as a starting point. Replace legitimate interests and contract with consent or a specific s. 7 use, add Indian retention laws and children under 18."
+    },
+    {
+     "q": "How detailed must it be?",
+     "a": "Detailed enough to itemise data in a notice and to list recipients in an access reply. Field-level detail is usually unnecessary.",
+     "cite": [
+      "r3",
+      "s11.1"
+     ]
+    },
+    {
+     "q": "Who should own it?",
+     "a": "The DPO or privacy lead, with each process owner responsible for keeping their rows current."
+    },
+    {
+     "q": "How often do we update it?",
+     "a": "On every new product, vendor or system change, and at least once a year."
+    }
+   ],
+   "signoff": [
+    {
+     "item": "Organised by processing activity, with owners.",
+     "stop": true
+    },
+    {
+     "item": "Every ground is consent or a named s. 7 clause.",
+     "stop": true
+    },
+    {
+     "item": "Data categories itemised enough for Rule 3 notices."
+    },
+    {
+     "item": "Customers, staff, vendors, prospects and children covered.",
+     "stop": true
+    },
+    {
+     "item": "Recipients and processors named, with countries."
+    },
+    {
+     "item": "Retention period and basis for each row."
+    },
+    {
+     "item": "Evidence linked, or the row marked as interview-only."
+    },
+    {
+     "item": "Each owner has confirmed in writing.",
+     "stop": true
+    },
+    {
+     "item": "Maintenance owner and triggers agreed."
+    },
+    {
+     "item": "Consistent with the applicability matrix."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "cb-in-1",
+   "day": 10,
+   "part": "B",
+   "topic": "d-inventory",
+   "front": "Does the Act require a record of processing?",
+   "back": "No, unlike GDPR. It is needed in practice for Rule 3 notices, s. 11 access replies and s. 8(7) erasure.",
+   "cite": [
+    "r3",
+    "s11.1",
+    "s8.7"
+   ]
+  },
+  {
+   "id": "cb-in-2",
+   "day": 10,
+   "part": "B",
+   "topic": "d-inventory",
+   "front": "Right unit for an inventory row?",
+   "back": "A processing activity (for example, home loan origination), not a system or a field.",
+   "tag": "Practice"
+  },
+  {
+   "id": "cb-in-3",
+   "day": 10,
+   "part": "B",
+   "topic": "d-inventory",
+   "front": "Two grounds that must never appear in a DPDP inventory.",
+   "back": "Legitimate interests and contract. Only consent or a named s. 7 use.",
+   "cite": [
+    "s4.1",
+    "s7"
+   ]
+  },
+  {
+   "id": "cb-in-4",
+   "day": 10,
+   "part": "B",
+   "topic": "d-inventory",
+   "front": "Six inventory columns that matter most.",
+   "back": "Activity and owner; Data Principals and data; purpose and ground; systems, recipients and location; retention and basis; evidence and confirmation.",
+   "tag": "Practice"
+  },
+  {
+   "id": "cb-in-5",
+   "day": 10,
+   "part": "B",
+   "topic": "d-inventory",
+   "front": "How detailed must data categories be?",
+   "back": "Enough to give an itemised description in the Rule 3 notice.",
+   "cite": [
+    "r3"
+   ]
+  },
+  {
+   "id": "cb-in-6",
+   "day": 10,
+   "part": "B",
+   "topic": "d-inventory",
+   "front": "Why must recipients be in the inventory?",
+   "back": "s. 11(1)(b) access replies must identify all Fiduciaries and Processors that received the data.",
+   "cite": [
+    "s11.1"
+   ]
+  },
+  {
+   "id": "cb-in-7",
+   "day": 10,
+   "part": "B",
+   "topic": "d-inventory",
+   "front": "Most damaging inventory defect?",
+   "back": "Recording a ground that does not exist (legitimate interests or contract).",
+   "cite": [
+    "s4.1"
+   ]
+  },
+  {
+   "id": "cb-in-8",
+   "day": 10,
+   "part": "B",
+   "topic": "d-inventory",
+   "front": "What turns the team's draft into a client record?",
+   "back": "Written confirmation by each process owner.",
+   "tag": "Practice"
+  }
+ ],
+ "labs": [
+  {
+   "id": "lab-in-1",
+   "deliverable": "d-inventory",
+   "title": "Inventory extract for an insurer",
+   "minutes": 15,
+   "context": "**Fictional.** Extract from the personal data inventory for Neelgiri Life Insurance (fictional), January 2027. Review the rows.",
+   "doc": [
+    {
+     "h": "Inventory extract",
+     "table": {
+      "head": [
+       "Activity",
+       "Data Principals and data",
+       "Purpose and ground",
+       "Recipients",
+       "Retention"
+      ],
+      "rows": [
+       [
+        {
+         "id": "c1",
+         "t": "Policy issuance (owner: Head of Underwriting)"
+        },
+        {
+         "id": "s1",
+         "t": "Proposer, life assured, nominee: name, DOB, address, PAN, income, medical history"
+        },
+        {
+         "id": "s2",
+         "t": "Underwriting and issuing the policy: consent"
+        },
+        {
+         "id": "s3",
+         "t": "Reinsurer (Fiduciary); medical examination centre (Processor); cloud host (Processor, Mumbai region)"
+        },
+        {
+         "id": "s4",
+         "t": "Policy term plus the period required by applicable insurance law (to be confirmed by Legal); then erase"
+        }
+       ],
+       [
+        {
+         "id": "c2",
+         "t": "Marketing of new products"
+        },
+        {
+         "id": "s5",
+         "t": "Customers and prospects: name, phone, email"
+        },
+        {
+         "id": "s6",
+         "t": "Cross-selling: legitimate interest"
+        },
+        {
+         "id": "s7",
+         "t": "Shared with partners"
+        },
+        {
+         "id": "s8",
+         "t": "As per policy"
+        }
+       ],
+       [
+        {
+         "id": "c3",
+         "t": "Claims processing"
+        },
+        {
+         "id": "s9",
+         "t": "Claimant, life assured: identity, bank details, medical records, death certificate"
+        },
+        {
+         "id": "s10",
+         "t": "Settling claims: consent at proposal stage"
+        },
+        {
+         "id": "s11",
+         "t": "TPA (Processor); investigator (Processor)"
+        },
+        {
+         "id": "s12",
+         "t": "10 years after settlement (Legal to confirm basis)"
+        }
+       ],
+       [
+        {
+         "id": "c4",
+         "t": "Child plans"
+        },
+        {
+         "id": "s13",
+         "t": "Policyholder and child beneficiary: name, DOB, school"
+        },
+        {
+         "id": "s14",
+         "t": "Issuing child plans: consent of the policyholder"
+        },
+        {
+         "id": "s15",
+         "t": "None"
+        },
+        {
+         "id": "s16",
+         "t": "Policy term"
+        }
+       ],
+       [
+        {
+         "id": "c5",
+         "t": "Employee payroll (owner: HR)"
+        },
+        {
+         "id": "s17",
+         "t": "Employees: name, bank account, salary, PAN"
+        },
+        {
+         "id": "s18",
+         "t": "Paying salaries: s. 7(i)"
+        },
+        {
+         "id": "s19",
+         "t": "Payroll vendor (Processor)"
+        },
+        {
+         "id": "s20",
+         "t": "Not recorded"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "h": "Notes",
+     "segs": [
+      {
+       "id": "s21",
+       "t": "All rows were confirmed by process owners on 20 January 2027, except Claims (pending)."
+      },
+      {
+       "id": "s22",
+       "t": "Retention periods are subject to the one-year minimum for processing logs under Rule 8(3)."
+      }
+     ]
+    }
+   ],
+   "errors": [
+    {
+     "seg": "s6",
+     "sev": "Critical",
+     "issue": "\"Legitimate interest\" is not a ground under DPDP.",
+     "why": "Marketing must rest on consent; designs built on this row will be unlawful.",
+     "fix": "Change to consent, with a separate opt-in and Rule 3 notice.",
+     "cite": [
+      "s4.1",
+      "s6.1"
+     ]
+    },
+    {
+     "seg": "s7",
+     "sev": "Major",
+     "issue": "Recipients vague.",
+     "why": "Access replies must identify each recipient (s. 11(1)(b)); contracts and transfers cannot be checked.",
+     "fix": "Name each partner and its role.",
+     "cite": [
+      "s11.1"
+     ]
+    },
+    {
+     "seg": "s8",
+     "sev": "Minor",
+     "issue": "Retention \"as per policy\" gives no period or basis.",
+     "why": "Erasure cannot be designed or tested.",
+     "fix": "State the period and basis.",
+     "cite": [
+      "s8.7"
+     ]
+    },
+    {
+     "seg": "s14",
+     "sev": "Major",
+     "issue": "Child's data processed with no consideration of children's provisions.",
+     "why": "The child is a Data Principal; processing children's data needs verifiable parental consent and the s. 9 restrictions. Here the parent is the policyholder, which may help, but the row must say so and the s. 9(3) ban on targeting must be noted.",
+     "fix": "Flag as children's data; record parental consent mechanism and s. 9 controls.",
+     "cite": [
+      "s9.1",
+      "s9.3",
+      "r10"
+     ]
+    },
+    {
+     "seg": "s15",
+     "sev": "Minor",
+     "issue": "Recipients \"None\" is implausible: the same cloud host and reinsurer arrangements likely apply.",
+     "why": "Incomplete recipients break access replies and breach chains.",
+     "fix": "Confirm recipients with the owner.",
+     "tag": "Practice"
+    },
+    {
+     "seg": "s20",
+     "sev": "Major",
+     "issue": "No retention for payroll data.",
+     "why": "Erasure under s. 8(7) and the Rule 8(3) minimum cannot be applied; tax and labour laws likely require specific periods.",
+     "fix": "Record the period and legal basis.",
+     "cite": [
+      "s8.7",
+      "r8.3"
+     ]
+    },
+    {
+     "seg": "s10",
+     "sev": "Major",
+     "issue": "Claims processing relies on consent taken at proposal, possibly years earlier, which may not cover claims-time data such as death certificates and investigator checks.",
+     "why": "Consent must cover the specified purpose and data; a weak ground for a core process is a significant exposure.",
+     "fix": "Check the proposal notice covers claims; consider s. 7(a) where the claimant voluntarily submits data for the claim, documented with reasons.",
+     "cite": [
+      "s6.1",
+      "s7"
+     ]
+    }
+   ],
+   "decoys": [
+    {
+     "seg": "s3",
+     "why": "Correct: a reinsurer deciding its own purposes is a Fiduciary; the examination centre and cloud host act on instructions.",
+     "cite": [
+      "s2.i",
+      "s2.k"
+     ]
+    },
+    {
+     "seg": "s18",
+     "why": "Correct: s. 7(i) covers employment purposes, including paying salaries.",
+     "cite": [
+      "s7"
+     ]
+    },
+    {
+     "seg": "s22",
+     "why": "Correct: Rule 8(3) requires keeping data, traffic data and logs for at least one year.",
+     "cite": [
+      "r8.3"
+     ]
+    }
+   ],
+   "modelComment": "**Good structure. Fix these before owner sign-off.**\n- **Marketing ground:** legitimate interest does not exist under DPDP. It must be consent (s. 6), with a separate opt-in. Name the partners; give a real retention period.\n- **Child plans:** flag as children's data and record how verifiable parental consent works and how s. 9(3) is respected. Recipients cannot be \"None\".\n- **Claims ground:** test whether proposal-stage consent covers claims data; consider s. 7(a) and document the reasoning.\n- **Payroll retention:** record the period and basis.\n- **Process:** Claims is unconfirmed; chase before the gap report uses it."
+  }
+ ]
+}

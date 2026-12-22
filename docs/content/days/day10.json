@@ -1,0 +1,18 @@
+{
+ "day": 10, "date": "2027-01-01", "theme": "Application assessment", "status": "ready", "part": "B",
+ "summary": "Application assessments are where most material DPDP gaps are found. Learn how to test the application inventory, data flows, personal data identified, purpose and ground, consent capture, retention, access, logging, processors and transfers. Mark up a tier 1 assessment, then study the data inventory that feeds it. Data flow maps and two more labs are under Go deeper.",
+ "core": ["d10-rev", "d10-l1", "d10-l2", "d10-lab1", "d10-in", "d10-q"],
+ "deeper": ["d10-lab2", "d10-fl", "d10-lab3", "d10-cards"],
+ "blocks": [
+  {"id": "d10-rev", "type": "revision", "title": "Law revision: your weakest topics", "minutes": 10, "limit": 6},
+  {"id": "d10-l1", "type": "deliverable", "title": "Application assessment: purpose, law, method", "minutes": 15, "ref": "d-appassess", "sections": ["what", "why", "how"]},
+  {"id": "d10-l2", "type": "deliverable", "title": "Application assessment: anatomy and how to test each area", "minutes": 20, "ref": "d-appassess", "sections": ["anatomy", "review"]},
+  {"id": "d10-lab1", "type": "lab", "title": "Review lab: retail loan origination system", "minutes": 20, "ref": "lab-aa-1"},
+  {"id": "d10-in", "type": "deliverable", "title": "Personal data inventory: purpose, anatomy, defects", "minutes": 15, "ref": "d-inventory", "sections": ["what", "why", "anatomy", "defects"]},
+  {"id": "d10-q", "type": "quiz", "title": "Day 10 quiz", "minutes": 10, "ref": "q-d10"},
+  {"id": "d10-lab2", "type": "lab", "title": "Review lab: insurer's customer portal", "minutes": 20, "ref": "lab-aa-2"},
+  {"id": "d10-fl", "type": "deliverable", "title": "Data flow maps: purpose, anatomy, defects", "minutes": 10, "ref": "d-flows", "sections": ["what", "why", "anatomy", "defects"]},
+  {"id": "d10-lab3", "type": "lab", "title": "Review lab: broker's trading app", "minutes": 20, "ref": "lab-aa-3"},
+  {"id": "d10-cards", "type": "cards", "title": "Day 10 deliverable flashcards", "minutes": 10, "filter": {"day": "10", "part": "B"}, "limit": 26}
+ ]
+}

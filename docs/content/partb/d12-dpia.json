@@ -1,0 +1,604 @@
+{
+ "deliverables": [
+  {
+   "id": "d-dpia",
+   "n": 12,
+   "short": "DPIA",
+   "title": "Data Protection Impact Assessment",
+   "phase": "Design",
+   "lawBasis": "s. 10(2)(c)(i), Rule 13 for SDFs; good practice for others",
+   "oneLine": "Assesses a high-risk processing activity: its necessity, risks to individuals and the measures that reduce them.",
+   "dependsOn": [
+    "d-flows",
+    "d-roadmap"
+   ],
+   "feeds": [
+    "d-risk"
+   ],
+   "what": {
+    "purpose": "A structured assessment of one processing activity: description, purposes, necessity, risks to the rights of Data Principals, and measures to manage them.",
+    "reader": "DPO, product owner, CISO, risk committee; for SDFs, the person to whom significant observations are reported.",
+    "decision": "Proceed, proceed with measures, or stop."
+   },
+   "why": {
+    "notes": [
+     {
+      "tag": "Law",
+      "text": "A Significant Data Fiduciary must periodically undertake a Data Protection Impact Assessment, which describes the rights of Data Principals and the purpose of processing, and assesses and manages the risk to their rights (s. 10(2)(c)(i)).",
+      "cite": [
+       "s10.2",
+       "s10.2.c.i"
+      ]
+     },
+     {
+      "tag": "Law",
+      "text": "Under Rule 13(1), an SDF undertakes a DPIA and an audit once in every twelve months, and under Rule 13(2) ensures that the person carrying them out furnishes a report with significant observations to the Board.",
+      "cite": [
+       "r13.1",
+       "r13.2"
+      ]
+     },
+     {
+      "tag": "Interpretation",
+      "text": "For a Fiduciary not notified as an SDF, a DPIA is not required. It is still the best way to show s. 8(4) measures for high-risk processing such as credit models, children's products or large-scale profiling.",
+      "cite": [
+       "s8.4"
+      ]
+     }
+    ]
+   },
+   "how": [
+    {
+     "step": "Screening",
+     "text": "Decide whether a DPIA is needed: SDF status, scale, children, new technology, profiling, sensitive data.",
+     "who": "DPO or privacy lead."
+    },
+    {
+     "step": "Description",
+     "text": "Purpose, data, Data Principals, flows, processors, retention, technology.",
+     "who": "Product owner with consultant."
+    },
+    {
+     "step": "Necessity and grounds",
+     "text": "Ground for each purpose; is all data necessary; less intrusive alternatives.",
+     "who": "Privacy specialist and Legal."
+    },
+    {
+     "step": "Risk assessment",
+     "text": "Risks to individuals (for example, wrongful denial of credit, exposure, discrimination), likelihood and severity.",
+     "who": "Workshop with product, risk, CISO."
+    },
+    {
+     "step": "Measures",
+     "text": "Controls to reduce each risk; residual risk.",
+     "who": "Product owner commits; CISO for security."
+    },
+    {
+     "step": "Review",
+     "text": "DPO opinion; escalate high residual risks.",
+     "who": "DPO."
+    },
+    {
+     "step": "Sign-off",
+     "text": "Accountable executive accepts; for SDFs, significant observations reported to the Board as Rule 13(2) requires.",
+     "who": "Business owner; DPO."
+    },
+    {
+     "step": "Monitor",
+     "text": "Revisit on change and at least every 12 months for SDFs.",
+     "who": "DPO."
+    }
+   ],
+   "anatomy": [
+    {
+     "section": "Description",
+     "must": "What, why, whose data, how, where, how long.",
+     "good": "Diagram plus hop table.",
+     "weak": "Marketing description of the product."
+    },
+    {
+     "section": "Necessity and grounds",
+     "must": "Ground per purpose; data minimisation reasoning.",
+     "good": "Explains why each data item is needed.",
+     "weak": "\"All data is needed.\"",
+     "cite": [
+      "s6.1",
+      "s7"
+     ]
+    },
+    {
+     "section": "Risks to individuals",
+     "must": "Specific harms, likelihood and severity.",
+     "good": "\"Applicants from region X wrongly declined.\"",
+     "weak": "Only risks to the company."
+    },
+    {
+     "section": "Measures and residual risk",
+     "must": "Controls with owners and dates; residual rating.",
+     "good": "Human review of declines; bias testing quarterly.",
+     "weak": "\"Comply with policy.\""
+    },
+    {
+     "section": "Opinion and sign-off",
+     "must": "DPO view; decision; accountable owner; review date.",
+     "good": "Conditions recorded.",
+     "weak": "Signed by the product owner only."
+    }
+   ],
+   "defects": [
+    {
+     "defect": "Risks to the company assessed instead of risks to individuals",
+     "consequence": "Misses the statutory focus on rights of Data Principals.",
+     "cite": [
+      "s10.2"
+     ]
+    },
+    {
+     "defect": "DPIA done after launch",
+     "consequence": "Measures become retrofits; harm may already have occurred."
+    },
+    {
+     "defect": "Necessity not tested",
+     "consequence": "Excess data collection persists.",
+     "cite": [
+      "s6.1"
+     ]
+    },
+    {
+     "defect": "Measures without owners or dates",
+     "consequence": "Nothing changes."
+    },
+    {
+     "defect": "Stated as legally required for a non-SDF",
+     "consequence": "Misstates the law; not harmful if done by choice."
+    },
+    {
+     "defect": "Algorithmic risks ignored for automated decisions",
+     "consequence": "For SDFs, breach of Rule 13(3) due diligence.",
+     "cite": [
+      "r13.3"
+     ]
+    },
+    {
+     "defect": "Residual risk accepted by the wrong person",
+     "consequence": "No authority."
+    },
+    {
+     "defect": "No review cycle",
+     "consequence": "For SDFs, misses the 12-month cycle.",
+     "cite": [
+      "r13.1"
+     ]
+    },
+    {
+     "defect": "Children's processing assessed without s. 9 checks",
+     "consequence": "Detrimental processing or tracking missed.",
+     "cite": [
+      "s9.2",
+      "s9.3"
+     ]
+    }
+   ],
+   "review": {
+    "five": [
+     "Does it assess harm to individuals?",
+     "Is the decision clear: proceed, conditions, or stop?",
+     "Are measures owned and dated?",
+     "Is SDF status stated correctly?"
+    ],
+    "twenty": [
+     "Check necessity reasoning for three data items.",
+     "Trace top risks to measures and residual ratings.",
+     "Check algorithmic and children's risks where relevant.",
+     "Check sign-off authority."
+    ],
+    "full": [
+     "Completeness of description.",
+     "Consistency with inventory and flows.",
+     "Legal accuracy.",
+     "Assumptions.",
+     "Limits.",
+     "Tone."
+    ]
+   },
+   "teamQs": [
+    {
+     "q": "Who could be harmed, and how?",
+     "good": "Named groups and harms.",
+     "worry": "\"The bank could be fined.\""
+    },
+    {
+     "q": "Why is each data item needed?",
+     "good": "Item-by-item reasoning.",
+     "worry": "\"The model performs better with more data.\""
+    },
+    {
+     "q": "Was it done before launch?",
+     "good": "Yes; design changed as a result.",
+     "worry": "\"After go-live.\""
+    },
+    {
+     "q": "Who signs off residual risk?",
+     "good": "Accountable executive at the right level.",
+     "worry": "\"The product manager.\""
+    },
+    {
+     "q": "Is the client an SDF?",
+     "good": "Not notified; DPIA done as good practice.",
+     "worry": "\"Yes, so it is mandatory\" without a notification."
+    },
+    {
+     "q": "What bias testing is in place?",
+     "good": "Defined metrics and frequency.",
+     "worry": "\"The vendor says the model is fair.\""
+    },
+    {
+     "q": "When is it reviewed?",
+     "good": "On change and annually.",
+     "worry": "\"Never.\""
+    },
+    {
+     "q": "Did the DPO give an opinion?",
+     "good": "Yes, with conditions.",
+     "worry": "\"Not needed.\""
+    }
+   ],
+   "clientQs": [
+    {
+     "q": "Must we do DPIAs?",
+     "a": "Only if notified as an SDF, then once every twelve months with a report of significant observations to the Board. Otherwise it is good practice for high-risk processing.",
+     "cite": [
+      "r13.1",
+      "r13.2"
+     ]
+    },
+    {
+     "q": "How is a DPIA different from a security risk assessment?",
+     "a": "It looks at harm to individuals from all aspects of processing, not just security: necessity, fairness, accuracy, retention, sharing."
+    },
+    {
+     "q": "Does a DPIA need Board approval?",
+     "a": "No approval is required. For SDFs, significant observations must be reported to the Board under Rule 13(2).",
+     "cite": [
+      "r13.2"
+     ]
+    },
+    {
+     "q": "Our model is from a vendor. Is it our problem?",
+     "a": "Yes. You decide to use it for your purposes. For SDFs, Rule 13(3) requires due diligence that the algorithmic software does not risk Data Principals' rights.",
+     "cite": [
+      "r13.3",
+      "s8.1"
+     ]
+    },
+    {
+     "q": "Can a DPIA stop a product?",
+     "a": "It can recommend that. The accountable executive decides, with the DPO's view recorded."
+    }
+   ],
+   "signoff": [
+    {
+     "item": "Risks to individuals, not just the company, are assessed.",
+     "stop": true
+    },
+    {
+     "item": "Necessity tested item by item."
+    },
+    {
+     "item": "Ground for each purpose correct.",
+     "stop": true
+    },
+    {
+     "item": "Measures owned and dated; residual risk rated."
+    },
+    {
+     "item": "Algorithmic and children's risks covered where relevant."
+    },
+    {
+     "item": "SDF status and Rule 13 duties stated correctly.",
+     "stop": true
+    },
+    {
+     "item": "DPO opinion recorded."
+    },
+    {
+     "item": "Signed off at the right level.",
+     "stop": true
+    },
+    {
+     "item": "Review date set."
+    },
+    {
+     "item": "Completed before launch."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "cb-dp-1",
+   "day": 11,
+   "part": "B",
+   "topic": "d-dpia",
+   "front": "Who must do DPIAs?",
+   "back": "Notified SDFs: periodically, and per Rule 13(1) once every twelve months (s. 10(2)(c)(i)).",
+   "cite": [
+    "s10.2",
+    "r13.1"
+   ]
+  },
+  {
+   "id": "cb-dp-2",
+   "day": 11,
+   "part": "B",
+   "topic": "d-dpia",
+   "front": "What does a DPIA under s. 10(2)(c)(i) cover?",
+   "back": "Description of rights and purpose, and assessment and management of risk to Data Principals' rights.",
+   "cite": [
+    "s10.2.c.i"
+   ]
+  },
+  {
+   "id": "cb-dp-3",
+   "day": 11,
+   "part": "B",
+   "topic": "d-dpia",
+   "front": "Report of significant observations: to whom?",
+   "back": "To the Board (Rule 13(2)).",
+   "cite": [
+    "r13.2"
+   ]
+  },
+  {
+   "id": "cb-dp-4",
+   "day": 11,
+   "part": "B",
+   "topic": "d-dpia",
+   "front": "Algorithm duty for SDFs.",
+   "back": "Due diligence that algorithmic software does not risk Data Principals' rights (Rule 13(3)).",
+   "cite": [
+    "r13.3"
+   ]
+  },
+  {
+   "id": "cb-dp-5",
+   "day": 11,
+   "part": "B",
+   "topic": "d-dpia",
+   "front": "Most common DPIA defect.",
+   "back": "Assessing risks to the company instead of harm to individuals.",
+   "tag": "Practice"
+  },
+  {
+   "id": "cb-dp-6",
+   "day": 11,
+   "part": "B",
+   "topic": "d-dpia",
+   "front": "Five DPIA sections.",
+   "back": "Description; necessity and grounds; risks to individuals; measures and residual risk; opinion and sign-off.",
+   "tag": "Practice"
+  },
+  {
+   "id": "cb-dp-7",
+   "day": 11,
+   "part": "B",
+   "topic": "d-dpia",
+   "front": "DPIA for a non-SDF?",
+   "back": "Not required; good practice for high-risk processing as an s. 8(4) measure.",
+   "cite": [
+    "s8.4"
+   ]
+  },
+  {
+   "id": "cb-dp-8",
+   "day": 11,
+   "part": "B",
+   "topic": "d-dpia",
+   "front": "When should a DPIA be done?",
+   "back": "Before launch, and on significant change; annually for SDFs.",
+   "cite": [
+    "r13.1"
+   ]
+  }
+ ],
+ "labs": [
+  {
+   "id": "lab-dp-1",
+   "deliverable": "d-dpia",
+   "title": "DPIA for an AI credit model",
+   "minutes": 15,
+   "context": "**Fictional.** Draft DPIA for an AI credit scoring model at Wainganga Finance (fictional), which has not been notified as an SDF. March 2027.",
+   "doc": [
+    {
+     "h": "1. Description and legal basis",
+     "segs": [
+      {
+       "id": "s1",
+       "t": "The model scores personal loan applicants using bureau data, bank statements, app usage and device data."
+      },
+      {
+       "id": "s2",
+       "t": "This DPIA is mandatory under Rule 13 because Wainganga processes large volumes of data."
+      },
+      {
+       "id": "s3",
+       "t": "Ground: consent obtained at application, with a separate optional consent for using app usage data."
+      }
+     ]
+    },
+    {
+     "h": "2. Necessity",
+     "segs": [
+      {
+       "id": "s4",
+       "t": "All data collected improves model accuracy and is therefore necessary."
+      },
+      {
+       "id": "s5",
+       "t": "Contacts and photo gallery metadata were removed from the feature set after review."
+      }
+     ]
+    },
+    {
+     "h": "3. Risks",
+     "table": {
+      "head": [
+       "Risk",
+       "Likelihood",
+       "Severity",
+       "Measure"
+      ],
+      "rows": [
+       [
+        {
+         "id": "s6",
+         "t": "Regulatory fine for the company"
+        },
+        {
+         "id": "c1",
+         "t": "Medium"
+        },
+        "High",
+        {
+         "id": "s7",
+         "t": "Comply with policy"
+        }
+       ],
+       [
+        {
+         "id": "c2",
+         "t": "Applicants wrongly declined because of inaccurate bank statement parsing"
+        },
+        {
+         "id": "c3",
+         "t": "Medium"
+        },
+        "High",
+        {
+         "id": "s8",
+         "t": "Human review of all declines with low-confidence parsing; monthly accuracy check"
+        }
+       ],
+       [
+        {
+         "id": "s9",
+         "t": "Model disadvantages applicants from particular regions"
+        },
+        {
+         "id": "c4",
+         "t": "Medium"
+        },
+        "High",
+        {
+         "id": "s10",
+         "t": "None planned"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "h": "4. Sign-off",
+     "segs": [
+      {
+       "id": "s11",
+       "t": "Approved by the product manager on 20 March 2027. The model went live on 1 March 2027."
+      },
+      {
+       "id": "s12",
+       "t": "Next review: none scheduled."
+      }
+     ]
+    }
+   ],
+   "errors": [
+    {
+     "seg": "s2",
+     "sev": "Major",
+     "issue": "States the DPIA is mandatory; Wainganga is not notified as an SDF.",
+     "why": "Misstates the law; Rule 13 applies only to SDFs, and there is no volume trigger.",
+     "fix": "State it is done as good practice under s. 8(4).",
+     "cite": [
+      "r13.1",
+      "s10.1"
+     ]
+    },
+    {
+     "seg": "s4",
+     "sev": "Major",
+     "issue": "Necessity equated with model accuracy.",
+     "why": "Consent is limited to data necessary for the purpose; more data is not automatically necessary.",
+     "fix": "Justify each feature against the credit purpose.",
+     "cite": [
+      "s6.1"
+     ]
+    },
+    {
+     "seg": "s6",
+     "sev": "Minor",
+     "issue": "Risk to the company, not to individuals.",
+     "why": "The DPIA's focus is harm to Data Principals.",
+     "fix": "Replace with harms to applicants.",
+     "cite": [
+      "s10.2.c.i"
+     ]
+    },
+    {
+     "seg": "s7",
+     "sev": "Minor",
+     "issue": "Vague measure.",
+     "why": "Not actionable.",
+     "fix": "Specific controls with owners.",
+     "tag": "Practice"
+    },
+    {
+     "seg": "s10",
+     "sev": "Critical",
+     "issue": "No measure for a High-severity discrimination risk.",
+     "why": "Leaves serious harm unmanaged; inaccurate or unfair decisions also engage s. 8(3).",
+     "fix": "Bias testing, monitoring and remediation before continued use.",
+     "cite": [
+      "s8.3"
+     ]
+    },
+    {
+     "seg": "s11",
+     "sev": "Critical",
+     "issue": "Signed off after go-live, by a product manager.",
+     "why": "The DPIA could not shape the design, and residual risk was accepted without authority.",
+     "fix": "Re-approve at executive level; record DPO opinion; consider pausing.",
+     "tag": "Practice"
+    },
+    {
+     "seg": "s12",
+     "sev": "Minor",
+     "issue": "No review date.",
+     "why": "Model drift and changes go unassessed.",
+     "fix": "Review on change and at least annually.",
+     "tag": "Practice"
+    }
+   ],
+   "decoys": [
+    {
+     "seg": "s3",
+     "why": "Good: optional data has separate consent.",
+     "cite": [
+      "s6.1"
+     ]
+    },
+    {
+     "seg": "s5",
+     "why": "Good evidence of minimisation."
+    },
+    {
+     "seg": "s8",
+     "why": "Strong, specific measure tied to accuracy under s. 8(3).",
+     "cite": [
+      "s8.3"
+     ]
+    }
+   ],
+   "modelComment": "**The model is live with an unmanaged discrimination risk and no proper approval.**\n- **Regional bias:** a High risk with no measure. Add bias testing and monitoring, and consider pausing until it is in place.\n- **Approval:** signed by a product manager three weeks after go-live. Re-approve at executive level, with the DPO's opinion.\n- **Law:** Wainganga is not an SDF; say this is good practice, not Rule 13.\n- **Necessity:** accuracy is not necessity. Justify each feature.\n- **Minor:** replace company risks with harms to applicants; set a review date."
+  }
+ ]
+}

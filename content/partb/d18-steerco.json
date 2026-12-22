@@ -1,0 +1,529 @@
+{
+ "deliverables": [
+  {
+   "id": "d-steerco",
+   "n": 18,
+   "short": "SteerCo, board, closure",
+   "title": "Steering committee pack, board pack and closure report",
+   "phase": "Steady state",
+   "lawBasis": "Not required by law; supports s. 8(4) and s. 10(2)(a)(iii) for SDFs",
+   "oneLine": "Keeps leadership informed and deciding during the programme, and hands over a clear position and open items at the end.",
+   "dependsOn": [
+    "d-charter",
+    "d-risk",
+    "d-roadmap",
+    "d-training"
+   ],
+   "feeds": [],
+   "what": {
+    "purpose": "Steering packs: progress, risks, decisions needed. Board pack: exposure, readiness, decisions. Closure report: what was delivered, current position, open items, steady-state ownership.",
+    "reader": "Steering committee, board or its risk committee, sponsor.",
+    "decision": "Steering: approve, unblock, decide. Board: oversee and fund. Closure: accept handover and steady-state ownership."
+   },
+   "why": {
+    "notes": [
+     {
+      "tag": "Interpretation",
+      "text": "No section requires steering or board packs. Oversight is part of the organisational measures in s. 8(4). For a notified SDF, the DPO is responsible to the Board of Directors or similar governing body (s. 10(2)(a)(iii)).",
+      "cite": [
+       "s8.4",
+       "s10.2"
+      ]
+     },
+     {
+      "tag": "Practice",
+      "text": "The closure report is the client's record of what it knew and did. In a later inquiry it shows diligence, or the lack of it, so it must be accurate about what remains open."
+     }
+    ]
+   },
+   "how": [
+    {
+     "step": "Inputs",
+     "text": "Plan status, risk register, roadmap progress, gap closure data, decisions log.",
+     "who": "Programme office."
+    },
+    {
+     "step": "Pre-meetings",
+     "text": "Brief the sponsor; agree decisions to seek.",
+     "who": "Partner and manager."
+    },
+    {
+     "step": "Drafting",
+     "text": "Pack: status on a page, milestones, top risks, decisions needed, next period.",
+     "who": "Manager."
+    },
+    {
+     "step": "Internal review",
+     "text": "Check numbers reconcile with the gap report, roadmap and plan.",
+     "who": "Partner."
+    },
+    {
+     "step": "Circulation",
+     "text": "Send pre-read in time; record decisions and actions.",
+     "who": "Programme office."
+    },
+    {
+     "step": "Board pack",
+     "text": "Exposure, readiness, decisions; plain language.",
+     "who": "Partner with sponsor."
+    },
+    {
+     "step": "Closure report",
+     "text": "Delivered outputs, position by area, open items with owners and dates, steady-state model.",
+     "who": "Manager; Partner reviews."
+    },
+    {
+     "step": "Acceptance",
+     "text": "Sponsor accepts closure; DPO accepts steady-state ownership.",
+     "who": "Sponsor, DPO."
+    }
+   ],
+   "anatomy": [
+    {
+     "section": "Status on a page",
+     "must": "Overall RAG with reason, milestones, budget.",
+     "good": "RAG tied to criteria.",
+     "weak": "All green."
+    },
+    {
+     "section": "Top risks and issues",
+     "must": "From the risk register, with actions.",
+     "good": "Consistent ratings.",
+     "weak": "New ratings invented for the pack."
+    },
+    {
+     "section": "Decisions needed",
+     "must": "Specific asks with options and recommendation.",
+     "good": "\"Approve ₹2 crore for the consent service; options A/B.\"",
+     "weak": "\"For noting.\""
+    },
+    {
+     "section": "Board exposure view",
+     "must": "Commencement, penalty heads, readiness, residual exposure.",
+     "good": "Maximums described as such.",
+     "weak": "\"We are compliant.\"",
+     "cite": [
+      "r1.4",
+      "asch"
+     ]
+    },
+    {
+     "section": "Closure position",
+     "must": "Closed, open, accepted gaps; owners; steady-state model.",
+     "good": "Open items with dates.",
+     "weak": "\"Project complete.\""
+    }
+   ],
+   "defects": [
+    {
+     "defect": "Pack says \"compliant\" with open Critical gaps",
+     "consequence": "Board misled; serious exposure for client and firm."
+    },
+    {
+     "defect": "Numbers inconsistent with the gap report or roadmap",
+     "consequence": "Loss of trust."
+    },
+    {
+     "defect": "No decisions requested",
+     "consequence": "Steering becomes reporting; issues stall."
+    },
+    {
+     "defect": "All-green status",
+     "consequence": "No early warning."
+    },
+    {
+     "defect": "Penalty exposure stated as certain",
+     "consequence": "Alarmism; credibility loss.",
+     "cite": [
+      "s33.2"
+     ]
+    },
+    {
+     "defect": "Closure with no steady-state owner",
+     "consequence": "Controls decay."
+    },
+    {
+     "defect": "Accepted risks not shown",
+     "consequence": "Board unaware of what it has accepted."
+    },
+    {
+     "defect": "Pre-reads sent late",
+     "consequence": "Poor decisions."
+    },
+    {
+     "defect": "SDF contingency missing from board view",
+     "consequence": "Board unprepared."
+    }
+   ],
+   "review": {
+    "five": [
+     "Is the status honest?",
+     "Are decisions clear?",
+     "Do numbers reconcile?",
+     "Does the closure report list open items?"
+    ],
+    "twenty": [
+     "Reconcile gap counts and dates with the gap report and roadmap.",
+     "Check RAG criteria.",
+     "Check exposure language.",
+     "Check steady-state ownership."
+    ],
+    "full": [
+     "Completeness.",
+     "Consistency across packs.",
+     "Legal accuracy.",
+     "Assumptions.",
+     "Limits.",
+     "Tone for the audience."
+    ]
+   },
+   "teamQs": [
+    {
+     "q": "What decision do we need from this meeting?",
+     "good": "One to three specific decisions.",
+     "worry": "\"Noting.\""
+    },
+    {
+     "q": "Why is it amber?",
+     "good": "Criteria-based reason.",
+     "worry": "\"It feels amber.\""
+    },
+    {
+     "q": "Do the gap numbers match the gap report?",
+     "good": "Reconciled.",
+     "worry": "\"Roughly.\""
+    },
+    {
+     "q": "Which Critical gaps remain open?",
+     "good": "Listed with interim controls.",
+     "worry": "\"None\" contradicting the roadmap."
+    },
+    {
+     "q": "How do we describe exposure to the board?",
+     "good": "Maximums per head and what drives the amount.",
+     "worry": "\"₹250 crore fine.\""
+    },
+    {
+     "q": "Who owns privacy after closure?",
+     "good": "DPO or privacy lead with a run model.",
+     "worry": "\"The business.\""
+    },
+    {
+     "q": "What risks did leadership accept?",
+     "good": "Listed with approvers.",
+     "worry": "\"None recorded.\""
+    },
+    {
+     "q": "When does the pre-read go?",
+     "good": "Several working days before.",
+     "worry": "\"Morning of the meeting.\""
+    }
+   ],
+   "clientQs": [
+    {
+     "q": "Can we tell the board we are compliant?",
+     "a": "Only for areas with evidence. Say what is done, what is open, and the plan with dates. Overstating it creates exposure."
+    },
+    {
+     "q": "What does the board need to decide?",
+     "a": "Funding, ownership, risk acceptance, and oversight frequency."
+    },
+    {
+     "q": "What happens after the project?",
+     "a": "Steady state: DPO or privacy lead runs the controls, reports quarterly, and updates the inventory and risks."
+    },
+    {
+     "q": "What is our residual exposure after closure?",
+     "a": "Described per penalty head and open item; maximums apply per instance, with the amount set by the s. 33(2) factors.",
+     "cite": [
+      "asch",
+      "s33.2"
+     ]
+    },
+    {
+     "q": "Do we need to tell the Board about our programme?",
+     "a": "No filing is required. Keep the record; it supports mitigation in any inquiry.",
+     "cite": [
+      "s33.2"
+     ]
+    }
+   ],
+   "signoff": [
+    {
+     "item": "Status honest and criteria-based.",
+     "stop": true
+    },
+    {
+     "item": "Numbers reconcile with gap report, roadmap and risk register.",
+     "stop": true
+    },
+    {
+     "item": "Decisions needed are explicit."
+    },
+    {
+     "item": "No \"compliant\" claim beyond evidence.",
+     "stop": true
+    },
+    {
+     "item": "Exposure described accurately."
+    },
+    {
+     "item": "Accepted risks shown."
+    },
+    {
+     "item": "Closure lists open items with owners and dates.",
+     "stop": true
+    },
+    {
+     "item": "Steady-state owner and model agreed."
+    },
+    {
+     "item": "SDF contingency in board view."
+    },
+    {
+     "item": "Pre-read sent on time."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "cb-sg-1",
+   "day": 12,
+   "part": "B",
+   "topic": "d-steerco",
+   "front": "Five parts of a steering pack.",
+   "back": "Status on a page; top risks and issues; decisions needed; next period; budget.",
+   "tag": "Practice"
+  },
+  {
+   "id": "cb-sg-2",
+   "day": 12,
+   "part": "B",
+   "topic": "d-steerco",
+   "front": "Worst steering or board pack defect.",
+   "back": "Claiming compliance while Critical gaps are open.",
+   "tag": "Practice"
+  },
+  {
+   "id": "cb-sg-3",
+   "day": 12,
+   "part": "B",
+   "topic": "d-steerco",
+   "front": "What must a closure report contain?",
+   "back": "Delivered outputs; position by area; open items with owners and dates; accepted risks; steady-state model.",
+   "tag": "Practice"
+  },
+  {
+   "id": "cb-sg-4",
+   "day": 12,
+   "part": "B",
+   "topic": "d-steerco",
+   "front": "For an SDF, to whom is the DPO responsible?",
+   "back": "The Board of Directors or similar governing body (s. 10(2)(a)(iii)).",
+   "cite": [
+    "s10.2"
+   ]
+  },
+  {
+   "id": "cb-sg-5",
+   "day": 12,
+   "part": "B",
+   "topic": "d-steerco",
+   "front": "How to describe exposure to a board.",
+   "back": "Maximum per instance per head; amount set by s. 33(2) factors.",
+   "cite": [
+    "asch",
+    "s33.2"
+   ]
+  },
+  {
+   "id": "cb-sg-6",
+   "day": 12,
+   "part": "B",
+   "topic": "d-steerco",
+   "front": "Why reconcile pack numbers?",
+   "back": "Inconsistent figures across gap report, roadmap and pack destroy trust.",
+   "tag": "Practice"
+  },
+  {
+   "id": "cb-sg-7",
+   "day": 12,
+   "part": "B",
+   "topic": "d-steerco",
+   "front": "Four board decisions on DPDP.",
+   "back": "Funding, ownership, risk acceptance, oversight frequency.",
+   "tag": "Practice"
+  },
+  {
+   "id": "cb-sg-8",
+   "day": 12,
+   "part": "B",
+   "topic": "d-steerco",
+   "front": "Why the closure report matters later.",
+   "back": "It is the record of what the client knew and did; it supports or undermines mitigation in an inquiry.",
+   "cite": [
+    "s33.2"
+   ]
+  }
+ ],
+ "labs": [
+  {
+   "id": "lab-sg-1",
+   "deliverable": "d-steerco",
+   "title": "Steering committee pack for a bank",
+   "minutes": 15,
+   "context": "**Fictional.** Draft steering committee pack for Chambal Bank (fictional), 15 April 2027. The approved gap report lists 12 Critical gaps; the roadmap shows 4 closing after 13 May 2027.",
+   "doc": [
+    {
+     "h": "Meeting",
+     "segs": [
+      {
+       "id": "n1",
+       "t": "Sponsor: Chief Operating Officer. Programme lead: Head of Compliance."
+      },
+      {
+       "id": "n2",
+       "t": "Meeting on 22 April 2027; pre-read circulated on 15 April 2027."
+      },
+      {
+       "id": "n3",
+       "t": "Attendees: COO, CRO, CISO, General Counsel and CMO."
+      },
+      {
+       "id": "n4",
+       "t": "Minutes of the March meeting were approved without changes."
+      }
+     ]
+    },
+    {
+     "h": "Status on a page",
+     "segs": [
+      {
+       "id": "s1",
+       "t": "Overall status: Green. The Bank is on track to be fully compliant by 13 May 2027."
+      },
+      {
+       "id": "s2",
+       "t": "Critical gaps: 12 identified, 9 closed, 3 open."
+      },
+      {
+       "id": "s3",
+       "t": "Budget: ₹14.2 crore spent of ₹16 crore approved."
+      }
+     ]
+    },
+    {
+     "h": "Top risks",
+     "segs": [
+      {
+       "id": "s4",
+       "t": "R1: Consent service go-live slips to June 2027; interim manual suppression of marketing for withdrawn customers is in place."
+      },
+      {
+       "id": "s5",
+       "t": "R2: Vendor side letters signed for 41 of 60 tier 1 vendors."
+      },
+      {
+       "id": "s6",
+       "t": "If any breach occurs after May, the Bank will be fined ₹250 crore."
+      }
+     ]
+    },
+    {
+     "h": "Decisions",
+     "segs": [
+      {
+       "id": "s7",
+       "t": "For noting only."
+      }
+     ]
+    },
+    {
+     "h": "Next period",
+     "segs": [
+      {
+       "id": "s8",
+       "t": "Complete remaining side letters; run the breach tabletop exercise on 28 April 2027."
+      },
+      {
+       "id": "s9",
+       "t": "Risk acceptance for legacy archive erasure was approved by the CRO on 2 April 2027."
+      }
+     ]
+    }
+   ],
+   "errors": [
+    {
+     "seg": "s1",
+     "sev": "Critical",
+     "issue": "Green and \"fully compliant\" despite Critical gaps closing after commencement.",
+     "why": "Misleads the steering committee and, later, the board.",
+     "fix": "Amber or Red with reasons; state what remains open.",
+     "tag": "Practice"
+    },
+    {
+     "seg": "s2",
+     "sev": "Major",
+     "issue": "Open Critical gaps (3) do not reconcile with the roadmap (4 after commencement).",
+     "why": "Inconsistent numbers undermine trust.",
+     "fix": "Reconcile with the roadmap and gap tracker.",
+     "tag": "Practice"
+    },
+    {
+     "seg": "s5",
+     "sev": "Minor",
+     "issue": "Vendor progress stated without target date or consequence.",
+     "why": "19 tier 1 vendors without terms by commencement is a material risk.",
+     "fix": "Add the date, plan and interim measure.",
+     "cite": [
+      "r6.1.f"
+     ]
+    },
+    {
+     "seg": "s6",
+     "sev": "Major",
+     "issue": "Exposure stated as a certain ₹250 crore fine for any breach.",
+     "why": "Wrong: maximum per instance for security failure, set by s. 33(2) factors after an inquiry; a breach alone is not the test.",
+     "fix": "Describe maximum exposure per head and what drives it.",
+     "cite": [
+      "asch.1",
+      "s33.2",
+      "s8.5"
+     ]
+    },
+    {
+     "seg": "s7",
+     "sev": "Major",
+     "issue": "No decisions sought despite slipping Critical items.",
+     "why": "Steering cannot act; issues stall.",
+     "fix": "Ask for decisions: funding to accelerate the consent service; approval of interim controls; vendor escalation.",
+     "tag": "Practice"
+    },
+    {
+     "seg": "s9",
+     "sev": "Minor",
+     "issue": "Risk acceptance noted at the end, not shown with the risks.",
+     "why": "Leadership may not notice what has been accepted.",
+     "fix": "Show accepted risks in the risk section with approver and expiry.",
+     "tag": "Practice"
+    }
+   ],
+   "decoys": [
+    {
+     "seg": "s3",
+     "why": "Clear budget position."
+    },
+    {
+     "seg": "s4",
+     "why": "Good: honest slip with an interim control."
+    },
+    {
+     "seg": "s8",
+     "why": "Specific, dated next steps."
+    }
+   ],
+   "modelComment": "**This pack would mislead the committee.**\n- **Status:** not Green and not \"fully compliant\". Critical gaps close after 13 May 2027. Use Amber or Red with reasons.\n- **Numbers:** 3 open Critical gaps against 4 in the roadmap. Reconcile.\n- **Exposure:** remove \"will be fined ₹250 crore\"; describe maximums and the s. 33(2) factors.\n- **Decisions:** ask for something specific: accelerate the consent service, approve interim controls, escalate vendors.\n- **Minor:** date the vendor plan; show the accepted risk with the risks."
+  }
+ ]
+}

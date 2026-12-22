@@ -131,7 +131,7 @@ def add_id(i, where):
 
 # ------------------------------------------------------------ banks
 banks = {}
-for p in sorted((CONTENT / 'banks').glob('*.json')):
+for p in sorted((CONTENT / 'banks').glob('*.json')) + sorted((CONTENT / 'partb').glob('*.json')):
     b = load(p)
     if b is None:
         continue
@@ -226,6 +226,135 @@ for m in ALL['mistakes']:
     add_id(m['id'], 'mistake')
     check_cites(f"mistake {m['id']}", m.get('cite'))
 
+# ------------------------------------------------------------ Part B
+PHASES = ['Mobilise', 'Discover', 'Assess', 'Design', 'Implement', 'Steady state']
+DIDS = {d['id'] for d in ALL['deliverables']}
+for d in ALL['deliverables']:
+    w = f"deliverable {d['id']}"
+    add_id(d['id'] + '#deliv', 'deliverable')
+    for k in ('n', 'short', 'title', 'phase', 'lawBasis', 'oneLine', 'what', 'why', 'how', 'anatomy', 'defects', 'review', 'teamQs', 'clientQs', 'signoff'):
+        if not d.get(k):
+            err(f'{w}: missing {k}')
+    if d.get('id') not in topics:
+        err(f'{w}: no matching topic')
+    if d.get('phase') not in PHASES:
+        err(f'{w}: bad phase {d.get("phase")}')
+    for x in d.get('dependsOn', []) + d.get('feeds', []):
+        if x not in DIDS:
+            err(f'{w}: link to unknown deliverable {x}')
+    for k in ('purpose', 'reader', 'decision'):
+        if not (d.get('what') or {}).get(k):
+            err(f'{w}: what.{k} missing')
+    for n in (d.get('why') or {}).get('notes', []):
+        check_cites(f'{w} why', n.get('cite'), n.get('tag'))
+        if n.get('tag') not in ('Law', 'Interpretation', 'Practice'):
+            err(f'{w} why: bad tag')
+        if n.get('tag') == 'Law':
+            check_verbatim(f'{w} why', n['text'], n.get('cite'))
+    if len(d.get('how', [])) < 6 or any(not (x.get('step') and x.get('text') and x.get('who')) for x in d.get('how', [])):
+        err(f'{w}: how needs at least 6 steps with step, text and who')
+    for a in d.get('anatomy', []):
+        if not all(a.get(k) for k in ('section', 'must', 'good', 'weak')):
+            err(f'{w}: anatomy item incomplete ({a.get("section")})')
+        if a.get('cite'):
+            check_cites(f'{w} anatomy', a['cite'])
+    if len(d.get('defects', [])) < 8:
+        err(f'{w}: fewer than 8 defects')
+    for x in d.get('defects', []):
+        if not (x.get('defect') and x.get('consequence')):
+            err(f'{w}: defect incomplete')
+        if x.get('cite'):
+            check_cites(f'{w} defect', x['cite'])
+    r = d.get('review') or {}
+    if not (r.get('five') and r.get('twenty') and r.get('full')):
+        err(f'{w}: review needs five, twenty and full')
+    for x in r.get('deep', []):
+        if x.get('cite'):
+            check_cites(f'{w} deep', x['cite'])
+    if len(d.get('teamQs', [])) < 8 or any(not (x.get('q') and x.get('good') and x.get('worry')) for x in d.get('teamQs', [])):
+        err(f'{w}: needs at least 8 complete team questions')
+    if len(d.get('clientQs', [])) < 5 or any(not (x.get('q') and x.get('a')) for x in d.get('clientQs', [])):
+        err(f'{w}: needs at least 5 complete client questions')
+    for x in d.get('clientQs', []):
+        if x.get('cite'):
+            check_cites(f'{w} client question', x['cite'])
+    so = d.get('signoff', [])
+    if len(so) < 8 or not any(x.get('stop') for x in so):
+        err(f'{w}: sign-off needs at least 8 items and at least one STOP')
+    nc = len([c for c in ALL['cards'] if c.get('part') == 'B' and c.get('topic') == d['id']])
+    if nc < 8:
+        err(f'{w}: only {nc} flashcards (need 8)')
+
+def doc_segs(doc):
+    out = []
+    for b in doc:
+        out += [x['id'] for x in b.get('segs', [])]
+        for row in (b.get('table') or {}).get('rows', []):
+            out += [c['id'] for c in row if isinstance(c, dict)]
+    return out
+
+for l in ALL['labs']:
+    w = f"lab {l['id']}"
+    add_id(l['id'], 'lab')
+    if l.get('deliverable') not in DIDS:
+        err(f'{w}: unknown deliverable')
+    if not (l.get('context') and l.get('modelComment') and l.get('title')):
+        err(f'{w}: context, title or model comment missing')
+    if '**Fictional.**' not in l.get('context', ''):
+        err(f'{w}: context not labelled fictional')
+    segs = doc_segs(l.get('doc', []))
+    if len(segs) != len(set(segs)):
+        err(f'{w}: duplicate segment ids')
+    es = [e['seg'] for e in l.get('errors', [])]
+    if not 6 <= len(es) <= 10:
+        err(f'{w}: {len(es)} planted errors (need 6–10)')
+    if len(set(es)) != len(es):
+        err(f'{w}: two errors on one segment')
+    sevs = {e.get('sev') for e in l.get('errors', [])}
+    if not sevs <= {'Critical', 'Major', 'Minor'} or len(sevs) < 3:
+        err(f'{w}: severities must be Critical/Major/Minor and mixed ({sevs})')
+    for e in l.get('errors', []):
+        if e['seg'] not in segs:
+            err(f'{w}: error on missing segment {e["seg"]}')
+        if not (e.get('issue') and e.get('why') and e.get('fix')):
+            err(f'{w}: answer key incomplete for {e["seg"]}')
+        check_cites(f'{w} {e["seg"]}', e.get('cite'), e.get('tag'))
+    ds = [x['seg'] for x in l.get('decoys', [])]
+    if not ds:
+        err(f'{w}: no decoys')
+    for x in l.get('decoys', []):
+        if x['seg'] not in segs or x['seg'] in es or not x.get('why'):
+            err(f'{w}: bad decoy {x["seg"]}')
+        if x.get('cite'):
+            check_cites(f'{w} decoy', x['cite'])
+    if len(segs) < len(es) + len(ds) + 4:
+        warn(f'{w}: few neutral segments ({len(segs)})')
+
+for x in ALL['consistency']:
+    w = f"consistency {x['id']}"
+    add_id(x['id'], 'consistency')
+    segs = [s for d in x['docs'] for s in doc_segs(d['doc'])]
+    if len(segs) != len(set(segs)):
+        err(f'{w}: duplicate segment ids')
+    if len(x.get('conflicts', [])) < 3:
+        err(f'{w}: fewer than 3 conflicts')
+    for c in x.get('conflicts', []):
+        for sg in c['segs']:
+            if sg not in segs:
+                err(f'{w}: conflict refers to missing segment {sg}')
+        if not (c.get('issue') and c.get('fix')):
+            err(f'{w}: conflict incomplete')
+        check_cites(w, c.get('cite'), c.get('tag'))
+
+for x in ALL['buildorder']:
+    add_id(x['id'], 'buildorder')
+    if len(x.get('steps', [])) < 5 or any(not (s.get('id') and s.get('t') and s.get('skip')) for s in x['steps']):
+        err(f"buildorder {x['id']}: needs at least 5 steps with id, t and skip")
+
+for c in ALL['cards']:
+    if c.get('part') == 'B' and c.get('topic') not in topics:
+        err(f"card {c['id']}: unknown topic {c.get('topic')}")
+
 # ------------------------------------------------------------ summary
 for name, b in banks.items():
     sm = b.get('summary')
@@ -251,6 +380,20 @@ for p in sorted((CONTENT / 'days').glob('day*.json')):
             err(f"block {b['id']}: scenario {b['ref']} not found")
         if t in ('quiz', 'test') and b['ref'] not in tests:
             err(f"block {b['id']}: test {b['ref']} not found")
+        if t == 'lab' and b['ref'] not in {l['id'] for l in ALL['labs']}:
+            err(f"block {b['id']}: lab {b['ref']} not found")
+        if t == 'consistency' and b['ref'] not in {x['id'] for x in ALL['consistency']}:
+            err(f"block {b['id']}: consistency drill {b['ref']} not found")
+        if t == 'buildorder' and b['ref'] not in {x['id'] for x in ALL['buildorder']}:
+            err(f"block {b['id']}: build order drill {b['ref']} not found")
+        if t == 'deliverable':
+            if b['ref'] not in DIDS:
+                err(f"block {b['id']}: deliverable {b['ref']} not found")
+            for sname in b.get('sections', []):
+                if sname not in ('what', 'why', 'how', 'anatomy', 'defects', 'review', 'teamQs', 'clientQs', 'signoff'):
+                    err(f"block {b['id']}: unknown section {sname}")
+        if t not in ('lesson', 'cards', 'drill', 'scenario', 'boardroom', 'quiz', 'test', 'revision', 'deliverable', 'lab', 'consistency', 'buildorder', 'page'):
+            err(f"block {b['id']}: unknown type {t}")
         if t == 'lesson':
             if b.get('topic') not in topics:
                 err(f"block {b['id']}: unknown topic {b.get('topic')}")
@@ -312,10 +455,14 @@ counts = {
     'questions': len(allq),
     'applied questions': applied,
     'deliverables': len(ALL['deliverables']),
-    'labs': len(ALL['labs']),
+    'labs': len([l for l in ALL['labs'] if not l.get('finalTest')]),
+    'final-test labs': len([l for l in ALL['labs'] if l.get('finalTest')]),
+    'deliverable cards': len([c for c in ALL['cards'] if c.get('part') == 'B']),
+    'consistency drills': len(ALL['consistency']),
+    'build order drills': len(ALL['buildorder']),
 }
 targets = {'law flashcards': 150, 'clause drills': 100, 'scenarios': 24, 'boardroom questions': 40,
-           'boardroom roles': 7, 'common mistakes': 20, 'deliverables': 18, 'labs': 22, 'days ready': 12}
+           'boardroom roles': 7, 'common mistakes': 20, 'deliverables': 18, 'labs': 22, 'final-test labs': 2, 'deliverable cards': 144, 'consistency drills': 3, 'build order drills': 3, 'days ready': 12}
 strict = '--strict' in sys.argv
 print('Counts')
 for k, v in counts.items():

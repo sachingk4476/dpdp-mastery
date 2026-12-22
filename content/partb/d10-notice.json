@@ -1,0 +1,644 @@
+{
+ "deliverables": [
+  {
+   "id": "d-notice",
+   "n": 10,
+   "short": "Notices and consent",
+   "title": "Notices and consent design",
+   "phase": "Design",
+   "lawBasis": "s. 5, s. 6, s. 9; Rules 3, 4, 10",
+   "oneLine": "Designs the notices, consent requests, withdrawal routes and consent records for every collection channel.",
+   "dependsOn": [
+    "d-inventory",
+    "d-roadmap"
+   ],
+   "feeds": [
+    "d-rights"
+   ],
+   "what": {
+    "purpose": "Specifies notice text and placement, consent journeys by purpose, withdrawal mechanisms, parental consent, legacy notices and consent records.",
+    "reader": "Product owners, designers, Legal, marketing, DPO.",
+    "decision": "Approve notice content and journey designs for build."
+   },
+   "why": {
+    "notes": [
+     {
+      "tag": "Law",
+      "text": "Every request for consent must be accompanied or preceded by a notice (s. 5(1)) that meets Rule 3: understandable independently, itemised data, specified purposes, and the means to withdraw, exercise rights and complain to the Board.",
+      "cite": [
+       "s5.1",
+       "r3"
+      ]
+     },
+     {
+      "tag": "Law",
+      "text": "Consent must be free, specific, informed, unconditional and unambiguous with a clear affirmative action, limited to data necessary for the purpose (s. 6(1)); withdrawal must be comparable in ease (s. 6(4)); the Fiduciary bears the burden of proof (s. 6(10)).",
+      "cite": [
+       "s6.1",
+       "s6.4",
+       "s6.10"
+      ]
+     },
+     {
+      "tag": "Law",
+      "text": "Existing consents need a notice as soon as reasonably practicable (s. 5(2)). Children need verifiable parental consent (s. 9(1), Rule 10).",
+      "cite": [
+       "s5.2",
+       "s9.1",
+       "r10"
+      ]
+     }
+    ]
+   },
+   "how": [
+    {
+     "step": "Inputs",
+     "text": "Inventory rows by channel, flow maps, current notices and journeys, gap findings.",
+     "who": "Consultant."
+    },
+    {
+     "step": "Workshops",
+     "text": "With product, marketing and Legal: purposes, which are necessary, which optional, and where to ask.",
+     "who": "Manager facilitates; Legal decides grounds."
+    },
+    {
+     "step": "Design",
+     "text": "Layered notice; purpose-by-purpose consent; withdrawal routes; parental consent flow; consent record schema.",
+     "who": "Privacy specialist with UX designer."
+    },
+    {
+     "step": "Drafting",
+     "text": "Notice text in plain English; translations plan for Eighth Schedule languages; screen designs.",
+     "who": "Consultants and client content team."
+    },
+    {
+     "step": "Internal review",
+     "text": "Check each notice against Rule 3 line by line; check journeys for bundling and pre-ticked boxes.",
+     "who": "Partner and specialist."
+    },
+    {
+     "step": "User testing",
+     "text": "Test comprehension and withdrawal ease with a small group.",
+     "who": "Client UX team."
+    },
+    {
+     "step": "Client validation",
+     "text": "Legal approves text; product owners accept designs.",
+     "who": "General Counsel, product owners."
+    },
+    {
+     "step": "Sign-off",
+     "text": "Approved designs move to build; legacy-notice plan scheduled.",
+     "who": "Sponsor."
+    }
+   ],
+   "anatomy": [
+    {
+     "section": "Notice",
+     "must": "Itemised data; specified purposes; goods or services enabled; withdrawal link; rights; complaint to the Board.",
+     "good": "Stands alone; one screen summary with detail behind it.",
+     "weak": "Link to a 30-page privacy policy.",
+     "cite": [
+      "r3"
+     ]
+    },
+    {
+     "section": "Consent requests",
+     "must": "One per purpose for optional processing; no pre-ticked boxes; necessary data only.",
+     "good": "Unticked marketing and analytics boxes.",
+     "weak": "\"By continuing you agree to all uses.\"",
+     "cite": [
+      "s6.1"
+     ]
+    },
+    {
+     "section": "Withdrawal",
+     "must": "Route as easy as giving consent; downstream stop including processors.",
+     "good": "Two taps in the app, propagated in 48 hours.",
+     "weak": "Branch visit.",
+     "cite": [
+      "s6.4",
+      "s6.6"
+     ]
+    },
+    {
+     "section": "Children",
+     "must": "Age gate, verifiable parental consent, no tracking or targeted ads.",
+     "good": "Uses reliable age details or a token as Rule 10 allows.",
+     "weak": "Self-declared parent checkbox.",
+     "cite": [
+      "s9.1",
+      "r10.1",
+      "s9.3"
+     ]
+    },
+    {
+     "section": "Consent records",
+     "must": "Who, what notice version, which purposes, when, channel; withdrawal history.",
+     "good": "Immutable log queryable per customer.",
+     "weak": "Boolean flag.",
+     "cite": [
+      "s6.10"
+     ]
+    },
+    {
+     "section": "Legacy notices",
+     "must": "Plan for s. 5(2) notices to existing customers.",
+     "good": "Channel and date plan after 13 May 2027.",
+     "weak": "Re-consent campaign.",
+     "cite": [
+      "s5.2"
+     ]
+    }
+   ],
+   "defects": [
+    {
+     "defect": "Bundled consent across purposes",
+     "consequence": "Consent invalid for optional purposes.",
+     "cite": [
+      "s6.1"
+     ]
+    },
+    {
+     "defect": "Pre-ticked boxes or continued use as consent",
+     "consequence": "No clear affirmative action.",
+     "cite": [
+      "s6.1"
+     ]
+    },
+    {
+     "defect": "Notice that is just a link to a privacy policy",
+     "consequence": "Fails Rule 3 (independently understandable, itemised).",
+     "cite": [
+      "r3"
+     ]
+    },
+    {
+     "defect": "No mention of complaint to the Board",
+     "consequence": "Fails Rule 3 content.",
+     "cite": [
+      "r3"
+     ]
+    },
+    {
+     "defect": "Withdrawal harder than consent",
+     "consequence": "Breach of s. 6(4).",
+     "cite": [
+      "s6.4"
+     ]
+    },
+    {
+     "defect": "Consent stored without notice version",
+     "consequence": "Cannot discharge s. 6(10) burden.",
+     "cite": [
+      "s6.10"
+     ]
+    },
+    {
+     "defect": "Re-consent campaign instead of s. 5(2) notice",
+     "consequence": "Cost and customer loss without legal need.",
+     "cite": [
+      "s5.2"
+     ]
+    },
+    {
+     "defect": "Self-declared parental consent",
+     "consequence": "Not verifiable under Rule 10.",
+     "cite": [
+      "r10.1"
+     ]
+    },
+    {
+     "defect": "Consent sought for processing covered by a s. 7 use",
+     "consequence": "Customers withdraw and processing that is actually needed appears to stop; confused grounds.",
+     "cite": [
+      "s7"
+     ]
+    }
+   ],
+   "review": {
+    "five": [
+     "Is every optional purpose separately consented?",
+     "Does the notice stand alone and itemise data?",
+     "Is withdrawal as easy as consent?",
+     "Are children handled?"
+    ],
+    "twenty": [
+     "Read one notice against Rule 3 point by point.",
+     "Walk one journey screen by screen for bundling.",
+     "Check the consent record schema.",
+     "Check the legacy plan uses s. 5(2)."
+    ],
+    "full": [
+     "Completeness across channels.",
+     "Consistency with inventory purposes and grounds.",
+     "Legal accuracy.",
+     "Usability evidence.",
+     "Languages.",
+     "Tone: plain language."
+    ]
+   },
+   "teamQs": [
+    {
+     "q": "Which purposes are necessary and which optional?",
+     "good": "Agreed with Legal per purpose and channel.",
+     "worry": "\"Everything is necessary.\""
+    },
+    {
+     "q": "Show me the withdrawal journey.",
+     "good": "Same channel, two taps, downstream stop tested.",
+     "worry": "\"Customers can email us.\""
+    },
+    {
+     "q": "Where does the notice mention the Board?",
+     "good": "In the rights section, with the complaint route.",
+     "worry": "\"Not needed.\""
+    },
+    {
+     "q": "How is parental consent verified?",
+     "good": "Using reliable identity and age details or a virtual token, as Rule 10 allows.",
+     "worry": "\"Parent ticks a box.\""
+    },
+    {
+     "q": "What does the consent record hold?",
+     "good": "Notice version, purposes, time, channel, withdrawal history.",
+     "worry": "\"A yes/no flag.\""
+    },
+    {
+     "q": "What about existing customers?",
+     "good": "s. 5(2) notice plan, no forced re-consent.",
+     "worry": "\"We will re-consent everyone.\""
+    },
+    {
+     "q": "Which languages will we offer?",
+     "good": "English plus a plan for Eighth Schedule languages on request.",
+     "worry": "\"English only.\""
+    },
+    {
+     "q": "Was comprehension tested?",
+     "good": "Small user test with results.",
+     "worry": "\"Legal approved it.\""
+    }
+   ],
+   "clientQs": [
+    {
+     "q": "Must we re-consent all existing customers?",
+     "a": "No. Give them a notice as soon as reasonably practicable after commencement; you may continue processing until they withdraw.",
+     "cite": [
+      "s5.2"
+     ]
+    },
+    {
+     "q": "Can our privacy policy serve as the notice?",
+     "a": "Only if it meets Rule 3: understandable on its own, itemised data, specified purposes, withdrawal and rights routes, and how to complain to the Board. Most policies need a short notice in front.",
+     "cite": [
+      "r3"
+     ]
+    },
+    {
+     "q": "Do we need consent for everything?",
+     "a": "No. Some processing fits a certain legitimate use under s. 7. Use consent where no s. 7 use fits, and never ask for consent you would ignore if refused.",
+     "cite": [
+      "s7"
+     ]
+    },
+    {
+     "q": "Which languages must we offer?",
+     "a": "The option of English or any language in the Eighth Schedule.",
+     "cite": [
+      "s5.3",
+      "s6.3"
+     ]
+    },
+    {
+     "q": "Can a Consent Manager handle this for us?",
+     "a": "Customers may use a registered Consent Manager to give and withdraw consent; registration started on 13 November 2026. You still need your own notices and records.",
+     "cite": [
+      "s6.7",
+      "s6.9",
+      "r4"
+     ]
+    }
+   ],
+   "signoff": [
+    {
+     "item": "Each notice meets every Rule 3 element.",
+     "stop": true
+    },
+    {
+     "item": "Optional purposes separately consented; no pre-ticked boxes.",
+     "stop": true
+    },
+    {
+     "item": "Withdrawal as easy as consent; downstream stop designed.",
+     "stop": true
+    },
+    {
+     "item": "Children: verifiable parental consent; no tracking or targeting.",
+     "stop": true
+    },
+    {
+     "item": "Consent record captures notice version and purposes."
+    },
+    {
+     "item": "Legacy plan uses s. 5(2) notices."
+    },
+    {
+     "item": "Language plan for Eighth Schedule languages."
+    },
+    {
+     "item": "s. 7 uses not wrongly placed under consent."
+    },
+    {
+     "item": "Comprehension tested."
+    },
+    {
+     "item": "Legal approval recorded."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "cb-nt-1",
+   "day": 11,
+   "part": "B",
+   "topic": "d-notice",
+   "front": "Rule 3 notice must include…",
+   "back": "Itemised personal data; specified purpose and goods or services enabled; means to withdraw, exercise rights and complain to the Board; understandable independently.",
+   "cite": [
+    "r3"
+   ]
+  },
+  {
+   "id": "cb-nt-2",
+   "day": 11,
+   "part": "B",
+   "topic": "d-notice",
+   "front": "Five qualities of valid consent.",
+   "back": "Free, specific, informed, unconditional, unambiguous with a clear affirmative action; limited to necessary data.",
+   "cite": [
+    "s6.1"
+   ]
+  },
+  {
+   "id": "cb-nt-3",
+   "day": 11,
+   "part": "B",
+   "topic": "d-notice",
+   "front": "Existing customers after 13 May 2027?",
+   "back": "A s. 5(2) notice as soon as reasonably practicable; processing continues until withdrawal.",
+   "cite": [
+    "s5.2"
+   ]
+  },
+  {
+   "id": "cb-nt-4",
+   "day": 11,
+   "part": "B",
+   "topic": "d-notice",
+   "front": "What must a consent record hold?",
+   "back": "Who, notice version, purposes, time, channel, withdrawal history (to meet s. 6(10)).",
+   "cite": [
+    "s6.10"
+   ]
+  },
+  {
+   "id": "cb-nt-5",
+   "day": 11,
+   "part": "B",
+   "topic": "d-notice",
+   "front": "Withdrawal standard.",
+   "back": "Comparable ease to giving consent; processors must also stop.",
+   "cite": [
+    "s6.4",
+    "s6.6"
+   ]
+  },
+  {
+   "id": "cb-nt-6",
+   "day": 11,
+   "part": "B",
+   "topic": "d-notice",
+   "front": "How must a Fiduciary verify the person giving parental consent?",
+   "back": "Check that the parent is an identifiable adult, using reliable identity and age details it holds, or details voluntarily provided, including through a virtual token from an authorised entity (Rule 10(1)).",
+   "cite": [
+    "r10.1"
+   ]
+  },
+  {
+   "id": "cb-nt-7",
+   "day": 11,
+   "part": "B",
+   "topic": "d-notice",
+   "front": "Why not seek consent for s. 7 processing?",
+   "back": "A refusal or withdrawal would be ignored, misleading customers and confusing grounds.",
+   "tag": "Practice"
+  },
+  {
+   "id": "cb-nt-8",
+   "day": 11,
+   "part": "B",
+   "topic": "d-notice",
+   "front": "Notice language duty.",
+   "back": "Option to read it in English or any Eighth Schedule language.",
+   "cite": [
+    "s5.3"
+   ]
+  }
+ ],
+ "labs": [
+  {
+   "id": "lab-nt-1",
+   "deliverable": "d-notice",
+   "title": "Consent notice for a digital lender",
+   "minutes": 15,
+   "context": "**Fictional.** Draft notice and consent screen for Sahyadri Loans (fictional) app sign-up, March 2027.",
+   "doc": [
+    {
+     "h": "Context",
+     "segs": [
+      {
+       "id": "n1",
+       "t": "Sahyadri Loans is the Data Fiduciary for the processing described here."
+      },
+      {
+       "id": "n2",
+       "t": "The notice is shown on its own screen before the consent screen."
+      },
+      {
+       "id": "n3",
+       "t": "The notice version and date appear at the foot of the screen."
+      }
+     ]
+    },
+    {
+     "h": "Notice",
+     "segs": [
+      {
+       "id": "s1",
+       "t": "We will process your name, mobile number, PAN, date of birth, address, bank statements and employer details."
+      },
+      {
+       "id": "s2",
+       "t": "We use this data to verify your identity, assess your loan application and service your loan."
+      },
+      {
+       "id": "s3",
+       "t": "For more details, please read our Privacy Policy."
+      },
+      {
+       "id": "s4",
+       "t": "You can withdraw consent at any time in Settings > Privacy."
+      },
+      {
+       "id": "s5",
+       "t": "You can request access, correction or erasure of your data, and raise a grievance, at privacy@example.in or in the app."
+      },
+      {
+       "id": "s6",
+       "t": "This notice is available in English and in any language listed in the Eighth Schedule to the Constitution."
+      }
+     ]
+    },
+    {
+     "h": "Consent screen",
+     "segs": [
+      {
+       "id": "s7",
+       "t": "[✔] I agree to the processing of my data for my loan application."
+      },
+      {
+       "id": "s8",
+       "t": "[✔] I agree to receive offers on other products from Sahyadri and its partners."
+      },
+      {
+       "id": "s9",
+       "t": "[ ] I allow access to my contacts to improve my credit assessment."
+      },
+      {
+       "id": "s10",
+       "t": "By tapping Continue, you agree to all the above."
+      },
+      {
+       "id": "s11",
+       "t": "Withdrawing consent for your loan application will be handled by our branch within 30 days."
+      }
+     ]
+    },
+    {
+     "h": "Records",
+     "segs": [
+      {
+       "id": "s12",
+       "t": "We store a consent record with the notice version, purposes consented, timestamp and channel."
+      }
+     ]
+    }
+   ],
+   "errors": [
+    {
+     "seg": "s5",
+     "sev": "Major",
+     "issue": "Notice omits how to complain to the Data Protection Board.",
+     "why": "Rule 3 requires the means to make a complaint to the Board.",
+     "fix": "Add the Board complaint route.",
+     "cite": [
+      "r3"
+     ]
+    },
+    {
+     "seg": "s7",
+     "sev": "Minor",
+     "issue": "Pre-ticked box for the core purpose.",
+     "why": "Consent needs a clear affirmative action; pre-ticking undermines it, even for core processing.",
+     "fix": "Untick, or rely on s. 7(a) where appropriate with a clear statement.",
+     "cite": [
+      "s6.1"
+     ]
+    },
+    {
+     "seg": "s8",
+     "sev": "Critical",
+     "issue": "Marketing consent pre-ticked.",
+     "why": "Not a clear affirmative action; optional purpose bundled.",
+     "fix": "Untick by default; make it optional.",
+     "cite": [
+      "s6.1"
+     ]
+    },
+    {
+     "seg": "s9",
+     "sev": "Major",
+     "issue": "Contacts access is not necessary for a credit decision.",
+     "why": "Consent is limited to data necessary for the purpose; asking for it at all is a red flag.",
+     "fix": "Remove the request.",
+     "cite": [
+      "s6.1"
+     ]
+    },
+    {
+     "seg": "s10",
+     "sev": "Critical",
+     "issue": "\"Continue\" binds the user to all purposes.",
+     "why": "Bundled consent; not specific or unambiguous.",
+     "fix": "Each optional purpose must be separately chosen.",
+     "cite": [
+      "s6.1"
+     ]
+    },
+    {
+     "seg": "s11",
+     "sev": "Major",
+     "issue": "Withdrawal through a branch in 30 days, while consent is given in the app.",
+     "why": "Withdrawal must be comparable in ease to giving consent.",
+     "fix": "In-app withdrawal with prompt downstream effect.",
+     "cite": [
+      "s6.4"
+     ]
+    },
+    {
+     "seg": "s3",
+     "sev": "Minor",
+     "issue": "Relies on the privacy policy for detail.",
+     "why": "A link is acceptable, but the notice itself must stand alone; check the other Rule 3 elements are all in the notice.",
+     "fix": "Ensure the notice is complete without the policy.",
+     "cite": [
+      "r3"
+     ]
+    }
+   ],
+   "decoys": [
+    {
+     "seg": "s1",
+     "why": "Good: itemised data as Rule 3(b)(i) requires.",
+     "cite": [
+      "r3"
+     ]
+    },
+    {
+     "seg": "s4",
+     "why": "Correct and easy withdrawal route in the notice; the problem is s11.",
+     "cite": [
+      "s6.4"
+     ]
+    },
+    {
+     "seg": "s6",
+     "why": "Correct: s. 5(3).",
+     "cite": [
+      "s5.3"
+     ]
+    },
+    {
+     "seg": "s12",
+     "why": "Good record design for s. 6(10).",
+     "cite": [
+      "s6.10"
+     ]
+    }
+   ],
+   "modelComment": "**The notice is close. The consent screen is not valid.**\n- **Bundling:** \"Continue = all\" and the pre-ticked marketing box fail s. 6(1). Make each optional purpose a separate, unticked choice.\n- **Contacts:** remove; not necessary for credit.\n- **Withdrawal:** if consent is given in the app, withdrawal must be in the app, not a branch in 30 days (s. 6(4)).\n- **Notice:** add the route to complain to the Board (Rule 3).\n- **Minor:** untick the core box or rely on s. 7(a) with clear wording; make the notice complete without the policy link."
+  }
+ ]
+}

@@ -1,0 +1,587 @@
+{
+ "deliverables": [
+  {
+   "id": "d-training",
+   "n": 17,
+   "short": "Training plan",
+   "title": "Training and awareness plan",
+   "phase": "Implement",
+   "lawBasis": "Not required by law; supports s. 8(4)",
+   "oneLine": "Plans who needs to know what about DPDP, how they will learn it, and how the client will prove it worked.",
+   "dependsOn": [
+    "d-governance",
+    "d-breach",
+    "d-rights"
+   ],
+   "feeds": [
+    "d-steerco"
+   ],
+   "what": {
+    "purpose": "Role-based training curriculum, delivery plan, awareness campaign and effectiveness measures.",
+    "reader": "CHRO, DPO, L&D team, business heads.",
+    "decision": "Approve audiences, content, schedule and budget."
+   },
+   "why": {
+    "notes": [
+     {
+      "tag": "Interpretation",
+      "text": "The Act does not require training. Staff behaviour drives most breaches and most consent and rights failures, and trained staff are part of the organisational measures in s. 8(4).",
+      "cite": [
+       "s8.4"
+      ]
+     },
+     {
+      "tag": "Practice",
+      "text": "Generic annual e-learning changes little. Role-based training on the client's own procedures, with tests and drills, does."
+     }
+    ]
+   },
+   "how": [
+    {
+     "step": "Inputs",
+     "text": "Approved policies, playbook, rights workflow, notice designs, role catalogue.",
+     "who": "Consultant with L&D."
+    },
+    {
+     "step": "Audience analysis",
+     "text": "Map roles to what they must do: board, executives, customer service, marketing, IT, HR, procurement, branch staff, vendors.",
+     "who": "Manager."
+    },
+    {
+     "step": "Curriculum",
+     "text": "Modules per audience: core awareness for all; deep modules for high-impact roles.",
+     "who": "Specialist."
+    },
+    {
+     "step": "Content",
+     "text": "Scenario-based, using the client's own processes; local languages where needed.",
+     "who": "Consultants with L&D."
+    },
+    {
+     "step": "Internal review",
+     "text": "Legal accuracy and consistency with procedures.",
+     "who": "Partner, quality reviewer."
+    },
+    {
+     "step": "Pilot",
+     "text": "Run with a sample group; adjust.",
+     "who": "L&D."
+    },
+    {
+     "step": "Rollout",
+     "text": "Schedule before 13 May 2027 for high-impact roles.",
+     "who": "L&D, business heads."
+    },
+    {
+     "step": "Measure",
+     "text": "Completion, test scores, drill results, incident trends.",
+     "who": "DPO."
+    }
+   ],
+   "anatomy": [
+    {
+     "section": "Audience matrix",
+     "must": "Roles, risks, modules, frequency.",
+     "good": "Customer service gets rights handling and breach spotting.",
+     "weak": "One module for all."
+    },
+    {
+     "section": "Curriculum",
+     "must": "Learning outcomes per module, linked to procedures.",
+     "good": "\"Recognise a misdirected email as a breach and report within one hour.\"",
+     "weak": "\"Understand DPDP.\""
+    },
+    {
+     "section": "Delivery plan",
+     "must": "Formats, languages, dates, owners.",
+     "good": "High-impact roles trained before commencement.",
+     "weak": "\"Annual e-learning.\"",
+     "cite": [
+      "r1.4"
+     ]
+    },
+    {
+     "section": "Awareness campaign",
+     "must": "Ongoing reminders, phishing and breach drills.",
+     "good": "Quarterly campaigns.",
+     "weak": "None."
+    },
+    {
+     "section": "Effectiveness measures",
+     "must": "Completion, scores, drills, incidents, audit findings.",
+     "good": "Board dashboard.",
+     "weak": "Completion only."
+    }
+   ],
+   "defects": [
+    {
+     "defect": "Content teaches GDPR concepts",
+     "consequence": "Staff apply wrong rules (legitimate interests, risk thresholds).",
+     "cite": [
+      "s4.1",
+      "s8.6"
+     ]
+    },
+    {
+     "defect": "Training scheduled before procedures are final",
+     "consequence": "Staff trained on the wrong process."
+    },
+    {
+     "defect": "No role-based modules",
+     "consequence": "High-risk roles under-trained."
+    },
+    {
+     "defect": "Breach spotting missing for frontline staff",
+     "consequence": "Breaches not reported on time.",
+     "cite": [
+      "r7"
+     ]
+    },
+    {
+     "defect": "Children's and consent rules missing for marketing",
+     "consequence": "Unlawful campaigns.",
+     "cite": [
+      "s9.3",
+      "s6.1"
+     ]
+    },
+    {
+     "defect": "Completion as the only measure",
+     "consequence": "No evidence of effect."
+    },
+    {
+     "defect": "Vendors and contractors excluded",
+     "consequence": "Processor staff unaware of breach duties."
+    },
+    {
+     "defect": "Board not trained",
+     "consequence": "Oversight weak."
+    },
+    {
+     "defect": "No local-language content",
+     "consequence": "Branch staff disengaged."
+    }
+   ],
+   "review": {
+    "five": [
+     "Are high-impact roles trained before 13 May 2027?",
+     "Is content accurate for DPDP?",
+     "Are measures beyond completion?",
+     "Are vendors included?"
+    ],
+    "twenty": [
+     "Check two modules against procedures.",
+     "Check the audience matrix against the role catalogue.",
+     "Check scheduling against procedure approval.",
+     "Check the effectiveness dashboard."
+    ],
+    "full": [
+     "Completeness.",
+     "Consistency with policies.",
+     "Legal accuracy.",
+     "Assumptions.",
+     "Limits.",
+     "Tone."
+    ]
+   },
+   "teamQs": [
+    {
+     "q": "Which roles get deep modules?",
+     "good": "Customer service, marketing, IT, HR, procurement, incident team.",
+     "worry": "\"Everyone gets the same.\""
+    },
+    {
+     "q": "Is the content from a GDPR course?",
+     "good": "Written for DPDP and the client's procedures.",
+     "worry": "\"Adapted from our GDPR module.\""
+    },
+    {
+     "q": "When are procedures final?",
+     "good": "Before training dates.",
+     "worry": "\"We'll update later.\""
+    },
+    {
+     "q": "How do we measure effect?",
+     "good": "Tests, drills, incident reporting times.",
+     "worry": "\"Completion rates.\""
+    },
+    {
+     "q": "Are vendors trained?",
+     "good": "Through contract requirements and joint sessions.",
+     "worry": "\"Not our staff.\""
+    },
+    {
+     "q": "What does the board get?",
+     "good": "A briefing on exposure and oversight.",
+     "worry": "\"Nothing.\""
+    },
+    {
+     "q": "Which languages?",
+     "good": "Based on workforce analysis.",
+     "worry": "\"English.\""
+    },
+    {
+     "q": "Is breach spotting covered for branches?",
+     "good": "Yes, with everyday examples.",
+     "worry": "\"IT handles breaches.\""
+    }
+   ],
+   "clientQs": [
+    {
+     "q": "Is training mandatory under the Act?",
+     "a": "Not in terms, but it is one of the organisational measures s. 8(4) expects, and the best defence against everyday breaches.",
+     "cite": [
+      "s8.4"
+     ]
+    },
+    {
+     "q": "Can we reuse our GDPR training?",
+     "a": "Only after removing concepts that do not apply in India and adding children under 18, every-breach reporting and Rule 14 periods.",
+     "cite": [
+      "s4.1",
+      "s8.6",
+      "r14.3"
+     ]
+    },
+    {
+     "q": "Who must be trained first?",
+     "a": "Roles that handle breaches, consent, rights and vendor data, before 13 May 2027.",
+     "cite": [
+      "r1.4"
+     ]
+    },
+    {
+     "q": "How do we show the Board that training worked?",
+     "a": "Show test results, drill outcomes and faster breach reporting, not just completion."
+    },
+    {
+     "q": "How often?",
+     "a": "Core annually; role modules on procedure change; awareness quarterly."
+    }
+   ],
+   "signoff": [
+    {
+     "item": "Content legally accurate for DPDP.",
+     "stop": true
+    },
+    {
+     "item": "Role-based audiences and modules defined.",
+     "stop": true
+    },
+    {
+     "item": "High-impact roles trained before 13 May 2027."
+    },
+    {
+     "item": "Scheduled after procedures are final.",
+     "stop": true
+    },
+    {
+     "item": "Breach spotting for frontline staff."
+    },
+    {
+     "item": "Vendors and contractors covered."
+    },
+    {
+     "item": "Effectiveness measures beyond completion."
+    },
+    {
+     "item": "Board briefing included."
+    },
+    {
+     "item": "Language plan."
+    },
+    {
+     "item": "Owner and budget agreed."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "cb-tr-1",
+   "day": 11,
+   "part": "B",
+   "topic": "d-training",
+   "front": "Is DPDP training legally required?",
+   "back": "No; it supports s. 8(4) organisational measures.",
+   "cite": [
+    "s8.4"
+   ]
+  },
+  {
+   "id": "cb-tr-2",
+   "day": 11,
+   "part": "B",
+   "topic": "d-training",
+   "front": "Roles that need deep modules.",
+   "back": "Customer service, marketing, IT, HR, procurement, incident team.",
+   "tag": "Practice"
+  },
+  {
+   "id": "cb-tr-3",
+   "day": 11,
+   "part": "B",
+   "topic": "d-training",
+   "front": "Key frontline training outcome.",
+   "back": "Recognise everyday breaches (misdirected email, lost files) and report at once.",
+   "cite": [
+    "s2.u"
+   ]
+  },
+  {
+   "id": "cb-tr-4",
+   "day": 11,
+   "part": "B",
+   "topic": "d-training",
+   "front": "Why schedule training after procedures are final?",
+   "back": "Otherwise staff learn the wrong process and must be retrained.",
+   "tag": "Practice"
+  },
+  {
+   "id": "cb-tr-5",
+   "day": 11,
+   "part": "B",
+   "topic": "d-training",
+   "front": "Measures of training effectiveness.",
+   "back": "Test scores, drill results, breach reporting times, audit findings — not just completion.",
+   "tag": "Practice"
+  },
+  {
+   "id": "cb-tr-6",
+   "day": 11,
+   "part": "B",
+   "topic": "d-training",
+   "front": "GDPR concepts to strip from training.",
+   "back": "Legitimate interests; risk-based breach notice; children under 16; portability.",
+   "cite": [
+    "s4.1",
+    "s8.6",
+    "s2.f"
+   ]
+  },
+  {
+   "id": "cb-tr-7",
+   "day": 11,
+   "part": "B",
+   "topic": "d-training",
+   "front": "Five parts of a training plan.",
+   "back": "Audience matrix; curriculum; delivery plan; awareness campaign; effectiveness measures.",
+   "tag": "Practice"
+  },
+  {
+   "id": "cb-tr-8",
+   "day": 11,
+   "part": "B",
+   "topic": "d-training",
+   "front": "Marketing must learn which two DPDP rules?",
+   "back": "Specific, unbundled consent (s. 6(1)); no tracking or targeted ads to under-18s (s. 9(3)).",
+   "cite": [
+    "s6.1",
+    "s9.3"
+   ]
+  }
+ ],
+ "labs": [
+  {
+   "id": "lab-tr-1",
+   "deliverable": "d-training",
+   "title": "Training plan for an NBFC",
+   "minutes": 15,
+   "context": "**Fictional.** Draft training and awareness plan for Kosi Finance (fictional), February 2027. Breach playbook approval is scheduled for 20 March 2027.",
+   "doc": [
+    {
+     "h": "Audiences and modules",
+     "table": {
+      "head": [
+       "Audience",
+       "Module",
+       "Date"
+      ],
+      "rows": [
+       [
+        {
+         "id": "c1",
+         "t": "All staff"
+        },
+        {
+         "id": "s1",
+         "t": "DPDP essentials (30 minutes e-learning)"
+        },
+        {
+         "id": "c2",
+         "t": "April 2027"
+        }
+       ],
+       [
+        {
+         "id": "c3",
+         "t": "Customer service"
+        },
+        {
+         "id": "s2",
+         "t": "Rights requests and grievances; spotting and reporting breaches"
+        },
+        {
+         "id": "c4",
+         "t": "April 2027"
+        }
+       ],
+       [
+        {
+         "id": "c5",
+         "t": "Incident team"
+        },
+        {
+         "id": "s3",
+         "t": "Breach playbook"
+        },
+        {
+         "id": "s4",
+         "t": "1 March 2027"
+        }
+       ],
+       [
+        {
+         "id": "c6",
+         "t": "Marketing"
+        },
+        {
+         "id": "s5",
+         "t": "Consent and children's data"
+        },
+        {
+         "id": "c7",
+         "t": "April 2027"
+        }
+       ],
+       [
+        {
+         "id": "c8",
+         "t": "Board"
+        },
+        {
+         "id": "s6",
+         "t": "Not required"
+        },
+        "—"
+       ],
+       [
+        {
+         "id": "c9",
+         "t": "Collections agencies (vendors)"
+        },
+        {
+         "id": "s7",
+         "t": "Excluded: not our employees"
+        },
+        "—"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "Content notes",
+     "segs": [
+      {
+       "id": "s8",
+       "t": "The essentials module explains that personal data may be processed for legitimate interests where consent is impractical."
+      },
+      {
+       "id": "s9",
+       "t": "Breach module: staff report any suspected breach to the incident desk within one hour."
+      },
+      {
+       "id": "s10",
+       "t": "Modules are available in English, Hindi and Bengali."
+      }
+     ]
+    },
+    {
+     "h": "Measures",
+     "segs": [
+      {
+       "id": "s11",
+       "t": "Success measure: 95% completion by 30 April 2027."
+      }
+     ]
+    }
+   ],
+   "errors": [
+    {
+     "seg": "s4",
+     "sev": "Major",
+     "issue": "Incident team trained before the playbook is approved.",
+     "why": "Staff trained on a draft; retraining needed.",
+     "fix": "Schedule after 20 March 2027.",
+     "tag": "Practice"
+    },
+    {
+     "seg": "s6",
+     "sev": "Major",
+     "issue": "Board excluded.",
+     "why": "Board oversight is part of governance; directors need a briefing on exposure.",
+     "fix": "Add a board briefing.",
+     "tag": "Practice"
+    },
+    {
+     "seg": "s7",
+     "sev": "Major",
+     "issue": "Vendors excluded.",
+     "why": "Collections agents handle customer data; the NBFC is responsible for their processing.",
+     "fix": "Require training through contracts or joint sessions.",
+     "cite": [
+      "s8.1"
+     ]
+    },
+    {
+     "seg": "s8",
+     "sev": "Critical",
+     "issue": "Teaches legitimate interests as a ground.",
+     "why": "No such ground; staff will act unlawfully.",
+     "fix": "Replace with consent and certain legitimate uses under s. 7.",
+     "cite": [
+      "s4.1",
+      "s7"
+     ]
+    },
+    {
+     "seg": "s11",
+     "sev": "Minor",
+     "issue": "Completion is the only measure.",
+     "why": "No evidence that behaviour changed.",
+     "fix": "Add test scores, drills and breach reporting times.",
+     "tag": "Practice"
+    },
+    {
+     "seg": "s1",
+     "sev": "Minor",
+     "issue": "Essentials module scheduled for April 2027, leaving little time before commencement for any follow-up.",
+     "why": "Late rollout risks gaps on 13 May 2027.",
+     "fix": "Start in March and track completion weekly.",
+     "cite": [
+      "r1.4"
+     ]
+    }
+   ],
+   "decoys": [
+    {
+     "seg": "s2",
+     "why": "Good role-based content."
+    },
+    {
+     "seg": "s5",
+     "why": "Right content for marketing."
+    },
+    {
+     "seg": "s9",
+     "why": "Good, specific internal reporting rule."
+    },
+    {
+     "seg": "s10",
+     "why": "Sensible language plan."
+    }
+   ],
+   "modelComment": "**One content error would teach unlawful practice, and three audiences are mis-scheduled or excluded.**\n- **Essentials module:** delete legitimate interests; teach consent and s. 7 uses.\n- **Incident team:** train after the playbook is approved on 20 March.\n- **Board and vendors:** add a board briefing; require collections agents to be trained.\n- **Measures:** add tests, drills and breach reporting times.\n- **Timing:** start essentials earlier."
+  }
+ ]
+}

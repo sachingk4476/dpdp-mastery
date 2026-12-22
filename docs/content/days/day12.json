@@ -1,0 +1,19 @@
+{
+ "day": 12, "date": "2027-01-03", "theme": "Steering, consistency and final test", "status": "ready", "part": "B",
+ "summary": "Pull Part B together. Study the remediation roadmap and the steering committee pack, board pack and closure report. Find contradictions between linked deliverables. Then sit the final review test: two new fictional drafts to mark up, and 20 questions. Overall pass mark 80%. After today, the Today screen switches to a 15-minute daily revision mode.",
+ "core": ["d12-rev", "d12-rm", "d12-sg", "d12-cx", "d12-fx1", "d12-fx2", "d12-final"],
+ "deeper": ["d12-lab1", "d12-lab2", "d12-cx2", "d12-bo"],
+ "blocks": [
+  {"id": "d12-rev", "type": "revision", "title": "Law revision: your weakest topics", "minutes": 10, "limit": 6},
+  {"id": "d12-rm", "type": "deliverable", "title": "Remediation roadmap: purpose, anatomy, defects", "minutes": 10, "ref": "d-roadmap", "sections": ["what", "anatomy", "defects"]},
+  {"id": "d12-sg", "type": "deliverable", "title": "Steering pack, board pack and closure report", "minutes": 10, "ref": "d-steerco", "sections": ["what", "anatomy", "defects"]},
+  {"id": "d12-cx", "type": "consistency", "title": "Consistency drill: breach playbook vs contract vs policy", "minutes": 10, "ref": "cx-3"},
+  {"id": "d12-fx1", "type": "lab", "title": "Final test, part 1: gap report draft", "minutes": 15, "ref": "lab-fx-1"},
+  {"id": "d12-fx2", "type": "lab", "title": "Final test, part 1: application assessment draft", "minutes": 15, "ref": "lab-fx-2"},
+  {"id": "d12-final", "type": "test", "title": "Final test, part 2: 20 questions", "minutes": 20, "ref": "final"},
+  {"id": "d12-lab1", "type": "lab", "title": "Review lab: roadmap for a payments company", "minutes": 15, "ref": "lab-rm-1"},
+  {"id": "d12-lab2", "type": "lab", "title": "Review lab: steering committee pack for a bank", "minutes": 15, "ref": "lab-sg-1"},
+  {"id": "d12-cx2", "type": "consistency", "title": "Consistency drill: inventory vs retention vs notice", "minutes": 15, "ref": "cx-2"},
+  {"id": "d12-bo", "type": "buildorder", "title": "Build order: developing a gap report", "minutes": 15, "ref": "bo-3"}
+ ]
+}

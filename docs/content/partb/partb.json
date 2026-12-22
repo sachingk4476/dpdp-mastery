@@ -1,0 +1,2845 @@
+{
+ "cards": [
+  {
+   "id": "cb-mt-1",
+   "day": 8,
+   "part": "B",
+   "topic": "b-method",
+   "front": "Six phases of a DPDP programme.",
+   "back": "Mobilise; Discover; Assess; Design; Implement; Steady state.",
+   "tag": "Practice"
+  },
+  {
+   "id": "cb-mt-2",
+   "day": 8,
+   "part": "B",
+   "topic": "b-method",
+   "front": "Partner review: the three passes.",
+   "back": "5 minutes: is the message right, supported and usable? 20 minutes: trace top findings to evidence, clause, rating, recommendation, owner, date. Full: completeness, consistency, legal accuracy, assumptions, limits, tone.",
+   "tag": "Practice"
+  },
+  {
+   "id": "cb-mt-3",
+   "day": 8,
+   "part": "B",
+   "topic": "b-method",
+   "front": "Typical deliverable chain.",
+   "back": "Charter → applicability → inventory → flows → application assessment → gap report → risk register → roadmap → design and operating deliverables → steering and closure.",
+   "tag": "Practice"
+  },
+  {
+   "id": "cb-mt-4",
+   "day": 8,
+   "part": "B",
+   "topic": "b-method",
+   "front": "Which deliverables does the law itself require?",
+   "back": "None by name. The law requires outcomes (notices, consent, safeguards, breach notice, erasure, grievance). For SDFs: DPIA and audit (Rule 13).",
+   "cite": [
+    "r13.1"
+   ]
+  },
+  {
+   "id": "cb-mt-5",
+   "day": 8,
+   "part": "B",
+   "topic": "b-method",
+   "front": "Who does what on a DPDP project?",
+   "back": "Partner: scope, CXO conversations, review, sign-off. Manager: plan, drafting, calibration. Consultants: fieldwork, evidence, first drafts. Client: owners, evidence, decisions.",
+   "tag": "Practice"
+  },
+  {
+   "id": "cb-mt-6",
+   "day": 8,
+   "part": "B",
+   "topic": "b-method",
+   "front": "The STOP rule in sign-off checklists.",
+   "back": "Failures that must be fixed before a document goes out: wrong law, unsupported Critical findings, missing scope, no owner for critical items.",
+   "tag": "Practice"
+  },
+  {
+   "id": "cb-mt-7",
+   "day": 8,
+   "part": "B",
+   "topic": "b-method",
+   "front": "What should a client confirm: facts or ratings?",
+   "back": "Facts. Ratings are the firm's judgement, discussed but not negotiated away; disagreements are recorded.",
+   "tag": "Practice"
+  },
+  {
+   "id": "cb-mt-8",
+   "day": 8,
+   "part": "B",
+   "topic": "b-method",
+   "front": "The most common cross-deliverable failure.",
+   "back": "Contradictions: the roadmap does not match the gap report, or the playbook contradicts processor contracts.",
+   "tag": "Practice"
+  }
+ ],
+ "consistency": [
+  {
+   "id": "cx-1",
+   "title": "Gap report vs roadmap",
+   "minutes": 12,
+   "context": "**Fictional.** Extracts from Rewa Bank's (fictional) approved gap report and its draft roadmap, March 2027. Tap every passage involved in a contradiction.",
+   "docs": [
+    {
+     "title": "Gap report extract",
+     "doc": [
+      {
+       "segs": [
+        {
+         "id": "a1",
+         "t": "G1 (Critical): marketing relies on bundled consent. Owner: CMO."
+        },
+        {
+         "id": "a2",
+         "t": "G2 (Critical): breach procedure notifies only high-risk breaches. Owner: CRO."
+        },
+        {
+         "id": "a3",
+         "t": "G3 (High): 22 tier 1 vendor contracts lack security and breach-notice terms."
+        },
+        {
+         "id": "a4",
+         "t": "G4 (High): logs kept for 90 days against a one-year requirement."
+        },
+        {
+         "id": "a5",
+         "t": "G5 (Medium): training content not role-based."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Roadmap extract",
+     "doc": [
+      {
+       "segs": [
+        {
+         "id": "b1",
+         "t": "I1 Consent redesign (G1): go-live 30 April 2027. Owner: Head of Digital."
+        },
+        {
+         "id": "b2",
+         "t": "I2 Breach playbook (G2): rated Medium priority; go-live 30 June 2027."
+        },
+        {
+         "id": "b3",
+         "t": "I3 Vendor remediation (G3): 12 tier 1 contracts by 30 April 2027."
+        },
+        {
+         "id": "b4",
+         "t": "I4 Log retention (G4): extend to 180 days by 31 March 2027."
+        },
+        {
+         "id": "b5",
+         "t": "I5 Training (G5): role-based modules from April 2027."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "conflicts": [
+    {
+     "segs": [
+      "a1",
+      "b1"
+     ],
+     "issue": "Owner differs: the gap report names the CMO; the roadmap names the Head of Digital.",
+     "fix": "Agree one accountable owner, with the other as a delivery lead.",
+     "tag": "Practice"
+    },
+    {
+     "segs": [
+      "a2",
+      "b2"
+     ],
+     "issue": "A Critical gap is treated as Medium priority and closes after 13 May 2027.",
+     "fix": "Make it a top priority before commencement; add interim instructions to notify every breach.",
+     "cite": [
+      "s8.6",
+      "r1.4"
+     ]
+    },
+    {
+     "segs": [
+      "a3",
+      "b3"
+     ],
+     "issue": "Roadmap covers 12 of 22 contracts.",
+     "fix": "Cover all 22, or add side letters and interim measures for the rest.",
+     "cite": [
+      "r6.1.f"
+     ]
+    },
+    {
+     "segs": [
+      "a4",
+      "b4"
+     ],
+     "issue": "Roadmap fixes logs to 180 days, but the gap is against one year.",
+     "fix": "Extend to at least one year.",
+     "cite": [
+      "r6.1.e"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cx-2",
+   "title": "Inventory vs retention schedule vs notice",
+   "minutes": 12,
+   "context": "**Fictional.** Extracts from Shipra Insurance's (fictional) data inventory, retention schedule and customer notice. Tap every passage involved in a contradiction.",
+   "docs": [
+    {
+     "title": "Inventory and retention",
+     "doc": [
+      {
+       "segs": [
+        {
+         "id": "a1",
+         "t": "Inventory: claims data is kept for 10 years after settlement (insurance law, Legal confirmed)."
+        },
+        {
+         "id": "a2",
+         "t": "Inventory: marketing uses customer phone numbers on the basis of consent."
+        },
+        {
+         "id": "a3",
+         "t": "Retention schedule: claims data erased 3 years after settlement."
+        },
+        {
+         "id": "a4",
+         "t": "Retention schedule: marketing data kept indefinitely for analytics."
+        },
+        {
+         "id": "a5",
+         "t": "Inventory: policy data is shared with a reinsurer (Fiduciary) and a TPA (Processor)."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Customer notice",
+     "doc": [
+      {
+       "segs": [
+        {
+         "id": "b1",
+         "t": "We use your data to issue and service your policy and settle claims."
+        },
+        {
+         "id": "b2",
+         "t": "We do not share your data with any other organisation."
+        },
+        {
+         "id": "b3",
+         "t": "We will not use your phone number for marketing unless you opt in."
+        },
+        {
+         "id": "b4",
+         "t": "We keep your data only for as long as required by law."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "conflicts": [
+    {
+     "segs": [
+      "a1",
+      "a3"
+     ],
+     "issue": "Claims retention: 10 years (law) in the inventory, 3 years in the schedule.",
+     "fix": "Use the legally required period, confirmed by Legal.",
+     "cite": [
+      "s8.7"
+     ]
+    },
+    {
+     "segs": [
+      "a4",
+      "b4",
+      "a2"
+     ],
+     "issue": "Marketing data kept indefinitely contradicts the notice and the consent basis.",
+     "fix": "Retain only while consent stands, then erase after the minimum period.",
+     "cite": [
+      "s8.7",
+      "r8.3"
+     ]
+    },
+    {
+     "segs": [
+      "a5",
+      "b2"
+     ],
+     "issue": "Notice says no sharing, but data goes to a reinsurer and TPA.",
+     "fix": "Correct the notice; access replies must list recipients.",
+     "cite": [
+      "r3",
+      "s11.1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cx-3",
+   "title": "Breach playbook vs processor contract vs policy",
+   "minutes": 12,
+   "context": "**Fictional.** Extracts from Barak Finance's (fictional) breach playbook, its standard processor clause and its privacy policy. Tap every passage involved in a contradiction.",
+   "docs": [
+    {
+     "title": "Breach playbook",
+     "doc": [
+      {
+       "segs": [
+        {
+         "id": "a1",
+         "t": "The DPO intimates the Board without delay and files the detailed report within 72 hours of becoming aware."
+        },
+        {
+         "id": "a2",
+         "t": "Each affected customer is notified without delay through their registered contact."
+        },
+        {
+         "id": "a3",
+         "t": "Processors must report breaches to the incident desk within 4 hours of discovery."
+        },
+        {
+         "id": "a4",
+         "t": "All personal data breaches are in scope, including misdirected emails."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "title": "Processor clause and policy",
+     "doc": [
+      {
+       "segs": [
+        {
+         "id": "b1",
+         "t": "Processor clause: the Vendor shall notify the Company of a confirmed breach within 7 days."
+        },
+        {
+         "id": "b2",
+         "t": "Policy: only breaches likely to cause harm are notified to customers."
+        },
+        {
+         "id": "b3",
+         "t": "Policy: the DPO is the single point of contact for the Data Protection Board."
+        },
+        {
+         "id": "b4",
+         "t": "Policy: breaches are reported to the Board within 72 hours."
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "conflicts": [
+    {
+     "segs": [
+      "a3",
+      "b1"
+     ],
+     "issue": "Playbook expects 4 hours from discovery; the contract allows 7 days from confirmation.",
+     "fix": "Align the contract to the playbook.",
+     "cite": [
+      "r7",
+      "r6.1.f"
+     ]
+    },
+    {
+     "segs": [
+      "a2",
+      "b2"
+     ],
+     "issue": "Policy adds a harm threshold for customers that the playbook (correctly) does not.",
+     "fix": "Remove the threshold from the policy.",
+     "cite": [
+      "s8.6",
+      "r7.1"
+     ]
+    },
+    {
+     "segs": [
+      "a1",
+      "b4"
+     ],
+     "issue": "Policy implies 72 hours for the first Board report; the playbook (correctly) says without delay plus a 72-hour detailed report.",
+     "fix": "Align the policy wording to Rule 7(2).",
+     "cite": [
+      "r7.2"
+     ]
+    }
+   ]
+  }
+ ],
+ "buildorder": [
+  {
+   "id": "bo-1",
+   "title": "Order the deliverables on a DPDP programme",
+   "minutes": 10,
+   "context": "Put these deliverables in the order a team would normally complete them. Some run in parallel in practice; choose the order in which each can first be finalised.",
+   "steps": [
+    {
+     "id": "t1",
+     "t": "Project charter and plan",
+     "skip": "No agreed scope or owners; fieldwork drifts and fees are disputed."
+    },
+    {
+     "id": "t2",
+     "t": "Applicability and role assessment",
+     "skip": "Roles and scope are guessed; notices and contracts built on the wrong role."
+    },
+    {
+     "id": "t3",
+     "t": "Personal data inventory",
+     "skip": "No factual baseline; notices cannot be itemised and access requests cannot be answered."
+    },
+    {
+     "id": "t4",
+     "t": "Data flow maps",
+     "skip": "Hidden flows and processors missed; contracts and security incomplete."
+    },
+    {
+     "id": "t5",
+     "t": "Application assessments",
+     "skip": "Gaps rest on policies, not systems; technical gaps go unseen."
+    },
+    {
+     "id": "t6",
+     "t": "Gap report",
+     "skip": "No agreed list of what to fix; roadmap has no basis."
+    },
+    {
+     "id": "t7",
+     "t": "Remediation roadmap",
+     "skip": "Gaps unfunded and unsequenced; Critical items miss 13 May 2027."
+    },
+    {
+     "id": "t8",
+     "t": "Design deliverables (notices, contracts, retention, playbook, rights)",
+     "skip": "Built without priorities; rework when the roadmap changes."
+    },
+    {
+     "id": "t9",
+     "t": "Closure report",
+     "skip": "No record of position and open items; controls decay without an owner."
+    }
+   ],
+   "note": "In practice, the steering packs and the risk register run throughout. Training follows final procedures."
+  },
+  {
+   "id": "bo-2",
+   "title": "Order the breach response steps",
+   "minutes": 10,
+   "context": "Put the steps of a DPDP breach response in order, from detection.",
+   "steps": [
+    {
+     "id": "t1",
+     "t": "Detect and log the event; start the clock",
+     "skip": "Timing cannot be evidenced; awareness disputes."
+    },
+    {
+     "id": "t2",
+     "t": "Contain the breach and preserve evidence",
+     "skip": "Harm grows; root cause cannot be proved."
+    },
+    {
+     "id": "t3",
+     "t": "Intimate the Board without delay with the initial description",
+     "skip": "Breach of Rule 7(2)(a)."
+    },
+    {
+     "id": "t4",
+     "t": "Notify each affected person without delay with Rule 7(1) contents",
+     "skip": "Breach of Rule 7(1); people cannot protect themselves."
+    },
+    {
+     "id": "t5",
+     "t": "File the detailed report within 72 hours, or request more time in writing",
+     "skip": "Breach of Rule 7(2)(b)."
+    },
+    {
+     "id": "t6",
+     "t": "Remediate the root cause and record lessons",
+     "skip": "Repeat breaches; weaker mitigation under s. 33(2)."
+    }
+   ],
+   "note": "CERT-In reporting within six hours runs in parallel with steps 2 and 3. Steps 3 and 4 can run at the same time; neither waits for the other."
+  },
+  {
+   "id": "bo-3",
+   "title": "Order the steps to develop a gap report",
+   "minutes": 10,
+   "context": "Put the steps for developing a gap report in order.",
+   "steps": [
+    {
+     "id": "t1",
+     "t": "Build the requirements catalogue from the Act and Rules",
+     "skip": "Findings measured against the wrong or incomplete requirements."
+    },
+    {
+     "id": "t2",
+     "t": "Interview control owners",
+     "skip": "Current state unknown; evidence requests unfocused."
+    },
+    {
+     "id": "t3",
+     "t": "Collect evidence and test key controls",
+     "skip": "Findings rest on opinions; ratings disputed."
+    },
+    {
+     "id": "t4",
+     "t": "Rate gaps and identify root causes; merge duplicates",
+     "skip": "Inflated counts; remediation fixes symptoms."
+    },
+    {
+     "id": "t5",
+     "t": "Draft findings and executive summary",
+     "skip": "No usable output for decisions."
+    },
+    {
+     "id": "t6",
+     "t": "Partner and quality review",
+     "skip": "Legal errors and unsupported ratings reach the client."
+    },
+    {
+     "id": "t7",
+     "t": "Factual validation with control owners",
+     "skip": "Factual errors undermine the report; disputes later."
+    },
+    {
+     "id": "t8",
+     "t": "Steering committee acceptance and roadmap link",
+     "skip": "No mandate to fix; gaps sit on a shelf."
+    }
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "b8-01",
+   "set": "q-d8",
+   "day": 8,
+   "part": "B",
+   "topic": "b-method",
+   "applied": true,
+   "q": "Your team wants to start the roadmap before application assessments finish, to save time. What is the main risk?",
+   "options": [
+    {
+     "t": "The roadmap will not follow from the real gaps and will need rework.",
+     "why": "Correct: the roadmap must trace to gaps."
+    },
+    {
+     "t": "The roadmap will breach a DPDP rule on project sequencing.",
+     "why": "No such rule exists."
+    },
+    {
+     "t": "The Board must approve roadmaps before assessments.",
+     "why": "No such requirement."
+    },
+    {
+     "t": "Application owners will refuse to give evidence afterwards.",
+     "why": "Possible, but not the main risk."
+    }
+   ],
+   "answer": 0,
+   "tag": "Practice"
+  },
+  {
+   "id": "b8-02",
+   "set": "q-d8",
+   "day": 8,
+   "part": "B",
+   "topic": "d-charter",
+   "applied": true,
+   "q": "A draft charter scopes \"customer personal data\" only. What do you ask for?",
+   "options": [
+    {
+     "t": "Add a statement that the Act covers only customers.",
+     "why": "Wrong: it covers all digital personal data."
+    },
+    {
+     "t": "Remove the scope section to keep the charter short.",
+     "why": "Scope is essential."
+    },
+    {
+     "t": "Add staff, vendors and other individuals, or exclude them explicitly.",
+     "why": "Correct."
+    },
+    {
+     "t": "Nothing: staff data falls under employment law instead.",
+     "why": "Employment law does not displace the Act."
+    }
+   ],
+   "answer": 2,
+   "cite": [
+    "s2.t",
+    "s3"
+   ]
+  },
+  {
+   "id": "b8-03",
+   "set": "q-d8",
+   "day": 8,
+   "part": "B",
+   "topic": "d-charter",
+   "applied": false,
+   "q": "Which statement about the project charter is correct?",
+   "options": [
+    {
+     "t": "It is required by s. 8(4) as a named document.",
+     "why": "No document is named in s. 8(4)."
+    },
+    {
+     "t": "It must be filed with the Data Protection Board.",
+     "why": "No filing exists."
+    },
+    {
+     "t": "It is required only for Significant Data Fiduciaries.",
+     "why": "Not required for anyone."
+    },
+    {
+     "t": "It is not required by law, but plans the measures s. 8(4) expects.",
+     "why": "Correct."
+    }
+   ],
+   "answer": 3,
+   "cite": [
+    "s8.4"
+   ]
+  },
+  {
+   "id": "b8-04",
+   "set": "q-d8",
+   "day": 8,
+   "part": "B",
+   "topic": "d-applicability",
+   "applied": true,
+   "q": "A vendor's contract calls it a processor, but it uses the client's data to build its own products. How should the applicability assessment record it?",
+   "options": [
+    {
+     "t": "As a Processor, because the contract governs the role.",
+     "why": "Role follows facts."
+    },
+    {
+     "t": "As a Fiduciary for its own purposes, and a Processor where it follows instructions.",
+     "why": "Correct: s. 2(i), 2(k)."
+    },
+    {
+     "t": "As outside the Act, because it is a business.",
+     "why": "Wrong."
+    },
+    {
+     "t": "As a Consent Manager, because it handles consent data.",
+     "why": "Consent Managers must be registered."
+    }
+   ],
+   "answer": 1,
+   "cite": [
+    "s2.i",
+    "s2.k"
+   ]
+  },
+  {
+   "id": "b8-05",
+   "set": "q-d8",
+   "day": 8,
+   "part": "B",
+   "topic": "d-applicability",
+   "applied": true,
+   "q": "A group's Dubai entity runs an app for customers in India. The draft marks it out of scope because data stays in Dubai. Your view?",
+   "options": [
+    {
+     "t": "Correct: the Act applies only to data stored in India.",
+     "why": "Wrong."
+    },
+    {
+     "t": "Correct, unless the entity has staff in India.",
+     "why": "Not the test."
+    },
+    {
+     "t": "Wrong: the Board must first approve offshore processing.",
+     "why": "No approval exists."
+    },
+    {
+     "t": "Wrong: s. 3(b) covers processing abroad for offering services in India.",
+     "why": "Correct."
+    }
+   ],
+   "answer": 3,
+   "cite": [
+    "s3"
+   ]
+  },
+  {
+   "id": "b8-06",
+   "set": "q-d8",
+   "day": 8,
+   "part": "B",
+   "topic": "b-method",
+   "applied": false,
+   "q": "In the 20-minute Partner review, what do you trace?",
+   "options": [
+    {
+     "t": "Top findings to evidence, clause, rating, recommendation, owner and date.",
+     "why": "Correct."
+    },
+    {
+     "t": "Every sentence for grammar and style.",
+     "why": "That is not the 20-minute pass."
+    },
+    {
+     "t": "The engagement fee against the hours spent.",
+     "why": "Not part of document review."
+    },
+    {
+     "t": "The client's organisation chart against the RACI.",
+     "why": "Part of a full review at most."
+    }
+   ],
+   "answer": 0,
+   "tag": "Practice"
+  },
+  {
+   "id": "b8-07",
+   "set": "q-d8",
+   "day": 8,
+   "part": "B",
+   "topic": "d-applicability",
+   "applied": true,
+   "q": "The draft says the client is an SDF because it has over a crore users. What is wrong?",
+   "options": [
+    {
+     "t": "Nothing: one crore users is the statutory threshold.",
+     "why": "No threshold exists."
+    },
+    {
+     "t": "The threshold is five crore users, not one.",
+     "why": "No threshold exists."
+    },
+    {
+     "t": "SDF status arises only by Central Government notification.",
+     "why": "Correct: s. 10(1)."
+    },
+    {
+     "t": "Only foreign companies can be SDFs.",
+     "why": "Wrong."
+    }
+   ],
+   "answer": 2,
+   "cite": [
+    "s10.1"
+   ]
+  },
+  {
+   "id": "b8-08",
+   "set": "q-d8",
+   "day": 8,
+   "part": "B",
+   "topic": "d-charter",
+   "applied": true,
+   "q": "The plan ends implementation on 13 May 2027. What do you change?",
+   "options": [
+    {
+     "t": "Nothing: 13 May 2027 is the commencement date itself.",
+     "why": "No buffer for slippage."
+    },
+    {
+     "t": "Bring completion forward, with testing and buffer before 12 May 2027.",
+     "why": "Correct."
+    },
+    {
+     "t": "Move the end date to November 2027 to allow more time.",
+     "why": "Leaves the client non-compliant for months."
+    },
+    {
+     "t": "Ask the Board for a formal extension of the deadline.",
+     "why": "No such process."
+    }
+   ],
+   "answer": 1,
+   "cite": [
+    "r1.4"
+   ]
+  },
+  {
+   "id": "b8-09",
+   "set": "q-d8",
+   "day": 8,
+   "part": "B",
+   "topic": "d-applicability",
+   "applied": false,
+   "q": "Under s. 17(1) exemptions, which duties still apply?",
+   "options": [
+    {
+     "t": "None: the processing is wholly outside the Act.",
+     "why": "That is s. 17(2)."
+    },
+    {
+     "t": "Only the duty to give notice under s. 5.",
+     "why": "s. 5 is disapplied."
+    },
+    {
+     "t": "Only Data Principal rights under Chapter III.",
+     "why": "Chapter III is disapplied."
+    },
+    {
+     "t": "s. 8(1) responsibility and s. 8(5) security safeguards.",
+     "why": "Correct."
+    }
+   ],
+   "answer": 3,
+   "cite": [
+    "s17.1"
+   ]
+  },
+  {
+   "id": "b8-10",
+   "set": "q-d8",
+   "day": 8,
+   "part": "B",
+   "topic": "b-method",
+   "applied": true,
+   "q": "An application owner disputes your High rating but agrees with the facts. What do you do?",
+   "options": [
+    {
+     "t": "Lower the rating to protect the client relationship.",
+     "why": "Ratings are the firm's judgement."
+    },
+    {
+     "t": "Keep the rating if it follows the scale, and record the disagreement.",
+     "why": "Correct."
+    },
+    {
+     "t": "Delete the finding so that the report is not disputed.",
+     "why": "Hides risk."
+    },
+    {
+     "t": "Escalate the disagreement to the Data Protection Board.",
+     "why": "Not appropriate."
+    }
+   ],
+   "answer": 1,
+   "tag": "Practice"
+  },
+  {
+   "id": "b9-01",
+   "set": "q-d9",
+   "day": 9,
+   "part": "B",
+   "topic": "d-gap",
+   "applied": true,
+   "q": "A gap report lists the requirement \"notify the Board within 72 hours of high-risk breaches\". What is the problem?",
+   "options": [
+    {
+     "t": "The 72 hours should be 48 hours for regulated entities.",
+     "why": "Wrong figure and wrong concept."
+    },
+    {
+     "t": "Only the Board needs notice; individuals need not be told.",
+     "why": "Both must be told."
+    },
+    {
+     "t": "There is no risk threshold; every breach goes to the Board and each person.",
+     "why": "Correct."
+    },
+    {
+     "t": "Breach notice of this kind is required only for SDFs.",
+     "why": "Applies to all."
+    }
+   ],
+   "answer": 2,
+   "cite": [
+    "s8.6",
+    "r7"
+   ]
+  },
+  {
+   "id": "b9-02",
+   "set": "q-d9",
+   "day": 9,
+   "part": "B",
+   "topic": "d-gap",
+   "applied": true,
+   "q": "Three workstreams each report \"logs kept 90 days\" for different systems. What do you ask?",
+   "options": [
+    {
+     "t": "Merge into one finding by root cause, with systems as instances.",
+     "why": "Correct."
+    },
+    {
+     "t": "Keep three findings to show thoroughness.",
+     "why": "Inflates counts."
+    },
+    {
+     "t": "Delete them; logs are a CERT-In matter only.",
+     "why": "Rule 6(1)(e) applies."
+    },
+    {
+     "t": "Rate each Low because they are duplicates.",
+     "why": "Duplication does not lower risk."
+    }
+   ],
+   "answer": 0,
+   "cite": [
+    "r6.1.e"
+   ]
+  },
+  {
+   "id": "b9-03",
+   "set": "q-d9",
+   "day": 9,
+   "part": "B",
+   "topic": "d-gap",
+   "applied": false,
+   "q": "Which is a root cause rather than a symptom?",
+   "options": [
+    {
+     "t": "Consent is not captured properly in the app.",
+     "why": "Symptom."
+    },
+    {
+     "t": "Withdrawal does not reach the marketing platform.",
+     "why": "Symptom."
+    },
+    {
+     "t": "Consent screens have pre-ticked boxes.",
+     "why": "Symptom."
+    },
+    {
+     "t": "No central consent record shared by all channels.",
+     "why": "Correct: explains several symptoms."
+    }
+   ],
+   "answer": 3,
+   "tag": "Practice"
+  },
+  {
+   "id": "b9-04",
+   "set": "q-d9",
+   "day": 9,
+   "part": "B",
+   "topic": "d-gap",
+   "applied": true,
+   "q": "A Critical finding rests on one interview. What do you require before release?",
+   "options": [
+    {
+     "t": "Nothing: interviews are valid evidence.",
+     "why": "Not enough for Critical."
+    },
+    {
+     "t": "Dated evidence or a test, or a lower confidence label.",
+     "why": "Correct."
+    },
+    {
+     "t": "The client's written agreement to the rating.",
+     "why": "Clients confirm facts, not ratings."
+    },
+    {
+     "t": "A legal opinion from external counsel.",
+     "why": "Not necessary for evidence."
+    }
+   ],
+   "answer": 1,
+   "tag": "Practice"
+  },
+  {
+   "id": "b9-05",
+   "set": "q-d9",
+   "day": 9,
+   "part": "B",
+   "topic": "d-gap",
+   "applied": true,
+   "q": "How do you test whether the roadmap follows from the gap report?",
+   "options": [
+    {
+     "t": "Check the roadmap has more initiatives than gaps.",
+     "why": "Not a valid test."
+    },
+    {
+     "t": "Check the roadmap's total budget is approved.",
+     "why": "Does not test traceability."
+    },
+    {
+     "t": "Map gaps to initiatives both ways; look for orphans and late Critical items.",
+     "why": "Correct."
+    },
+    {
+     "t": "Check that the roadmap uses the same template.",
+     "why": "Not relevant."
+    }
+   ],
+   "answer": 2,
+   "cite": [
+    "r1.4"
+   ]
+  },
+  {
+   "id": "b9-06",
+   "set": "q-d9",
+   "day": 9,
+   "part": "B",
+   "topic": "d-risk",
+   "applied": true,
+   "q": "A risk register lowers a residual rating from 20 to 6 on a control the gap report calls defective. What do you do?",
+   "options": [
+    {
+     "t": "Set residual equal to inherent until the control is fixed.",
+     "why": "Correct."
+    },
+    {
+     "t": "Accept it, as the roadmap will fix the control.",
+     "why": "Future fixes do not reduce today's risk."
+    },
+    {
+     "t": "Average the two to 13.",
+     "why": "No basis."
+    },
+    {
+     "t": "Remove the risk because it is covered in the gap report.",
+     "why": "Hides it from the risk committee."
+    }
+   ],
+   "answer": 0,
+   "tag": "Practice"
+  },
+  {
+   "id": "b9-07",
+   "set": "q-d9",
+   "day": 9,
+   "part": "B",
+   "topic": "d-risk",
+   "applied": true,
+   "q": "The CMO wants to accept the risk of marketing without valid consent. Your advice?",
+   "options": [
+    {
+     "t": "Acceptable if the CMO signs a formal risk acceptance form.",
+     "why": "Not for a clear breach of law."
+    },
+    {
+     "t": "Acceptable if the acceptance is reviewed every year.",
+     "why": "Same problem."
+    },
+    {
+     "t": "Acceptable for existing customers but not for new ones.",
+     "why": "Still unlawful."
+    },
+    {
+     "t": "Not acceptable: it is a clear breach; treat it with interim controls.",
+     "why": "Correct."
+    }
+   ],
+   "answer": 3,
+   "cite": [
+    "s6.1"
+   ]
+  },
+  {
+   "id": "b9-08",
+   "set": "q-d9",
+   "day": 9,
+   "part": "B",
+   "topic": "d-gap",
+   "applied": false,
+   "q": "Which statement belongs in a gap report requirement catalogue?",
+   "options": [
+    {
+     "t": "Every Fiduciary must appoint a DPO.",
+     "why": "Only SDFs."
+    },
+    {
+     "t": "The grievance response period must be published and not exceed 90 days.",
+     "why": "Correct: Rule 14(3)."
+    },
+    {
+     "t": "Rights requests must be answered within 30 days.",
+     "why": "No such deadline."
+    },
+    {
+     "t": "Transfers abroad need each person's consent.",
+     "why": "Wrong."
+    }
+   ],
+   "answer": 1,
+   "cite": [
+    "r14.3"
+   ]
+  },
+  {
+   "id": "b9-09",
+   "set": "q-d9",
+   "day": 9,
+   "part": "B",
+   "topic": "d-risk",
+   "applied": false,
+   "q": "How should penalty exposure be described in a risk register?",
+   "options": [
+    {
+     "t": "As the fine the client will pay if the risk occurs.",
+     "why": "Overstates."
+    },
+    {
+     "t": "As a percentage of global turnover.",
+     "why": "That is GDPR."
+    },
+    {
+     "t": "As the maximum per instance, set by s. 33(2) factors after an inquiry.",
+     "why": "Correct."
+    },
+    {
+     "t": "As zero until the Board publishes guidance.",
+     "why": "Understates."
+    }
+   ],
+   "answer": 2,
+   "cite": [
+    "s33.1",
+    "s33.2"
+   ]
+  },
+  {
+   "id": "b9-10",
+   "set": "q-d9",
+   "day": 9,
+   "part": "B",
+   "topic": "d-gap",
+   "applied": true,
+   "q": "The gap report scope silently omits the call centre that the charter included. What is the issue?",
+   "options": [
+    {
+     "t": "None, if the call centre is a vendor.",
+     "why": "Vendors are in scope through s. 8(1)."
+    },
+    {
+     "t": "The client may believe an area was assessed when it was not.",
+     "why": "Correct."
+    },
+    {
+     "t": "The call centre should be assessed by CERT-In instead.",
+     "why": "Not relevant."
+    },
+    {
+     "t": "It reduces the gap count, which is helpful.",
+     "why": "Misleading."
+    }
+   ],
+   "answer": 1,
+   "tag": "Practice"
+  },
+  {
+   "id": "b10-01",
+   "set": "q-d10",
+   "day": 10,
+   "part": "B",
+   "topic": "d-appassess",
+   "applied": true,
+   "q": "The owner says withdrawal propagates to all systems. What evidence do you want?",
+   "options": [
+    {
+     "t": "A test withdrawal in a test account, with downstream results.",
+     "why": "Correct."
+    },
+    {
+     "t": "A signed statement from the owner confirming it works.",
+     "why": "Not evidence of operation."
+    },
+    {
+     "t": "The vendor's product brochure describing the feature.",
+     "why": "Not evidence."
+    },
+    {
+     "t": "The approved policy on consent withdrawal and its scope.",
+     "why": "Design, not operation."
+    }
+   ],
+   "answer": 0,
+   "cite": [
+    "s6.4",
+    "s6.6"
+   ]
+  },
+  {
+   "id": "b10-02",
+   "set": "q-d10",
+   "day": 10,
+   "part": "B",
+   "topic": "d-appassess",
+   "applied": true,
+   "q": "Logs are kept for 180 days. The draft rates this compliant. Your comment?",
+   "options": [
+    {
+     "t": "Agreed: 180 days meets both regimes.",
+     "why": "Not DPDP."
+    },
+    {
+     "t": "Agreed, if logs are encrypted.",
+     "why": "Encryption does not change the period."
+    },
+    {
+     "t": "Not compliant: logs must be kept two years.",
+     "why": "Wrong figure."
+    },
+    {
+     "t": "Not compliant: Rule 6(1)(e) requires at least one year.",
+     "why": "Correct."
+    }
+   ],
+   "answer": 3,
+   "cite": [
+    "r6.1.e"
+   ]
+  },
+  {
+   "id": "b10-03",
+   "set": "q-d10",
+   "day": 10,
+   "part": "B",
+   "topic": "d-appassess",
+   "applied": false,
+   "q": "How do you test an application inventory for completeness?",
+   "options": [
+    {
+     "t": "Ask the CIO to confirm the list in writing.",
+     "why": "Not independent."
+    },
+    {
+     "t": "Reconcile with CMDB, SSO app lists, cloud subscriptions and SaaS spend.",
+     "why": "Correct."
+    },
+    {
+     "t": "Count the applications named in the IT security policy.",
+     "why": "Policies are not inventories."
+    },
+    {
+     "t": "Reuse last year's list from the internal audit report.",
+     "why": "Out of date."
+    }
+   ],
+   "answer": 1,
+   "tag": "Practice"
+  },
+  {
+   "id": "b10-04",
+   "set": "q-d10",
+   "day": 10,
+   "part": "B",
+   "topic": "d-appassess",
+   "applied": true,
+   "q": "UAT holds unmasked production customer data. Which rule is most directly engaged?",
+   "options": [
+    {
+     "t": "Rule 6(1)(a): encryption, obfuscation or masking.",
+     "why": "Correct."
+    },
+    {
+     "t": "Rule 9: published contact information.",
+     "why": "Unrelated."
+    },
+    {
+     "t": "Rule 14(3): grievance periods.",
+     "why": "Unrelated."
+    },
+    {
+     "t": "Rule 3: notice contents.",
+     "why": "Unrelated."
+    }
+   ],
+   "answer": 0,
+   "cite": [
+    "r6.1.a"
+   ]
+  },
+  {
+   "id": "b10-05",
+   "set": "q-d10",
+   "day": 10,
+   "part": "B",
+   "topic": "d-appassess",
+   "applied": true,
+   "q": "A trading app requests contacts at install but never uses them. How do you rate and cite it?",
+   "options": [
+    {
+     "t": "Low: it causes no harm if unused.",
+     "why": "Collection itself is the issue."
+    },
+    {
+     "t": "Not a finding: permissions are a platform matter.",
+     "why": "The Fiduciary collects."
+    },
+    {
+     "t": "High: consent is limited to data necessary for the purpose.",
+     "why": "Correct: s. 6(1)."
+    },
+    {
+     "t": "Critical: always a reportable breach.",
+     "why": "Not a breach."
+    }
+   ],
+   "answer": 2,
+   "cite": [
+    "s6.1"
+   ]
+  },
+  {
+   "id": "b10-06",
+   "set": "q-d10",
+   "day": 10,
+   "part": "B",
+   "topic": "d-inventory",
+   "applied": true,
+   "q": "An inventory row records the ground for cross-selling as \"legitimate interest\". What do you do?",
+   "options": [
+    {
+     "t": "Accept it if a balancing test is attached.",
+     "why": "No such ground."
+    },
+    {
+     "t": "Change it to s. 7(a) voluntary provision.",
+     "why": "Cross-selling is not covered by s. 7(a) as a rule."
+    },
+    {
+     "t": "Leave it; grounds are a legal matter.",
+     "why": "The team must flag it."
+    },
+    {
+     "t": "Change it to consent and flag the design consequences.",
+     "why": "Correct."
+    }
+   ],
+   "answer": 3,
+   "cite": [
+    "s4.1",
+    "s6.1"
+   ]
+  },
+  {
+   "id": "b10-07",
+   "set": "q-d10",
+   "day": 10,
+   "part": "B",
+   "topic": "d-inventory",
+   "applied": false,
+   "q": "Why must an inventory record recipients?",
+   "options": [
+    {
+     "t": "Because GDPR's record of processing requires a full list of recipients.",
+     "why": "Not the DPDP reason."
+    },
+    {
+     "t": "Access replies must identify every Fiduciary and Processor that received the data.",
+     "why": "Correct: s. 11(1)(b)."
+    },
+    {
+     "t": "Because the Data Protection Board inspects every inventory each year.",
+     "why": "No such inspection."
+    },
+    {
+     "t": "Because the recipients are needed to calculate the penalty amount.",
+     "why": "Not the reason."
+    }
+   ],
+   "answer": 1,
+   "cite": [
+    "s11.1"
+   ]
+  },
+  {
+   "id": "b10-08",
+   "set": "q-d10",
+   "day": 10,
+   "part": "B",
+   "topic": "d-flows",
+   "applied": true,
+   "q": "A flow map note says transfers to Singapore need each customer's consent. Your correction?",
+   "options": [
+    {
+     "t": "Transfers abroad need the Board's prior approval instead.",
+     "why": "No approval exists."
+    },
+    {
+     "t": "Transfers need an approved standard contract instead.",
+     "why": "Not under DPDP."
+    },
+    {
+     "t": "Allowed unless Singapore is notified as restricted; check sector rules.",
+     "why": "Correct."
+    },
+    {
+     "t": "Transfers are prohibited for all financial data.",
+     "why": "No such general ban."
+    }
+   ],
+   "answer": 2,
+   "cite": [
+    "s16.1",
+    "s16.2"
+   ]
+  },
+  {
+   "id": "b10-09",
+   "set": "q-d10",
+   "day": 10,
+   "part": "B",
+   "topic": "d-flows",
+   "applied": true,
+   "q": "Which flow is most often missing from data flow maps?",
+   "options": [
+    {
+     "t": "Monthly spreadsheets emailed to a collections agency.",
+     "why": "Correct: manual flows are often missed."
+    },
+    {
+     "t": "The core banking system.",
+     "why": "Always mapped."
+    },
+    {
+     "t": "The customer's mobile app login.",
+     "why": "Usually mapped."
+    },
+    {
+     "t": "The data centre's power supply.",
+     "why": "Not a data flow."
+    }
+   ],
+   "answer": 0,
+   "tag": "Practice"
+  },
+  {
+   "id": "b10-10",
+   "set": "q-d10",
+   "day": 10,
+   "part": "B",
+   "topic": "d-appassess",
+   "applied": false,
+   "q": "What should application owners confirm in an assessment?",
+   "options": [
+    {
+     "t": "The ratings, so that they own them.",
+     "why": "Ratings are the firm's judgement."
+    },
+    {
+     "t": "The recommendations' budget.",
+     "why": "Not at this stage."
+    },
+    {
+     "t": "That the report can be shared with the Board.",
+     "why": "Not their decision."
+    },
+    {
+     "t": "The facts, with disagreements recorded.",
+     "why": "Correct."
+    }
+   ],
+   "answer": 3,
+   "tag": "Practice"
+  },
+  {
+   "id": "b11-01",
+   "set": "q-d11",
+   "day": 11,
+   "part": "B",
+   "topic": "d-notice",
+   "applied": true,
+   "q": "A consent screen says \"By tapping Continue you agree to all uses\". What is the main defect?",
+   "options": [
+    {
+     "t": "Bundled consent: optional purposes need separate choices.",
+     "why": "Correct."
+    },
+    {
+     "t": "The button text should say \"Accept\".",
+     "why": "Wording is not the issue."
+    },
+    {
+     "t": "Consent should be given on paper.",
+     "why": "Digital consent is fine."
+    },
+    {
+     "t": "Consent must be renewed annually.",
+     "why": "No such rule."
+    }
+   ],
+   "answer": 0,
+   "cite": [
+    "s6.1"
+   ]
+  },
+  {
+   "id": "b11-02",
+   "set": "q-d11",
+   "day": 11,
+   "part": "B",
+   "topic": "d-notice",
+   "applied": false,
+   "q": "Which item must a Rule 3 notice include?",
+   "options": [
+    {
+     "t": "The Fiduciary's annual turnover.",
+     "why": "Not required."
+    },
+    {
+     "t": "Names of all employees with access.",
+     "why": "Not required."
+    },
+    {
+     "t": "How to make a complaint to the Board.",
+     "why": "Correct: Rule 3(c)(iii)."
+    },
+    {
+     "t": "The retention period for each item.",
+     "why": "Not in Rule 3."
+    }
+   ],
+   "answer": 2,
+   "cite": [
+    "r3"
+   ]
+  },
+  {
+   "id": "b11-03",
+   "set": "q-d11",
+   "day": 11,
+   "part": "B",
+   "topic": "d-processor",
+   "applied": true,
+   "q": "A vendor clause allows breach notice \"within 30 days of confirmation\". Why is it unacceptable?",
+   "options": [
+    {
+     "t": "It should be 60 days.",
+     "why": "Longer is worse."
+    },
+    {
+     "t": "Breach notice is the vendor's statutory duty, not contractual.",
+     "why": "The Act places it on the Fiduciary."
+    },
+    {
+     "t": "It breaches CERT-In's 30-day rule.",
+     "why": "No such rule."
+    },
+    {
+     "t": "The client could not intimate the Board and people without delay.",
+     "why": "Correct."
+    }
+   ],
+   "answer": 3,
+   "cite": [
+    "r7"
+   ]
+  },
+  {
+   "id": "b11-04",
+   "set": "q-d11",
+   "day": 11,
+   "part": "B",
+   "topic": "d-dpia",
+   "applied": true,
+   "q": "A non-SDF client's DPIA says it is \"mandatory under Rule 13\". Your comment?",
+   "options": [
+    {
+     "t": "Correct for any client with large data volumes.",
+     "why": "No volume trigger."
+    },
+    {
+     "t": "Reword: done as good practice; Rule 13 applies to SDFs.",
+     "why": "Correct."
+    },
+    {
+     "t": "Correct, because DPIAs are required for AI.",
+     "why": "No such rule."
+    },
+    {
+     "t": "Delete the DPIA; it is not needed.",
+     "why": "Still good practice."
+    }
+   ],
+   "answer": 1,
+   "cite": [
+    "r13.1"
+   ]
+  },
+  {
+   "id": "b11-05",
+   "set": "q-d11",
+   "day": 11,
+   "part": "B",
+   "topic": "d-retention",
+   "applied": true,
+   "q": "A bank's retention schedule applies the Third Schedule three-year inactivity rule. What do you say?",
+   "options": [
+    {
+     "t": "Correct for all Fiduciaries.",
+     "why": "Only listed classes."
+    },
+    {
+     "t": "Correct, but the period is five years for banks.",
+     "why": "No such rule."
+    },
+    {
+     "t": "Wrong: it applies only to large e-commerce, gaming and social media classes.",
+     "why": "Correct."
+    },
+    {
+     "t": "Wrong: the period is one year.",
+     "why": "Confuses with Rule 8(3)."
+    }
+   ],
+   "answer": 2,
+   "cite": [
+    "rsch3"
+   ]
+  },
+  {
+   "id": "b11-06",
+   "set": "q-d11",
+   "day": 11,
+   "part": "B",
+   "topic": "d-breach",
+   "applied": true,
+   "q": "A playbook says the Board is first informed within 72 hours. What is the correct sequence?",
+   "options": [
+    {
+     "t": "Intimate without delay; detailed report within 72 hours.",
+     "why": "Correct: Rule 7(2)."
+    },
+    {
+     "t": "Inform within 6 hours; report within 30 days.",
+     "why": "Mixes CERT-In and invents a period."
+    },
+    {
+     "t": "Inform within 72 hours; customers after Board approval.",
+     "why": "Wrong on both."
+    },
+    {
+     "t": "Inform only if the breach is significant.",
+     "why": "No threshold."
+    }
+   ],
+   "answer": 0,
+   "cite": [
+    "r7.2"
+   ]
+  },
+  {
+   "id": "b11-07",
+   "set": "q-d11",
+   "day": 11,
+   "part": "B",
+   "topic": "d-rights",
+   "applied": false,
+   "q": "Which right is NOT given by the DPDP Act?",
+   "options": [
+    {
+     "t": "Correction and erasure.",
+     "why": "s. 12."
+    },
+    {
+     "t": "Nomination.",
+     "why": "s. 14."
+    },
+    {
+     "t": "Grievance redressal.",
+     "why": "s. 13."
+    },
+    {
+     "t": "Data portability.",
+     "why": "Correct: not in the Act."
+    }
+   ],
+   "answer": 3,
+   "cite": [
+    "s11",
+    "s12",
+    "s13",
+    "s14"
+   ]
+  },
+  {
+   "id": "b11-08",
+   "set": "q-d11",
+   "day": 11,
+   "part": "B",
+   "topic": "d-governance",
+   "applied": true,
+   "q": "A non-SDF client's policy says \"as required by law, we appoint a DPO\". What do you change?",
+   "options": [
+    {
+     "t": "Nothing: every Fiduciary needs a DPO.",
+     "why": "Only SDFs."
+    },
+    {
+     "t": "Say it is a choice; the law requires a published contact person.",
+     "why": "Correct."
+    },
+    {
+     "t": "Remove any contact person from the policy.",
+     "why": "A contact is required."
+    },
+    {
+     "t": "Require the DPO to be a lawyer.",
+     "why": "No such rule."
+    }
+   ],
+   "answer": 1,
+   "cite": [
+    "s10.2",
+    "s8.9",
+    "r9"
+   ]
+  },
+  {
+   "id": "b11-09",
+   "set": "q-d11",
+   "day": 11,
+   "part": "B",
+   "topic": "d-security",
+   "applied": true,
+   "q": "A security assessment concludes \"ISO 27001 certified, so reasonable safeguards are met\". Why is this weak?",
+   "options": [
+    {
+     "t": "ISO 27001 is not recognised in India.",
+     "why": "Wrong."
+    },
+    {
+     "t": "Certification is illegal for banks.",
+     "why": "Wrong."
+    },
+    {
+     "t": "Rule 6 has specific points certification may not test.",
+     "why": "Correct."
+    },
+    {
+     "t": "Only CERT-In empanelled audits count.",
+     "why": "Not a DPDP rule."
+    }
+   ],
+   "answer": 2,
+   "cite": [
+    "r6.1"
+   ]
+  },
+  {
+   "id": "b11-10",
+   "set": "q-d11",
+   "day": 11,
+   "part": "B",
+   "topic": "d-rights",
+   "applied": true,
+   "q": "A customer asks an insurer which companies received her data. The draft workflow withholds recipients for confidentiality. Your view?",
+   "options": [
+    {
+     "t": "Not allowed: s. 11(1)(b) requires identifying recipients.",
+     "why": "Correct."
+    },
+    {
+     "t": "Allowed for reinsurers only.",
+     "why": "All recipients."
+    },
+    {
+     "t": "Allowed if the notice says so.",
+     "why": "Notice cannot override rights."
+    },
+    {
+     "t": "Allowed until the Board issues guidance.",
+     "why": "The right exists now."
+    }
+   ],
+   "answer": 0,
+   "cite": [
+    "s11.1"
+   ]
+  },
+  {
+   "id": "bf-01",
+   "set": "final",
+   "day": 12,
+   "part": "B",
+   "topic": "d-roadmap",
+   "applied": true,
+   "q": "A roadmap schedules a Critical consent gap to go live in June 2027 with no interim control. What do you require?",
+   "options": [
+    {
+     "t": "Nothing: June 2027 is close enough to commencement.",
+     "why": "Duties start in May."
+    },
+    {
+     "t": "Bring it forward or add a specific interim control before 13 May 2027.",
+     "why": "Correct."
+    },
+    {
+     "t": "Ask the Board for a three-month extension in writing.",
+     "why": "No such process."
+    },
+    {
+     "t": "Downgrade the gap to High so June becomes acceptable.",
+     "why": "Ratings are not adjusted for convenience."
+    }
+   ],
+   "answer": 1,
+   "cite": [
+    "r1.4"
+   ]
+  },
+  {
+   "id": "bf-02",
+   "set": "final",
+   "day": 12,
+   "part": "B",
+   "topic": "d-steerco",
+   "applied": true,
+   "q": "A steering pack says \"fully compliant\" while four Critical gaps remain open. What is the right status line?",
+   "options": [
+    {
+     "t": "Green, because most gaps are closed.",
+     "why": "Misleading."
+    },
+    {
+     "t": "Green, with a footnote on open items.",
+     "why": "Still misleading."
+    },
+    {
+     "t": "Not reported until all gaps close.",
+     "why": "Hides status."
+    },
+    {
+     "t": "Amber or Red, stating open Critical gaps and interim controls.",
+     "why": "Correct."
+    }
+   ],
+   "answer": 3,
+   "tag": "Practice"
+  },
+  {
+   "id": "bf-03",
+   "set": "final",
+   "day": 12,
+   "part": "B",
+   "topic": "d-gap",
+   "applied": true,
+   "q": "A gap report rates \"no notification to customers of breaches\" as Medium. What is the right rating logic?",
+   "options": [
+    {
+     "t": "Medium, because breaches are rare at this client and none occurred.",
+     "why": "Ignores exposure."
+    },
+    {
+     "t": "Low, because the Board is told about every breach in any case.",
+     "why": "Customers must be told too."
+    },
+    {
+     "t": "Critical or High: breach of a duty with a ₹200 crore head affecting all customers.",
+     "why": "Correct."
+    },
+    {
+     "t": "Not a gap: notifying customers is optional where the Board knows.",
+     "why": "Wrong."
+    }
+   ],
+   "answer": 2,
+   "cite": [
+    "s8.6",
+    "asch.2"
+   ]
+  },
+  {
+   "id": "bf-04",
+   "set": "final",
+   "day": 12,
+   "part": "B",
+   "topic": "d-appassess",
+   "applied": true,
+   "q": "An assessment rates consent withdrawal \"Compliant\" though it was not tested. What do you change?",
+   "options": [
+    {
+     "t": "Mark it Not tested, and test before the report is final.",
+     "why": "Correct."
+    },
+    {
+     "t": "Keep Compliant: the owner confirmed it.",
+     "why": "No evidence."
+    },
+    {
+     "t": "Mark it Non-compliant.",
+     "why": "No evidence either way."
+    },
+    {
+     "t": "Remove the control area.",
+     "why": "Hides a key duty."
+    }
+   ],
+   "answer": 0,
+   "cite": [
+    "s6.4"
+   ]
+  },
+  {
+   "id": "bf-05",
+   "set": "final",
+   "day": 12,
+   "part": "B",
+   "topic": "d-processor",
+   "applied": true,
+   "q": "A contract says DPDP liability passes to the vendor through an indemnity. What is the correct position?",
+   "options": [
+    {
+     "t": "Correct, if the indemnity is unlimited.",
+     "why": "s. 8(1) applies regardless."
+    },
+    {
+     "t": "Correct for foreign vendors.",
+     "why": "No."
+    },
+    {
+     "t": "Correct once the Board approves the contract.",
+     "why": "No approval process."
+    },
+    {
+     "t": "Wrong: the client stays responsible; indemnity only helps recovery.",
+     "why": "Correct."
+    }
+   ],
+   "answer": 3,
+   "cite": [
+    "s8.1"
+   ]
+  },
+  {
+   "id": "bf-06",
+   "set": "final",
+   "day": 12,
+   "part": "B",
+   "topic": "d-notice",
+   "applied": true,
+   "q": "A client plans to re-consent 50 lakh existing customers after May 2027. What do you advise?",
+   "options": [
+    {
+     "t": "Proceed: re-consent is required within 90 days.",
+     "why": "No such duty."
+    },
+    {
+     "t": "A s. 5(2) notice is required; re-consent is not.",
+     "why": "Correct."
+    },
+    {
+     "t": "Stop processing until each customer re-consents.",
+     "why": "Not required."
+    },
+    {
+     "t": "Nothing is needed for existing customers.",
+     "why": "A notice is needed."
+    }
+   ],
+   "answer": 1,
+   "cite": [
+    "s5.2"
+   ]
+  },
+  {
+   "id": "bf-07",
+   "set": "final",
+   "day": 12,
+   "part": "B",
+   "topic": "d-retention",
+   "applied": true,
+   "q": "A schedule says rejected loan applications are erased immediately. What is wrong?",
+   "options": [
+    {
+     "t": "Nothing: the purpose is served once the loan is rejected.",
+     "why": "Ignores Rule 8(3)."
+    },
+    {
+     "t": "Applications must always be kept for ten years by law.",
+     "why": "No such general rule."
+    },
+    {
+     "t": "The one-year minimum for data and logs and any legal periods apply first.",
+     "why": "Correct."
+    },
+    {
+     "t": "Erasure of applications needs the Board's prior approval.",
+     "why": "No."
+    }
+   ],
+   "answer": 2,
+   "cite": [
+    "r8.3"
+   ]
+  },
+  {
+   "id": "bf-08",
+   "set": "final",
+   "day": 12,
+   "part": "B",
+   "topic": "d-breach",
+   "applied": true,
+   "q": "A playbook notifies customers only after the Board confirms notification is needed. Why is this wrong?",
+   "options": [
+    {
+     "t": "The Board must notify customers itself.",
+     "why": "The Fiduciary does."
+    },
+    {
+     "t": "Customers are notified only for cyber attacks.",
+     "why": "All breaches."
+    },
+    {
+     "t": "Customers must be notified within 6 hours.",
+     "why": "That is CERT-In for the regulator."
+    },
+    {
+     "t": "The Fiduciary must notify each affected person without delay, on its own.",
+     "why": "Correct."
+    }
+   ],
+   "answer": 3,
+   "cite": [
+    "r7.1"
+   ]
+  },
+  {
+   "id": "bf-09",
+   "set": "final",
+   "day": 12,
+   "part": "B",
+   "topic": "b-method",
+   "applied": false,
+   "q": "Which is a STOP item on a gap report sign-off?",
+   "options": [
+    {
+     "t": "A requirement stated wrongly against the Act or Rules.",
+     "why": "Correct."
+    },
+    {
+     "t": "Charts in different colours from the template.",
+     "why": "Cosmetic."
+    },
+    {
+     "t": "A finding with a long recommendation.",
+     "why": "Not a stop."
+    },
+    {
+     "t": "An appendix with too many pages.",
+     "why": "Not a stop."
+    }
+   ],
+   "answer": 0,
+   "tag": "Practice"
+  },
+  {
+   "id": "bf-10",
+   "set": "final",
+   "day": 12,
+   "part": "B",
+   "topic": "d-risk",
+   "applied": false,
+   "q": "What makes a risk statement usable by a risk committee?",
+   "options": [
+    {
+     "t": "A colour and a short label.",
+     "why": "Not enough."
+    },
+    {
+     "t": "Cause, event and consequence in one sentence.",
+     "why": "Correct."
+    },
+    {
+     "t": "A citation of every clause involved.",
+     "why": "Useful, not sufficient."
+    },
+    {
+     "t": "The name of the consultant who raised it.",
+     "why": "Irrelevant."
+    }
+   ],
+   "answer": 1,
+   "tag": "Practice"
+  },
+  {
+   "id": "bf-11",
+   "set": "final",
+   "day": 12,
+   "part": "B",
+   "topic": "d-governance",
+   "applied": true,
+   "q": "A policy sets the grievance response period at 120 days. What do you require?",
+   "options": [
+    {
+     "t": "Nothing: the Fiduciary sets its period.",
+     "why": "Capped."
+    },
+    {
+     "t": "Exactly 30 days.",
+     "why": "No fixed figure."
+    },
+    {
+     "t": "No more than 90 days, published.",
+     "why": "Correct."
+    },
+    {
+     "t": "Approval from the Board.",
+     "why": "No approval."
+    }
+   ],
+   "answer": 2,
+   "cite": [
+    "r14.3"
+   ]
+  },
+  {
+   "id": "bf-12",
+   "set": "final",
+   "day": 12,
+   "part": "B",
+   "topic": "d-dpia",
+   "applied": true,
+   "q": "A DPIA's only listed risk is \"regulatory fine for the company\". What is missing?",
+   "options": [
+    {
+     "t": "A cost estimate for the regulatory fine itself.",
+     "why": "Not the gap."
+    },
+    {
+     "t": "The opinion of the company's insurer on the model.",
+     "why": "Not relevant."
+    },
+    {
+     "t": "A list of the GDPR articles that might also apply.",
+     "why": "Not relevant."
+    },
+    {
+     "t": "Risks to individuals, such as wrongful denial or discrimination.",
+     "why": "Correct."
+    }
+   ],
+   "answer": 3,
+   "cite": [
+    "s10.2.c.i"
+   ]
+  },
+  {
+   "id": "bf-13",
+   "set": "final",
+   "day": 12,
+   "part": "B",
+   "topic": "d-security",
+   "applied": true,
+   "q": "Processor security was \"not assessed: vendors are responsible for their own security\". Why is this wrong?",
+   "options": [
+    {
+     "t": "s. 8(5) covers processing by processors on the Fiduciary's behalf.",
+     "why": "Correct."
+    },
+    {
+     "t": "Vendors are exempt from the Act when acting under contract.",
+     "why": "Not the point."
+    },
+    {
+     "t": "Only CERT-In may assess the security of vendors.",
+     "why": "Wrong."
+    },
+    {
+     "t": "Only vendors notified as SDFs need to be assessed.",
+     "why": "Wrong."
+    }
+   ],
+   "answer": 0,
+   "cite": [
+    "s8.5",
+    "r6.1.f"
+   ]
+  },
+  {
+   "id": "bf-14",
+   "set": "final",
+   "day": 12,
+   "part": "B",
+   "topic": "d-inventory",
+   "applied": false,
+   "q": "What is the best unit for an inventory row?",
+   "options": [
+    {
+     "t": "A single database field, such as date of birth.",
+     "why": "Too granular."
+    },
+    {
+     "t": "A processing activity, such as home loan origination.",
+     "why": "Correct."
+    },
+    {
+     "t": "A server or virtual machine holding the data.",
+     "why": "Wrong unit."
+    },
+    {
+     "t": "A department, such as retail banking or HR.",
+     "why": "Too coarse."
+    }
+   ],
+   "answer": 1,
+   "tag": "Practice"
+  },
+  {
+   "id": "bf-15",
+   "set": "final",
+   "day": 12,
+   "part": "B",
+   "topic": "d-applicability",
+   "applied": true,
+   "q": "An applicability memo treats scraped social media profiles as outside the Act. Your view?",
+   "options": [
+    {
+     "t": "Correct: all data visible to the public is outside the Act.",
+     "why": "Wrong."
+    },
+    {
+     "t": "Correct, provided the data is used only for credit scoring.",
+     "why": "Purpose does not change scope."
+    },
+    {
+     "t": "Wrong: s. 3(c)(ii) covers only data the person made public or published under a legal duty.",
+     "why": "Correct."
+    },
+    {
+     "t": "Wrong: social media data may never be processed at all.",
+     "why": "No such ban."
+    }
+   ],
+   "answer": 2,
+   "cite": [
+    "s3"
+   ]
+  },
+  {
+   "id": "bf-16",
+   "set": "final",
+   "day": 12,
+   "part": "B",
+   "topic": "d-training",
+   "applied": true,
+   "q": "Training for the incident team is scheduled before the breach playbook is approved. What is the risk?",
+   "options": [
+    {
+     "t": "Training becomes illegal.",
+     "why": "No."
+    },
+    {
+     "t": "The Board must re-approve the playbook.",
+     "why": "No."
+    },
+    {
+     "t": "CERT-In will reject the playbook.",
+     "why": "No."
+    },
+    {
+     "t": "Staff learn a draft process and must be retrained.",
+     "why": "Correct."
+    }
+   ],
+   "answer": 3,
+   "tag": "Practice"
+  },
+  {
+   "id": "bf-17",
+   "set": "final",
+   "day": 12,
+   "part": "B",
+   "topic": "d-rights",
+   "applied": true,
+   "q": "A workflow treats the insurance policy nominee as the s. 14 nominee. Why is this wrong?",
+   "options": [
+    {
+     "t": "s. 14 nomination is a separate right to exercise data rights on death or incapacity.",
+     "why": "Correct."
+    },
+    {
+     "t": "A s. 14 nominee must be a lawyer or a family member.",
+     "why": "No."
+    },
+    {
+     "t": "s. 14 nomination applies only to children's accounts.",
+     "why": "No."
+    },
+    {
+     "t": "Nomination can be made only through a Consent Manager.",
+     "why": "No."
+    }
+   ],
+   "answer": 0,
+   "cite": [
+    "s14"
+   ]
+  },
+  {
+   "id": "bf-18",
+   "set": "final",
+   "day": 12,
+   "part": "B",
+   "topic": "d-flows",
+   "applied": false,
+   "q": "What should a hop table record for each arrow?",
+   "options": [
+    {
+     "t": "Only the names of the source and destination systems.",
+     "why": "Too little."
+    },
+    {
+     "t": "The team member who drew the arrow, and the date.",
+     "why": "Irrelevant."
+    },
+    {
+     "t": "Data, purpose, ground, recipient role, country, protection, retention.",
+     "why": "Correct."
+    },
+    {
+     "t": "The cost of each interface and who pays for it.",
+     "why": "Irrelevant."
+    }
+   ],
+   "answer": 2,
+   "tag": "Practice"
+  },
+  {
+   "id": "bf-19",
+   "set": "final",
+   "day": 12,
+   "part": "B",
+   "topic": "d-charter",
+   "applied": true,
+   "q": "A charter commits the firm to give legal opinions on the Act. What do you do?",
+   "options": [
+    {
+     "t": "Keep it: clients value opinions.",
+     "why": "Liability and scope risk."
+    },
+    {
+     "t": "Remove it; flag interpretations for the client's counsel.",
+     "why": "Correct."
+    },
+    {
+     "t": "Keep it, capped at five opinions.",
+     "why": "Same issue."
+    },
+    {
+     "t": "Ask the Board for guidance.",
+     "why": "Not relevant."
+    }
+   ],
+   "answer": 1,
+   "tag": "Practice"
+  },
+  {
+   "id": "bf-20",
+   "set": "final",
+   "day": 12,
+   "part": "B",
+   "topic": "b-method",
+   "applied": true,
+   "q": "The gap report says 22 vendor contracts are deficient; the roadmap remediates 12. What kind of defect is this?",
+   "options": [
+    {
+     "t": "A formatting issue.",
+     "why": "No."
+    },
+    {
+     "t": "Acceptable prioritisation without explanation.",
+     "why": "Needs explanation and interim measures."
+    },
+    {
+     "t": "A legal error in the gap report.",
+     "why": "The gap is stated correctly."
+    },
+    {
+     "t": "A consistency failure between deliverables.",
+     "why": "Correct."
+    }
+   ],
+   "answer": 3,
+   "tag": "Practice"
+  }
+ ],
+ "tests": [
+  {
+   "id": "q-d8",
+   "title": "Day 8 quiz: how a DPDP project runs",
+   "set": "q-d8",
+   "minutes": 10,
+   "count": 10,
+   "intro": "Ten questions on the project method, charter and applicability. Pass mark 80%."
+  },
+  {
+   "id": "q-d9",
+   "title": "Day 9 quiz: gap report and risk register",
+   "set": "q-d9",
+   "minutes": 10,
+   "count": 10,
+   "intro": "Ten questions on gap reports and risk registers. Pass mark 80%."
+  },
+  {
+   "id": "q-d10",
+   "title": "Day 10 quiz: application assessment, inventory and flows",
+   "set": "q-d10",
+   "minutes": 10,
+   "count": 10,
+   "intro": "Ten questions on application assessments, inventories and data flow maps. Pass mark 80%."
+  },
+  {
+   "id": "q-d11",
+   "title": "Day 11 quiz: design and operating deliverables",
+   "set": "q-d11",
+   "minutes": 10,
+   "count": 10,
+   "intro": "Ten questions on notices, processors, DPIA, retention, breach, rights and governance. Pass mark 80%."
+  },
+  {
+   "id": "final",
+   "title": "Final review test",
+   "set": "final",
+   "minutes": 50,
+   "count": 20,
+   "labs": [
+    "lab-fx-1",
+    "lab-fx-2"
+   ],
+   "intro": "Part 1: mark up two new fictional drafts. Part 2: 20 questions. Overall score is half drafts, half questions. Pass mark 80%."
+  }
+ ],
+ "labs": [
+  {
+   "id": "lab-fx-1",
+   "deliverable": "d-gap",
+   "finalTest": true,
+   "title": "Final test draft 1: gap report for a wealth platform",
+   "minutes": 15,
+   "context": "**Fictional.** Draft gap report extract for Jhelum Wealth (fictional), an online investment platform, April 2027. Not notified as an SDF.",
+   "doc": [
+    {
+     "h": "Executive summary",
+     "segs": [
+      {
+       "id": "s1",
+       "t": "We assessed the investor app, back office and three key vendors between 1 and 25 March 2027."
+      },
+      {
+       "id": "s2",
+       "t": "Jhelum Wealth is substantially compliant; no Critical gaps remain."
+      },
+      {
+       "id": "s3",
+       "t": "Root causes: no consent record, unclear vendor ownership, and no retention standard."
+      }
+     ]
+    },
+    {
+     "h": "Findings",
+     "table": {
+      "head": [
+       "#",
+       "Finding",
+       "Rating",
+       "Owner / date"
+      ],
+      "rows": [
+       [
+        "F1",
+        {
+         "id": "s4",
+         "t": "Marketing and analytics consents are bundled with account opening."
+        },
+        {
+         "id": "s5",
+         "t": "Medium"
+        },
+        {
+         "id": "c1",
+         "t": "CMO / 30 Apr 2027"
+        }
+       ],
+       [
+        "F2",
+        {
+         "id": "s6",
+         "t": "Breach procedure requires Board intimation without delay and a detailed report within 72 hours."
+        },
+        {
+         "id": "c2",
+         "t": "Compliant"
+        },
+        "—"
+       ],
+       [
+        "F3",
+        {
+         "id": "s7",
+         "t": "No DPO appointed, which the Act requires for all investment platforms."
+        },
+        "High",
+        {
+         "id": "c3",
+         "t": "CEO / 31 May 2027"
+        }
+       ],
+       [
+        "F4",
+        {
+         "id": "s8",
+         "t": "Minor investors' accounts are opened by guardians on paper; no digital record of verifiable consent."
+        },
+        "High",
+        {
+         "id": "s9",
+         "t": "TBC"
+        }
+       ],
+       [
+        "F5",
+        {
+         "id": "s10",
+         "t": "Access requests receive a data summary but no list of recipients."
+        },
+        "High",
+        {
+         "id": "c4",
+         "t": "Head of Ops / 30 Apr 2027"
+        }
+       ],
+       [
+        "F6",
+        {
+         "id": "s11",
+         "t": "Application logs kept for 13 months."
+        },
+        {
+         "id": "s12",
+         "t": "High"
+        },
+        {
+         "id": "c5",
+         "t": "CISO / 30 Apr 2027"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "h": "Uncertainties",
+     "segs": [
+      {
+       "id": "s13",
+       "t": "None identified."
+      },
+      {
+       "id": "s14",
+       "t": "Interpretations are listed for Jhelum's counsel in Appendix C."
+      }
+     ]
+    }
+   ],
+   "errors": [
+    {
+     "seg": "s2",
+     "sev": "Critical",
+     "issue": "\"Substantially compliant; no Critical gaps\" conflicts with F1 bundled consent and the High findings.",
+     "why": "Misleads the steering committee.",
+     "fix": "Restate the position honestly; rerate F1.",
+     "tag": "Practice"
+    },
+    {
+     "seg": "s5",
+     "sev": "Critical",
+     "issue": "Bundled consent rated Medium.",
+     "why": "Consent for optional purposes is invalid; processing without a ground across the base.",
+     "fix": "Rate Critical.",
+     "cite": [
+      "s6.1"
+     ]
+    },
+    {
+     "seg": "s7",
+     "sev": "Major",
+     "issue": "DPO stated as required for all investment platforms.",
+     "why": "Only SDFs must appoint a DPO.",
+     "fix": "Restate; recommend a published contact (s. 8(9), Rule 9).",
+     "cite": [
+      "s10.2",
+      "s8.9",
+      "r9"
+     ]
+    },
+    {
+     "seg": "s9",
+     "sev": "Minor",
+     "issue": "No owner or date for a High finding on children.",
+     "why": "No accountability on a ₹200 crore head.",
+     "fix": "Assign owner and date before 13 May 2027.",
+     "cite": [
+      "asch.3"
+     ]
+    },
+    {
+     "seg": "s12",
+     "sev": "Major",
+     "issue": "13-month log retention rated High although it meets Rule 6(1)(e).",
+     "why": "Overstated finding; wastes budget and credibility.",
+     "fix": "Close the finding or rate Low with a note.",
+     "cite": [
+      "r6.1.e"
+     ]
+    },
+    {
+     "seg": "s13",
+     "sev": "Minor",
+     "issue": "No uncertainties listed while Appendix C lists interpretations.",
+     "why": "Internal inconsistency; hides judgement calls.",
+     "fix": "List the key uncertainties.",
+     "tag": "Practice"
+    }
+   ],
+   "decoys": [
+    {
+     "seg": "s6",
+     "why": "Correct statement of Rule 7(2) and a fair Compliant rating.",
+     "cite": [
+      "r7.2"
+     ]
+    },
+    {
+     "seg": "s8",
+     "why": "Correct finding: verifiable parental consent must be recorded.",
+     "cite": [
+      "s9.1",
+      "r10"
+     ]
+    },
+    {
+     "seg": "s10",
+     "why": "Correct: s. 11(1)(b) requires recipients.",
+     "cite": [
+      "s11.1"
+     ]
+    },
+    {
+     "seg": "s14",
+     "why": "Good practice."
+    }
+   ],
+   "modelComment": "**The summary does not match the findings.**\n- **Position:** bundled consent is Critical, so the report cannot say there are no Critical gaps.\n- **F3:** a DPO is required only for SDFs; recommend the published contact.\n- **F6:** 13 months meets the one-year rule; close or rate Low.\n- **F4:** needs an owner and date.\n- **Uncertainties:** list them; Appendix C shows there are some."
+  },
+  {
+   "id": "lab-fx-2",
+   "deliverable": "d-appassess",
+   "finalTest": true,
+   "title": "Final test draft 2: assessment of a microfinance field app",
+   "minutes": 15,
+   "context": "**Fictional.** Draft application assessment of FieldCollect, the tablet app used by loan officers at Ghaghara Microfinance (fictional), April 2027.",
+   "doc": [
+    {
+     "h": "Profile",
+     "segs": [
+      {
+       "id": "s1",
+       "t": "FieldCollect is used by 3,000 loan officers to onboard borrowers in villages and collect repayments."
+      },
+      {
+       "id": "s2",
+       "t": "Data: borrower identity, photos, household income, group membership, repayment history."
+      },
+      {
+       "id": "s3",
+       "t": "Data syncs to a cloud server in Mumbai when connectivity is available."
+      }
+     ]
+    },
+    {
+     "h": "Assessment",
+     "table": {
+      "head": [
+       "Area",
+       "Observation",
+       "Rating"
+      ],
+      "rows": [
+       [
+        {
+         "id": "c1",
+         "t": "Notice"
+        },
+        {
+         "id": "s4",
+         "t": "Notice shown in English only on the tablet; most borrowers read Hindi or Bhojpuri."
+        },
+        {
+         "id": "s5",
+         "t": "Low"
+        }
+       ],
+       [
+        {
+         "id": "c2",
+         "t": "Consent"
+        },
+        {
+         "id": "s6",
+         "t": "Loan officer ticks the consent box on the borrower's behalf."
+        },
+        "High"
+       ],
+       [
+        {
+         "id": "c3",
+         "t": "Device security"
+        },
+        {
+         "id": "s7",
+         "t": "Tablets store unsynced data unencrypted; 40 tablets lost last year."
+        },
+        {
+         "id": "s8",
+         "t": "Medium"
+        }
+       ],
+       [
+        {
+         "id": "c4",
+         "t": "Access"
+        },
+        {
+         "id": "c5",
+         "t": "Each officer has a unique login; accounts disabled on exit within 24 hours (sampled)."
+        },
+        "Good"
+       ],
+       [
+        {
+         "id": "c6",
+         "t": "Breach"
+        },
+        {
+         "id": "s9",
+         "t": "Lost tablets are reported to IT; not treated as personal data breaches because devices are password-protected."
+        },
+        "Good"
+       ],
+       [
+        {
+         "id": "c7",
+         "t": "Retention"
+        },
+        {
+         "id": "c8",
+         "t": "Repayment records kept for the period required by RBI and tax law, then erased."
+        },
+        "Good"
+       ],
+       [
+        {
+         "id": "c9",
+         "t": "Transfers"
+        },
+        {
+         "id": "s10",
+         "t": "None: data stays in India."
+        },
+        "N/A"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "Conclusion",
+     "segs": [
+      {
+       "id": "s11",
+       "t": "FieldCollect needs targeted fixes in consent, device encryption and breach handling before 13 May 2027."
+      }
+     ]
+    }
+   ],
+   "errors": [
+    {
+     "seg": "s5",
+     "sev": "Major",
+     "issue": "English-only notice rated Low.",
+     "why": "s. 5(3) gives the option of any Eighth Schedule language; borrowers cannot give informed consent if they cannot read the notice.",
+     "fix": "Provide Hindi (and other) versions; rate High.",
+     "cite": [
+      "s5.3",
+      "s6.3"
+     ]
+    },
+    {
+     "seg": "s6",
+     "sev": "Critical",
+     "issue": "Officer gives consent on the borrower's behalf.",
+     "why": "No clear affirmative action by the Data Principal; consent is invalid.",
+     "fix": "Borrower must act (tap, sign or OTP); log it.",
+     "cite": [
+      "s6.1",
+      "s6.10"
+     ]
+    },
+    {
+     "seg": "s7",
+     "sev": "Major",
+     "issue": "Unencrypted data on devices that are frequently lost.",
+     "why": "Likely failure of reasonable safeguards; Rule 6(1)(a).",
+     "fix": "Encrypt local storage; remote wipe.",
+     "cite": [
+      "r6.1.a",
+      "s8.5"
+     ]
+    },
+    {
+     "seg": "s8",
+     "sev": "Minor",
+     "issue": "Rating understates the device risk.",
+     "why": "40 losses a year with unencrypted data is at least High.",
+     "fix": "Rate High or Critical.",
+     "tag": "Practice"
+    },
+    {
+     "seg": "s9",
+     "sev": "Critical",
+     "issue": "Lost tablets not treated as breaches.",
+     "why": "Loss of access or possible disclosure of personal data is a breach; each must be intimated to the Board and affected borrowers.",
+     "fix": "Treat each loss under the breach playbook; review last year's losses.",
+     "cite": [
+      "s2.u",
+      "s8.6"
+     ]
+    },
+    {
+     "seg": "s3",
+     "sev": "Minor",
+     "issue": "Profile omits where unsynced data sits and for how long.",
+     "why": "Key to the device risk and retention.",
+     "fix": "Add local storage duration and sync rules.",
+     "tag": "Practice"
+    }
+   ],
+   "decoys": [
+    {
+     "seg": "s2",
+     "why": "Accurate data list."
+    },
+    {
+     "seg": "s10",
+     "why": "Correct: no cross-border transfer if data stays in India."
+    },
+    {
+     "seg": "s11",
+     "why": "Reasonable conclusion, though the ratings above need fixing."
+    }
+   ],
+   "modelComment": "**The conclusion is right, but the ratings understate two Critical issues.**\n- **Consent:** the officer cannot consent for the borrower. Require the borrower's own action and log it.\n- **Lost tablets:** these are personal data breaches. Review last year's 40 losses and apply the playbook.\n- **Devices:** encrypt local data and enable remote wipe; rate High or higher.\n- **Notice:** provide Hindi and other languages; rate High.\n- **Profile:** add local storage and sync details."
+  }
+ ]
+}

@@ -1,0 +1,624 @@
+{
+ "deliverables": [
+  {
+   "id": "d-roadmap",
+   "n": 8,
+   "short": "Roadmap",
+   "title": "Remediation roadmap",
+   "phase": "Assess",
+   "lawBasis": "Not required by law; plans s. 8(4) measures before 13 May 2027",
+   "oneLine": "Sequences initiatives that close the gaps, with owners, dates, dependencies, budget and interim controls.",
+   "dependsOn": [
+    "d-gap",
+    "d-risk"
+   ],
+   "feeds": [
+    "d-governance",
+    "d-notice",
+    "d-processor",
+    "d-dpia",
+    "d-security",
+    "d-retention",
+    "d-breach",
+    "d-rights",
+    "d-training",
+    "d-steerco"
+   ],
+   "what": {
+    "purpose": "Converts gaps and risks into a funded, sequenced programme of initiatives with milestones, owners, dependencies and interim controls.",
+    "reader": "Steering committee, CFO, programme office, initiative owners.",
+    "decision": "Approve the initiatives, sequence, budget and owners."
+   },
+   "why": {
+    "notes": [
+     {
+      "tag": "Interpretation",
+      "text": "No section requires a roadmap. It is the plan for the appropriate measures that s. 8(4) requires, timed to the 13 May 2027 commencement of the main duties.",
+      "cite": [
+       "s8.4",
+       "r1.4"
+      ]
+     },
+     {
+      "tag": "Practice",
+      "text": "A roadmap must follow from the gaps. If an initiative cannot be traced to a gap or risk, it is spend without a reason; if a Critical gap has no initiative, it is unfunded risk."
+     }
+    ]
+   },
+   "how": [
+    {
+     "step": "Inputs",
+     "text": "Gap report, risk register, root-cause themes, client change calendar, budget constraints.",
+     "who": "Manager."
+    },
+    {
+     "step": "Design",
+     "text": "Group gaps by root cause into initiatives; define scope, outcome and acceptance for each.",
+     "who": "Manager with workstream leads."
+    },
+    {
+     "step": "Sequencing",
+     "text": "Order by risk, dependency and effort; Critical gaps before 13 May 2027; interim controls where a fix cannot land in time.",
+     "who": "Manager; Partner challenges."
+    },
+    {
+     "step": "Estimation",
+     "text": "Effort, cost and resources, with the client's delivery teams.",
+     "who": "Client delivery leads with the team."
+    },
+    {
+     "step": "Drafting",
+     "text": "Initiative cards, timeline, dependency map, budget, gap-to-initiative mapping.",
+     "who": "Consultants."
+    },
+    {
+     "step": "Internal review",
+     "text": "Check traceability, dates and realism; check interim controls.",
+     "who": "Partner."
+    },
+    {
+     "step": "Client validation",
+     "text": "Initiative owners accept scope, dates and budget.",
+     "who": "Owners, CFO."
+    },
+    {
+     "step": "Sign-off",
+     "text": "Steering committee approves; programme office tracks.",
+     "who": "Sponsor."
+    }
+   ],
+   "anatomy": [
+    {
+     "section": "Initiative cards",
+     "must": "Outcome, scope, gaps addressed, owner, dates, cost, dependencies, acceptance.",
+     "good": "\"Central consent service: closes C1, C3, C4, C7; Head of Digital; live 15 April 2027.\"",
+     "weak": "\"Improve consent.\""
+    },
+    {
+     "section": "Timeline",
+     "must": "Phases and milestones up to and after 13 May 2027.",
+     "good": "Critical items finish with buffer before commencement.",
+     "weak": "Everything ends on 13 May 2027.",
+     "cite": [
+      "r1.4"
+     ]
+    },
+    {
+     "section": "Interim controls",
+     "must": "What reduces risk until a fix lands.",
+     "good": "\"Pause cross-sell to withdrawn customers manually until the consent service is live.\"",
+     "weak": "None."
+    },
+    {
+     "section": "Traceability",
+     "must": "Gap-to-initiative mapping in both directions.",
+     "good": "No orphan gaps or initiatives.",
+     "weak": "No mapping."
+    },
+    {
+     "section": "Budget and resources",
+     "must": "Cost by initiative and quarter; client and vendor resources.",
+     "good": "Assumptions stated.",
+     "weak": "One total number."
+    }
+   ],
+   "defects": [
+    {
+     "defect": "Critical gaps with no initiative",
+     "consequence": "Unfunded risk from day one."
+    },
+    {
+     "defect": "Critical items finishing after 13 May 2027 without interim controls",
+     "consequence": "The client is knowingly exposed when penalties start.",
+     "cite": [
+      "r1.4"
+     ]
+    },
+    {
+     "defect": "Initiatives with no gap",
+     "consequence": "Spend without a reason; credibility loss with the CFO."
+    },
+    {
+     "defect": "Dependencies ignored (for example, notices before the inventory is final)",
+     "consequence": "Rework and delay."
+    },
+    {
+     "defect": "Owners not named or not agreed",
+     "consequence": "Nothing moves."
+    },
+    {
+     "defect": "Unrealistic sequencing against the client's change calendar",
+     "consequence": "Slippage and loss of trust."
+    },
+    {
+     "defect": "Interim controls missing",
+     "consequence": "Risk remains high for months."
+    },
+    {
+     "defect": "Steady-state run costs omitted",
+     "consequence": "Controls decay after go-live."
+    },
+    {
+     "defect": "Roadmap contradicts the gap report's ratings",
+     "consequence": "Steering committee cannot rely on either."
+    }
+   ],
+   "review": {
+    "five": [
+     "Do Critical gaps close before 13 May 2027, or have interim controls?",
+     "Does every initiative have an owner and cost?",
+     "Is the sequence realistic?",
+     "Does it follow from the gaps?"
+    ],
+    "twenty": [
+     "Check the mapping table both ways.",
+     "Trace three initiatives to gaps and back.",
+     "Check dependencies on the critical path.",
+     "Check interim controls are specific."
+    ],
+    "full": [
+     "Completeness against all Critical and High gaps.",
+     "Consistency with gap report, risk register and charter.",
+     "Legal accuracy of dates.",
+     "Estimation assumptions.",
+     "Limits.",
+     "Tone."
+    ]
+   },
+   "teamQs": [
+    {
+     "q": "Which Critical gaps close after 13 May 2027?",
+     "good": "A short list, each with interim controls.",
+     "worry": "\"None\" when the dates say otherwise."
+    },
+    {
+     "q": "Show me an initiative with no gap.",
+     "good": "None; or flagged as optional with a reason.",
+     "worry": "\"The client asked for the data lake.\""
+    },
+    {
+     "q": "Who estimated the effort?",
+     "good": "Client delivery teams with us.",
+     "worry": "\"We did.\""
+    },
+    {
+     "q": "What is the critical path?",
+     "good": "Consent service, retention jobs and the breach playbook; dates shown.",
+     "worry": "No answer."
+    },
+    {
+     "q": "Did owners accept their initiatives?",
+     "good": "Yes, in writing.",
+     "worry": "\"They will at the steering committee.\""
+    },
+    {
+     "q": "What does it cost to run after go-live?",
+     "good": "Run costs estimated by year.",
+     "worry": "\"Out of scope.\""
+    },
+    {
+     "q": "How does this fit the change freeze?",
+     "good": "Checked against the change calendar.",
+     "worry": "\"What freeze?\""
+    },
+    {
+     "q": "What interim controls exist for the vendor contracts?",
+     "good": "Side letters for top vendors by April.",
+     "worry": "\"Contracts will be renewed next year.\""
+    }
+   ],
+   "clientQs": [
+    {
+     "q": "Can we finish after May 2027?",
+     "a": "For lower risks, yes, with a plan. Critical gaps should close before 13 May 2027, or have interim controls that reduce exposure.",
+     "cite": [
+      "r1.4"
+     ]
+    },
+    {
+     "q": "Why does the roadmap cost this much?",
+     "a": "Each initiative closes named gaps. We can show the cost of each against the risk it reduces, so you can choose."
+    },
+    {
+     "q": "Can we buy a tool to fix everything?",
+     "a": "Tools help with consent, rights and discovery, but most gaps are process, contract and configuration. Buy tools for defined needs."
+    },
+    {
+     "q": "Who should run the programme?",
+     "a": "A programme lead reporting to the sponsor, with business owners for each initiative."
+    },
+    {
+     "q": "What if we are notified as an SDF?",
+     "a": "We would add DPO, data auditor, DPIA and audit initiatives; the plan has a contingency for that.",
+     "cite": [
+      "s10.2",
+      "r13"
+     ]
+    }
+   ],
+   "signoff": [
+    {
+     "item": "Every Critical and High gap maps to an initiative.",
+     "stop": true
+    },
+    {
+     "item": "Every initiative maps to gaps or risks."
+    },
+    {
+     "item": "Critical items close before 13 May 2027 or have specific interim controls.",
+     "stop": true
+    },
+    {
+     "item": "Owners named and agreed.",
+     "stop": true
+    },
+    {
+     "item": "Dependencies and critical path shown."
+    },
+    {
+     "item": "Estimates made with client delivery teams."
+    },
+    {
+     "item": "Budget by initiative and quarter, including run costs."
+    },
+    {
+     "item": "Consistent with the gap report and risk register.",
+     "stop": true
+    },
+    {
+     "item": "SDF contingency noted."
+    },
+    {
+     "item": "Version and approval recorded."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "cb-rm-1",
+   "day": 12,
+   "part": "B",
+   "topic": "d-roadmap",
+   "front": "The test that a roadmap follows from the gaps.",
+   "back": "Two-way mapping: no orphan gaps, no orphan initiatives.",
+   "tag": "Practice"
+  },
+  {
+   "id": "cb-rm-2",
+   "day": 12,
+   "part": "B",
+   "topic": "d-roadmap",
+   "front": "Critical gap that cannot close before 13 May 2027?",
+   "back": "Specific interim controls, owned and dated.",
+   "cite": [
+    "r1.4"
+   ]
+  },
+  {
+   "id": "cb-rm-3",
+   "day": 12,
+   "part": "B",
+   "topic": "d-roadmap",
+   "front": "Initiative card contents.",
+   "back": "Outcome, scope, gaps addressed, owner, dates, cost, dependencies, acceptance.",
+   "tag": "Practice"
+  },
+  {
+   "id": "cb-rm-4",
+   "day": 12,
+   "part": "B",
+   "topic": "d-roadmap",
+   "front": "How should initiatives be formed?",
+   "back": "By grouping gaps that share a root cause.",
+   "tag": "Practice"
+  },
+  {
+   "id": "cb-rm-5",
+   "day": 12,
+   "part": "B",
+   "topic": "d-roadmap",
+   "front": "Commonly forgotten roadmap cost.",
+   "back": "Steady-state run costs after go-live.",
+   "tag": "Practice"
+  },
+  {
+   "id": "cb-rm-6",
+   "day": 12,
+   "part": "B",
+   "topic": "d-roadmap",
+   "front": "Who should estimate effort?",
+   "back": "The client's delivery teams, with the project team.",
+   "tag": "Practice"
+  },
+  {
+   "id": "cb-rm-7",
+   "day": 12,
+   "part": "B",
+   "topic": "d-roadmap",
+   "front": "Contingency every DPDP roadmap needs.",
+   "back": "SDF notification: DPO, independent data auditor, annual DPIA and audit.",
+   "cite": [
+    "s10.2",
+    "r13"
+   ]
+  },
+  {
+   "id": "cb-rm-8",
+   "day": 12,
+   "part": "B",
+   "topic": "d-roadmap",
+   "front": "Is a roadmap legally required?",
+   "back": "No; it plans the s. 8(4) measures for the commencement date.",
+   "cite": [
+    "s8.4"
+   ]
+  }
+ ],
+ "labs": [
+  {
+   "id": "lab-rm-1",
+   "deliverable": "d-roadmap",
+   "title": "Roadmap extract for a payments company",
+   "minutes": 15,
+   "context": "**Fictional.** Draft remediation roadmap for Tungabhadra Payments (fictional), approved gap report dated 26 February 2027. Gaps: G1 consent (Critical), G2 breach playbook (Critical), G3 vendor contracts (High), G4 retention (High), G5 rights handling (High), G6 training (Medium).",
+   "doc": [
+    {
+     "h": "Principles",
+     "segs": [
+      {
+       "id": "n1",
+       "t": "Initiatives group gaps by root cause."
+      },
+      {
+       "id": "n2",
+       "t": "Critical gaps close before 13 May 2027 or carry interim controls."
+      },
+      {
+       "id": "n3",
+       "t": "Estimates were prepared with the company's engineering and operations leads."
+      }
+     ]
+    },
+    {
+     "h": "Initiatives",
+     "table": {
+      "head": [
+       "Initiative",
+       "Gaps",
+       "Owner",
+       "Go-live",
+       "Interim control"
+      ],
+      "rows": [
+       [
+        {
+         "id": "c1",
+         "t": "I1 Consent service"
+        },
+        "G1",
+        {
+         "id": "c2",
+         "t": "Head of Product"
+        },
+        {
+         "id": "s1",
+         "t": "30 June 2027"
+        },
+        {
+         "id": "s2",
+         "t": "None"
+        }
+       ],
+       [
+        {
+         "id": "c3",
+         "t": "I2 Breach playbook and drills"
+        },
+        "G2",
+        "CRO",
+        {
+         "id": "c4",
+         "t": "15 April 2027"
+        },
+        "—"
+       ],
+       [
+        {
+         "id": "c5",
+         "t": "I3 Vendor contract remediation"
+        },
+        "G3",
+        {
+         "id": "s3",
+         "t": "TBC"
+        },
+        {
+         "id": "c6",
+         "t": "31 March 2027"
+        },
+        "—"
+       ],
+       [
+        {
+         "id": "c7",
+         "t": "I4 Retention jobs"
+        },
+        {
+         "id": "s4",
+         "t": "G4, G5"
+        },
+        "COO",
+        {
+         "id": "c8",
+         "t": "30 April 2027"
+        },
+        "—"
+       ],
+       [
+        {
+         "id": "c9",
+         "t": "I5 Rights portal"
+        },
+        {
+         "id": "s5",
+         "t": "—"
+        },
+        {
+         "id": "c10",
+         "t": "Head of Customer Service"
+        },
+        {
+         "id": "c11",
+         "t": "30 April 2027"
+        },
+        "—"
+       ],
+       [
+        {
+         "id": "c12",
+         "t": "I6 Training"
+        },
+        "G6",
+        "CHRO",
+        {
+         "id": "s6",
+         "t": "1 April 2027, before the playbook is final"
+        },
+        "—"
+       ],
+       [
+        {
+         "id": "c13",
+         "t": "I7 New core platform"
+        },
+        {
+         "id": "s7",
+         "t": "—"
+        },
+        "CTO",
+        {
+         "id": "c14",
+         "t": "31 December 2027"
+        },
+        "—"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "Budget",
+     "segs": [
+      {
+       "id": "s8",
+       "t": "Total: ₹18 crore across initiatives; run costs after go-live are excluded."
+      },
+      {
+       "id": "s9",
+       "t": "Each initiative's cost is shown by quarter in Appendix A."
+      }
+     ]
+    }
+   ],
+   "errors": [
+    {
+     "seg": "s1",
+     "sev": "Critical",
+     "issue": "Critical consent gap goes live after commencement.",
+     "why": "Consent duties start on 13 May 2027; the company is exposed for weeks.",
+     "fix": "Bring forward, or phase the most important journeys first.",
+     "cite": [
+      "r1.4"
+     ]
+    },
+    {
+     "seg": "s2",
+     "sev": "Critical",
+     "issue": "No interim control for a Critical gap closing late.",
+     "why": "Breaches the roadmap's own principle and leaves exposure.",
+     "fix": "For example: suspend optional processing for unconsented users until go-live.",
+     "tag": "Practice"
+    },
+    {
+     "seg": "s3",
+     "sev": "Major",
+     "issue": "No owner for a High-gap initiative.",
+     "why": "Nobody accountable.",
+     "fix": "Name the Head of Procurement or General Counsel.",
+     "tag": "Practice"
+    },
+    {
+     "seg": "s4",
+     "sev": "Minor",
+     "issue": "G5 (rights) mapped to retention jobs instead of the rights portal.",
+     "why": "Traceability error; G5 appears covered twice or wrongly.",
+     "fix": "Map G5 to I5.",
+     "tag": "Practice"
+    },
+    {
+     "seg": "s5",
+     "sev": "Major",
+     "issue": "Rights portal has no gaps mapped: an apparent orphan.",
+     "why": "Breaks traceability and hides that G5 is the reason for I5.",
+     "fix": "Map G5.",
+     "tag": "Practice"
+    },
+    {
+     "seg": "s6",
+     "sev": "Major",
+     "issue": "Training scheduled before the playbook it teaches is final.",
+     "why": "Dependency ignored; staff trained on the wrong process.",
+     "fix": "Schedule after I2.",
+     "tag": "Practice"
+    },
+    {
+     "seg": "s7",
+     "sev": "Minor",
+     "issue": "Orphan initiative with no gap.",
+     "why": "Spend without a DPDP reason inflates the budget.",
+     "fix": "Remove from the DPDP roadmap or link it to gaps.",
+     "tag": "Practice"
+    },
+    {
+     "seg": "s8",
+     "sev": "Minor",
+     "issue": "Run costs excluded.",
+     "why": "Controls decay without funded operation.",
+     "fix": "Add run costs by year.",
+     "tag": "Practice"
+    }
+   ],
+   "decoys": [
+    {
+     "seg": "n2",
+     "why": "Correct principle; the problem is that I1 does not follow it."
+    },
+    {
+     "seg": "s9",
+     "why": "Good practice: cost by initiative and quarter."
+    }
+   ],
+   "modelComment": "**The roadmap breaks its own two principles.**\n- **I1:** a Critical gap going live on 30 June 2027 with no interim control. Bring the key journeys forward and add an interim control.\n- **Traceability:** G5 is mapped to retention instead of the rights portal; I5 then looks like an orphan. I7 has no gap; remove it.\n- **Dependencies:** training before the playbook is final means retraining. Move I6 after I2.\n- **Owners and budget:** name I3's owner; add run costs."
+  }
+ ]
+}

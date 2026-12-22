@@ -1,0 +1,645 @@
+{
+ "deliverables": [
+  {
+   "id": "d-charter",
+   "n": 1,
+   "short": "Charter and plan",
+   "title": "Project charter and plan",
+   "phase": "Mobilise",
+   "lawBasis": "Not required by law",
+   "oneLine": "Agrees scope, objectives, roles, timeline, governance and assumptions before any fieldwork starts.",
+   "dependsOn": [],
+   "feeds": [
+    "d-applicability",
+    "d-inventory",
+    "d-steerco"
+   ],
+   "what": {
+    "purpose": "Records what the DPDP programme will cover, what it will produce, who decides, by when, and on what assumptions.",
+    "reader": "Client sponsor, steering committee, programme lead, and the engagement team.",
+    "decision": "Approve the scope, plan, governance and resourcing so that fieldwork can start."
+   },
+   "why": {
+    "notes": [
+     {
+      "tag": "Interpretation",
+      "text": "No section or rule requires a project charter. It exists because a Fiduciary must implement appropriate technical and organisational measures to observe the Act (s. 8(4)), and every duty starts on 13 May 2027 (Rule 1(4)). A charter is how a client shows that it planned to meet that date.",
+      "cite": [
+       "s8.4",
+       "r1.4"
+      ]
+     },
+     {
+      "tag": "Practice",
+      "text": "For the firm, the charter is the contract inside the contract. It fixes scope, dependencies and assumptions, and it is the document you return to when scope creeps or the client is late with evidence."
+     }
+    ]
+   },
+   "how": [
+    {
+     "step": "Inputs",
+     "text": "Engagement letter or statement of work; client organisation chart; list of business lines, legal entities and key systems; any earlier privacy work.",
+     "who": "Engagement manager collects; Partner confirms commercial scope."
+    },
+    {
+     "step": "Interviews",
+     "text": "Sponsor, General Counsel, CISO, CIO, DPO or privacy lead, and heads of the main business lines. Ask what success looks like, what is out of scope, and which dates are fixed.",
+     "who": "Partner leads sponsor and CXO conversations; manager runs the rest."
+    },
+    {
+     "step": "Evidence",
+     "text": "Confirm entities, geographies, regulators, upcoming product launches and audit dates. Note dependencies on client staff and data.",
+     "who": "Senior consultant."
+    },
+    {
+     "step": "Analysis",
+     "text": "Translate scope into workstreams and deliverables; work back from 12 May 2027; size effort; identify the critical path and risks.",
+     "who": "Manager, with workstream leads."
+    },
+    {
+     "step": "Drafting",
+     "text": "Charter (scope, objectives, governance, RACI, assumptions, risks) and an integrated plan with milestones, owners and dates.",
+     "who": "Manager drafts; consultants build the plan."
+    },
+    {
+     "step": "Internal review",
+     "text": "Check scope against the engagement letter, plan realism, and that every assumption has an owner.",
+     "who": "Partner and quality reviewer."
+    },
+    {
+     "step": "Client validation",
+     "text": "Walk-through with the sponsor and programme lead; resolve disagreements on scope and client responsibilities.",
+     "who": "Partner and manager."
+    },
+    {
+     "step": "Sign-off",
+     "text": "Approval at the first steering committee; record the decision and version.",
+     "who": "Client sponsor approves; manager records."
+    }
+   ],
+   "anatomy": [
+    {
+     "section": "Background and objectives",
+     "must": "Why the programme exists, the commencement dates, and three to five measurable objectives.",
+     "good": "\"Be able to evidence compliance with Chapter II duties for retail banking by 12 May 2027.\"",
+     "weak": "\"Achieve DPDP compliance.\"",
+     "cite": [
+      "r1.4"
+     ]
+    },
+    {
+     "section": "Scope",
+     "must": "Entities, business lines, processes, systems, data subjects (customers, staff, vendors), geographies; explicit exclusions.",
+     "good": "A table of entities and business lines marked in, out, or later, with reasons.",
+     "weak": "\"All of the bank\", with no exclusions."
+    },
+    {
+     "section": "Deliverables and acceptance",
+     "must": "Each deliverable, its purpose, owner, and acceptance criteria.",
+     "good": "Acceptance criteria such as \"approved by the steering committee\".",
+     "weak": "A list of document names only."
+    },
+    {
+     "section": "Governance and RACI",
+     "must": "Sponsor, steering committee, programme lead, workstream owners, decision rights and escalation path.",
+     "good": "Named roles, meeting frequency and quorum.",
+     "weak": "Generic \"Client\" and \"Consultant\" columns."
+    },
+    {
+     "section": "Plan and milestones",
+     "must": "Phases, milestones, dependencies, critical path, and buffer before 12 May 2027.",
+     "good": "Dependencies shown; client evidence dates explicit.",
+     "weak": "A plan ending on 13 May 2027 with no buffer."
+    },
+    {
+     "section": "Assumptions, dependencies and risks",
+     "must": "Each with an owner and the effect if it fails.",
+     "good": "\"Client provides the application list by week 2; each week of delay moves the gap report by a week.\"",
+     "weak": "\"Client will cooperate.\""
+    }
+   ],
+   "defects": [
+    {
+     "defect": "Scope silent on employees, vendors or group entities",
+     "consequence": "Large areas of processing are left unassessed; the client believes it is covered when it is not."
+    },
+    {
+     "defect": "Plan ends on 13 May 2027 with no buffer",
+     "consequence": "Any slip means the client is non-compliant on day one, when penalties start.",
+     "cite": [
+      "r1.4"
+     ]
+    },
+    {
+     "defect": "No explicit exclusions",
+     "consequence": "Scope creep and fee disputes; the firm is blamed for gaps it never agreed to assess."
+    },
+    {
+     "defect": "Client dependencies not stated",
+     "consequence": "Delays are attributed to the firm; no basis for a change request."
+    },
+    {
+     "defect": "Objectives not measurable",
+     "consequence": "No way to show the programme succeeded; closure becomes a negotiation."
+    },
+    {
+     "defect": "Governance without decision rights",
+     "consequence": "Decisions stall; issues are escalated to nobody."
+    },
+    {
+     "defect": "Deliverables listed without acceptance criteria",
+     "consequence": "Endless review cycles; delayed billing."
+    },
+    {
+     "defect": "Legal advice implied in scope when the firm is not engaged for it",
+     "consequence": "Professional liability and independence risk for the firm."
+    },
+    {
+     "defect": "Phase 2 Consent Manager date or SDF risk ignored",
+     "consequence": "The plan misses work that could be needed earlier or in greater depth.",
+     "cite": [
+      "s6.9",
+      "s10.1"
+     ]
+    }
+   ],
+   "review": {
+    "five": [
+     "Does the objective tie to 12 May 2027 and the client's real exposure?",
+     "Is the scope clear about what is in and out, including staff and vendors?",
+     "Is there a named sponsor with decision rights?",
+     "Does the plan leave buffer before commencement?"
+    ],
+    "twenty": [
+     "Trace each deliverable to an objective and an acceptance criterion.",
+     "Check each milestone has an owner and a date, and that client inputs are dated.",
+     "Check assumptions against the engagement letter: nothing promised that was not sold.",
+     "Check risks have owners, likelihood, impact and a response."
+    ],
+    "full": [
+     "Completeness: entities, business lines, systems, data subjects, geographies.",
+     "Consistency with the engagement letter, fee and staffing.",
+     "Legal accuracy of any dates or obligations quoted.",
+     "Assumptions realistic for the client's maturity.",
+     "Limits: what the firm is not doing (for example, legal opinions).",
+     "Tone: confident, no overpromising, no jargon."
+    ]
+   },
+   "teamQs": [
+    {
+     "q": "Which entities and business lines are out of scope, and who agreed that?",
+     "good": "Named exclusions, agreed by the sponsor in writing, with reasons.",
+     "worry": "\"Everything is in scope\" or \"we have not discussed exclusions.\""
+    },
+    {
+     "q": "When must the client give us the application list and process owners?",
+     "good": "A date in the plan, with the effect of delay stated.",
+     "worry": "\"As soon as possible.\""
+    },
+    {
+     "q": "Where is the buffer before 12 May 2027?",
+     "good": "At least several weeks between implementation end and commencement.",
+     "worry": "\"The plan ends on 13 May.\""
+    },
+    {
+     "q": "Who on the client side can make decisions on scope and risk acceptance?",
+     "good": "A named sponsor and steering committee with quorum.",
+     "worry": "\"Whoever attends the meeting.\""
+    },
+    {
+     "q": "Are we giving legal opinions?",
+     "good": "No; legal interpretations are flagged for the client's counsel, as stated in the charter.",
+     "worry": "\"We'll tell them what the law means.\""
+    },
+    {
+     "q": "What is the critical path?",
+     "good": "Inventory → application assessment → gap report → roadmap, with the dates that matter.",
+     "worry": "No answer, or every task marked critical."
+    },
+    {
+     "q": "Have we covered employees, vendors and group companies?",
+     "good": "Yes, with explicit treatment of each.",
+     "worry": "\"Only customers.\""
+    },
+    {
+     "q": "What happens if the client is notified as an SDF mid-programme?",
+     "good": "A change process and a contingency in the plan.",
+     "worry": "\"Unlikely, so we ignored it.\""
+    }
+   ],
+   "clientQs": [
+    {
+     "q": "Why do we need a charter? Can we not just start?",
+     "a": "Starting without agreed scope is the most common reason DPDP programmes miss their date. The charter fixes what will be done, by whom and by when, so that the steering committee can hold the programme to account."
+    },
+    {
+     "q": "Can you guarantee we will be compliant by May 2027?",
+     "a": "No adviser can guarantee compliance. We can commit to delivering the agreed outputs on the agreed dates, and to showing you clearly what remains open and who owns it."
+    },
+    {
+     "q": "Why are employees in scope? This is a customer law.",
+     "a": "The Act covers all digital personal data of individuals, including staff. Some employment processing can rely on s. 7(i), but it still needs notice decisions, security, retention and breach handling.",
+     "cite": [
+      "s2.t",
+      "s7"
+     ]
+    },
+    {
+     "q": "When does the law actually apply?",
+     "a": "Definitions and the Board since 13 November 2025; Consent Manager registration since 13 November 2026; all other duties, rights and penalties from 13 May 2027.",
+     "cite": [
+      "r1.2",
+      "r1.4"
+     ]
+    },
+    {
+     "q": "What do you need from us?",
+     "a": "A sponsor with authority, a programme lead, named owners for each business line and system, and timely access to people and evidence. The plan shows the dates."
+    }
+   ],
+   "signoff": [
+    {
+     "item": "Objectives are measurable and tied to the commencement date.",
+     "stop": true
+    },
+    {
+     "item": "Scope lists entities, business lines, systems, data subjects and exclusions.",
+     "stop": true
+    },
+    {
+     "item": "A named sponsor and decision rights are recorded.",
+     "stop": true
+    },
+    {
+     "item": "Every deliverable has an owner and acceptance criteria."
+    },
+    {
+     "item": "Plan shows dependencies, critical path and buffer before 12 May 2027.",
+     "stop": true
+    },
+    {
+     "item": "Client dependencies are dated, with the effect of delay."
+    },
+    {
+     "item": "Assumptions and risks have owners."
+    },
+    {
+     "item": "Scope matches the engagement letter; no legal opinion is implied.",
+     "stop": true
+    },
+    {
+     "item": "Dates and legal references are correct."
+    },
+    {
+     "item": "Version, date and approval route are shown."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "cb-ch-1",
+   "day": 8,
+   "part": "B",
+   "topic": "d-charter",
+   "front": "Does the DPDP Act require a project charter?",
+   "back": "No. It supports s. 8(4) (appropriate measures to observe the Act) and planning to the 13 May 2027 date.",
+   "cite": [
+    "s8.4",
+    "r1.4"
+   ]
+  },
+  {
+   "id": "cb-ch-2",
+   "day": 8,
+   "part": "B",
+   "topic": "d-charter",
+   "front": "Charter: the six sections.",
+   "back": "Background and objectives; scope and exclusions; deliverables and acceptance; governance and RACI; plan and milestones; assumptions, dependencies and risks.",
+   "tag": "Practice"
+  },
+  {
+   "id": "cb-ch-3",
+   "day": 8,
+   "part": "B",
+   "topic": "d-charter",
+   "front": "Most damaging charter defect?",
+   "back": "Scope silent on staff, vendors or group entities: whole areas go unassessed while the client believes it is covered.",
+   "tag": "Practice"
+  },
+  {
+   "id": "cb-ch-4",
+   "day": 8,
+   "part": "B",
+   "topic": "d-charter",
+   "front": "Why must the plan end before 13 May 2027?",
+   "back": "Every duty and penalty starts that day; any slip without buffer means non-compliance from day one.",
+   "cite": [
+    "r1.4"
+   ]
+  },
+  {
+   "id": "cb-ch-5",
+   "day": 8,
+   "part": "B",
+   "topic": "d-charter",
+   "front": "What makes an objective usable?",
+   "back": "Measurable, scoped and dated: for example, evidence Chapter II duties for retail banking by 12 May 2027.",
+   "tag": "Practice"
+  },
+  {
+   "id": "cb-ch-6",
+   "day": 8,
+   "part": "B",
+   "topic": "d-charter",
+   "front": "Why state client dependencies with dates?",
+   "back": "So delays are visible, attributed correctly, and support a change request.",
+   "tag": "Practice"
+  },
+  {
+   "id": "cb-ch-7",
+   "day": 8,
+   "part": "B",
+   "topic": "d-charter",
+   "front": "Typical critical path on a DPDP programme?",
+   "back": "Inventory → application assessment → gap report → roadmap → implementation.",
+   "tag": "Practice"
+  },
+  {
+   "id": "cb-ch-8",
+   "day": 8,
+   "part": "B",
+   "topic": "d-charter",
+   "front": "Two later events a plan should allow for.",
+   "back": "Consent Manager registration (from 13 November 2026) and possible SDF notification of the client.",
+   "cite": [
+    "s6.9",
+    "s10.1"
+   ]
+  }
+ ],
+ "labs": [
+  {
+   "id": "lab-ch-1",
+   "deliverable": "d-charter",
+   "title": "Charter for a mid-sized bank",
+   "minutes": 15,
+   "context": "**Fictional.** Draft charter prepared by your team for Konkan Co-operative Finance Bank (fictional), dated 5 October 2026. You are the Partner. Find what you would send back.",
+   "doc": [
+    {
+     "h": "1. Background and objectives",
+     "segs": [
+      {
+       "id": "s1",
+       "t": "The Digital Personal Data Protection Act, 2023 and the DPDP Rules, 2025 apply to the Bank's digital personal data."
+      },
+      {
+       "id": "s2",
+       "t": "Most duties, rights and penalties begin on 13 May 2027."
+      },
+      {
+       "id": "s3",
+       "t": "Objective 1: achieve full DPDP compliance across the Bank."
+      },
+      {
+       "id": "s4",
+       "t": "Objective 2: evidence Chapter II duties for retail and MSME lending by 12 May 2027."
+      }
+     ]
+    },
+    {
+     "h": "2. Scope",
+     "segs": [
+      {
+       "id": "s5",
+       "t": "In scope: retail banking, MSME lending, cards and the mobile app."
+      },
+      {
+       "id": "s6",
+       "t": "Customer personal data in all in-scope systems."
+      },
+      {
+       "id": "s7",
+       "t": "Out of scope: the Bank's insurance distribution, to be assessed in a later phase agreed with the sponsor."
+      },
+      {
+       "id": "s8",
+       "t": "The firm will provide legal opinions on the interpretation of the Act where required."
+      }
+     ]
+    },
+    {
+     "h": "3. Governance",
+     "segs": [
+      {
+       "id": "s9",
+       "t": "Sponsor: Chief Operating Officer. Steering committee: COO, CRO, CISO, General Counsel and Head of Retail, meeting monthly."
+      },
+      {
+       "id": "s10",
+       "t": "Decisions on scope and risk acceptance are taken by the steering committee; the sponsor has a casting vote."
+      },
+      {
+       "id": "s11",
+       "t": "Workstream owners will be confirmed later."
+      }
+     ]
+    },
+    {
+     "h": "4. Plan",
+     "table": {
+      "head": [
+       "Milestone",
+       "Date",
+       "Owner"
+      ],
+      "rows": [
+       [
+        {
+         "id": "c1",
+         "t": "Charter approved"
+        },
+        {
+         "id": "c2",
+         "t": "19 October 2026"
+        },
+        {
+         "id": "c3",
+         "t": "Sponsor"
+        }
+       ],
+       [
+        {
+         "id": "c4",
+         "t": "Application list provided"
+        },
+        {
+         "id": "s12",
+         "t": "As soon as possible"
+        },
+        {
+         "id": "c5",
+         "t": "Client IT"
+        }
+       ],
+       [
+        {
+         "id": "c6",
+         "t": "Gap report approved"
+        },
+        {
+         "id": "c7",
+         "t": "29 January 2027"
+        },
+        {
+         "id": "c8",
+         "t": "Steering committee"
+        }
+       ],
+       [
+        {
+         "id": "c9",
+         "t": "Roadmap approved"
+        },
+        {
+         "id": "s13",
+         "t": "12 February 2027"
+        },
+        {
+         "id": "c10",
+         "t": "Steering committee"
+        }
+       ],
+       [
+        {
+         "id": "c11",
+         "t": "Implementation complete"
+        },
+        {
+         "id": "s14",
+         "t": "13 May 2027"
+        },
+        {
+         "id": "c12",
+         "t": "Programme lead"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "h": "5. Assumptions and risks",
+     "segs": [
+      {
+       "id": "s15",
+       "t": "The Bank will cooperate with the programme."
+      },
+      {
+       "id": "s16",
+       "t": "Risk: the Bank may be notified as a Significant Data Fiduciary; if so, a change request will assess DPO, audit and DPIA duties."
+      },
+      {
+       "id": "s17",
+       "t": "Consent Manager integration is not expected to be needed before 13 November 2026."
+      }
+     ]
+    }
+   ],
+   "errors": [
+    {
+     "seg": "s3",
+     "sev": "Minor",
+     "issue": "Objective is not measurable or dated.",
+     "why": "Nobody can tell when it has been achieved; closure becomes a negotiation.",
+     "fix": "Replace with scoped, dated, evidence-based objectives like Objective 2.",
+     "tag": "Practice"
+    },
+    {
+     "seg": "s6",
+     "sev": "Critical",
+     "issue": "Scope covers customer data only; employees, vendors' staff and other individuals are silently excluded.",
+     "why": "The Act applies to all digital personal data; staff and vendor data would go unassessed while the Bank believes it is covered.",
+     "fix": "Add employees, contractors, vendor contacts and other individuals, or exclude them explicitly with the sponsor's agreement.",
+     "cite": [
+      "s3",
+      "s2.t"
+     ]
+    },
+    {
+     "seg": "s8",
+     "sev": "Critical",
+     "issue": "Commits the firm to legal opinions.",
+     "why": "Creates professional liability and may be outside the engagement; legal interpretation belongs to the client's counsel.",
+     "fix": "State that interpretations will be flagged for the Bank's legal counsel; remove the commitment.",
+     "tag": "Practice"
+    },
+    {
+     "seg": "s11",
+     "sev": "Major",
+     "issue": "Workstream owners not named.",
+     "why": "Nobody is accountable for evidence or remediation; the plan cannot be executed.",
+     "fix": "Name an owner for each workstream before approval.",
+     "tag": "Practice"
+    },
+    {
+     "seg": "s12",
+     "sev": "Major",
+     "issue": "Critical client dependency has no date.",
+     "why": "The application list drives the whole critical path; delays cannot be attributed or managed.",
+     "fix": "Set a date (for example, week 2) and state the effect of delay.",
+     "tag": "Practice"
+    },
+    {
+     "seg": "s14",
+     "sev": "Critical",
+     "issue": "Implementation ends on the day duties begin, with no buffer.",
+     "why": "Any slip leaves the Bank non-compliant when penalties become possible.",
+     "fix": "Plan completion several weeks before 12 May 2027, with testing and buffer.",
+     "cite": [
+      "r1.4"
+     ]
+    },
+    {
+     "seg": "s15",
+     "sev": "Minor",
+     "issue": "Assumption is vague and has no owner or consequence.",
+     "why": "It gives no basis for a change request.",
+     "fix": "Replace with specific, dated dependencies with owners.",
+     "tag": "Practice"
+    },
+    {
+     "seg": "s17",
+     "sev": "Major",
+     "issue": "Statement is stale: the charter is dated October 2026, and Consent Manager registration starts on 13 November 2026, before most of the plan.",
+     "why": "Misstates the timeline the plan rests on; the question is whether the Bank will use or integrate with Consent Managers, not whether it is needed before November 2026.",
+     "fix": "Reword: assess whether Consent Manager integration is needed, given that registration opens on 13 November 2026.",
+     "cite": [
+      "s6.9",
+      "r4"
+     ]
+    }
+   ],
+   "decoys": [
+    {
+     "seg": "s2",
+     "why": "Correct: s. 3 onwards, the Rules' duties and the penalty sections start on 13 May 2027; the Board and definitions started earlier, so \"most\" is accurate.",
+     "cite": [
+      "r1.4"
+     ]
+    },
+    {
+     "seg": "s7",
+     "why": "A clear exclusion agreed with the sponsor, with a later phase, is good practice, not a defect."
+    },
+    {
+     "seg": "s16",
+     "why": "Good risk statement: SDF notification would trigger s. 10 duties; handling it by change request is sensible.",
+     "cite": [
+      "s10.1"
+     ]
+    }
+   ],
+   "modelComment": "**Please revise before this goes to the steering committee.**\n- **Scope (2):** we cover customer data only. Staff, contractors and vendor contacts are personal data too. Either bring them in or record an explicit, sponsor-approved exclusion.\n- **Legal opinions (2):** remove this. We flag interpretations for the Bank's counsel; we do not give opinions under this engagement.\n- **Plan (4):** implementation ends on 13 May 2027, the day duties start. Bring completion forward with testing and buffer. Date the application list, which drives the critical path.\n- **Governance and assumptions:** name workstream owners; replace \"the Bank will cooperate\" with dated dependencies.\n- **Consent Managers (5):** registration opens on 13 November 2026, so reword this as a decision to make.\n- **Minor:** make Objective 1 measurable or delete it; Objective 2 is the model."
+  }
+ ]
+}

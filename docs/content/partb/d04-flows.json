@@ -1,0 +1,697 @@
+{
+ "deliverables": [
+  {
+   "id": "d-flows",
+   "n": 4,
+   "short": "Data flows",
+   "title": "Data flow maps",
+   "phase": "Discover",
+   "lawBasis": "Not required by law; supports s. 8(2), s. 8(5), s. 16",
+   "oneLine": "Shows how personal data moves from collection through systems, people, processors and countries to erasure.",
+   "dependsOn": [
+    "d-inventory"
+   ],
+   "feeds": [
+    "d-appassess",
+    "d-processor",
+    "d-dpia",
+    "d-security"
+   ],
+   "what": {
+    "purpose": "Visual and tabular maps of each key process: collection points, systems, interfaces, internal teams, processors, other Fiduciaries, cross-border hops, storage and erasure.",
+    "reader": "CISO, architects, DPO, project team, auditors.",
+    "decision": "Agree where controls are needed: consent capture, security, contracts, transfer checks and erasure."
+   },
+   "why": {
+    "notes": [
+     {
+      "tag": "Interpretation",
+      "text": "No provision requires data flow maps. They make three duties testable: processors only under a valid contract (s. 8(2)), reasonable security safeguards across the whole path (s. 8(5)), and transfers to any country not restricted under s. 16(1).",
+      "cite": [
+       "s8.2",
+       "s8.5",
+       "s16.1"
+      ]
+     },
+     {
+      "tag": "Practice",
+      "text": "A map is where hidden flows appear: the spreadsheet emailed to a collections agency, the analytics SDK in the app, the backup copy in another region."
+     }
+    ]
+   },
+   "how": [
+    {
+     "step": "Inputs",
+     "text": "Inventory rows, architecture diagrams, interface lists, vendor list, cloud regions.",
+     "who": "Senior consultant."
+    },
+    {
+     "step": "Interviews",
+     "text": "Process owners and solution architects walk the journey end to end; ask about manual steps, exports, email and shadow IT.",
+     "who": "Consultants with a technical specialist."
+    },
+    {
+     "step": "Evidence",
+     "text": "Interface specifications, firewall and API gateway logs, SDK lists from app builds, data-sharing agreements.",
+     "who": "Technical specialist."
+    },
+    {
+     "step": "Analysis",
+     "text": "Mark each hop: data, purpose, ground, recipient role, country, protection in transit and at rest, retention point.",
+     "who": "Senior consultant and specialist."
+    },
+    {
+     "step": "Drafting",
+     "text": "One map per key process, with a legend and a hop table; open questions listed.",
+     "who": "Consultants."
+    },
+    {
+     "step": "Internal review",
+     "text": "Reconcile maps with the inventory and vendor list; check every arrow has a recipient and a country.",
+     "who": "Manager."
+    },
+    {
+     "step": "Client validation",
+     "text": "Architects and owners confirm; unknown flows are tracked as findings.",
+     "who": "Manager with client architects."
+    },
+    {
+     "step": "Sign-off",
+     "text": "CISO and DPO accept maps as the baseline.",
+     "who": "Client CISO and DPO."
+    }
+   ],
+   "anatomy": [
+    {
+     "section": "Scope and legend",
+     "must": "Which process, version, date, and what the symbols mean.",
+     "good": "Legend distinguishes Fiduciary, Processor, internal team and country.",
+     "weak": "Unlabelled boxes and arrows."
+    },
+    {
+     "section": "Collection points",
+     "must": "Every channel where data enters: app, branch, call centre, partner, bureau.",
+     "good": "Shows where notice and consent are captured.",
+     "weak": "Starts at the core system.",
+     "cite": [
+      "s5.1"
+     ]
+    },
+    {
+     "section": "Internal processing and storage",
+     "must": "Systems, databases, backups, analytics, and manual steps.",
+     "good": "Shows exports and spreadsheets.",
+     "weak": "Only production systems."
+    },
+    {
+     "section": "External recipients",
+     "must": "Each processor and other Fiduciary, with role and contract reference.",
+     "good": "Role per purpose.",
+     "weak": "\"Third parties\".",
+     "cite": [
+      "s8.2"
+     ]
+    },
+    {
+     "section": "Cross-border hops",
+     "must": "Country of every recipient, support access and backup.",
+     "good": "Notes that s. 16(1) currently restricts no country, and any sector rules.",
+     "weak": "Silent on remote support access.",
+     "cite": [
+      "s16.1",
+      "s16.2"
+     ]
+    },
+    {
+     "section": "Hop table",
+     "must": "For each arrow: data, purpose, ground, protection, retention.",
+     "good": "Every arrow numbered and described.",
+     "weak": "Picture only."
+    }
+   ],
+   "defects": [
+    {
+     "defect": "Manual flows (email, spreadsheets, USB) missing",
+     "consequence": "The riskiest leaks are outside the map; security and breach planning miss them.",
+     "cite": [
+      "s8.5"
+     ]
+    },
+    {
+     "defect": "Third-party SDKs in apps not shown",
+     "consequence": "Undisclosed sharing; notices and contracts incomplete.",
+     "cite": [
+      "s8.2"
+     ]
+    },
+    {
+     "defect": "Roles of recipients not marked",
+     "consequence": "Contracts and notices cannot be designed correctly.",
+     "cite": [
+      "s2.i",
+      "s2.k"
+     ]
+    },
+    {
+     "defect": "Countries missing, including support access and backups",
+     "consequence": "Transfer and sector-rule checks fail.",
+     "cite": [
+      "s16.2"
+     ]
+    },
+    {
+     "defect": "Maps not reconciled with the inventory",
+     "consequence": "Contradictions between deliverables; the client loses confidence."
+    },
+    {
+     "defect": "No collection point marked for notice and consent",
+     "consequence": "Cannot test where consent is captured.",
+     "cite": [
+      "s5.1"
+     ]
+    },
+    {
+     "defect": "Erasure and backup points absent",
+     "consequence": "Erasure design misses copies.",
+     "cite": [
+      "s8.7"
+     ]
+    },
+    {
+     "defect": "Diagrams without a hop table",
+     "consequence": "Not auditable; hard to maintain."
+    },
+    {
+     "defect": "Statement that cross-border transfer needs consent",
+     "consequence": "Wrong law; unnecessary consent journeys.",
+     "cite": [
+      "s16.1"
+     ]
+    }
+   ],
+   "review": {
+    "five": [
+     "Does each map start at collection and end at erasure?",
+     "Are external recipients and countries shown?",
+     "Are manual flows visible?",
+     "Does it match the inventory?"
+    ],
+    "twenty": [
+     "Pick two arrows and trace them to an interface spec or log.",
+     "Check each recipient has a role and contract reference.",
+     "Check the app's SDKs against the map.",
+     "Check backups and support access countries."
+    ],
+    "full": [
+     "Completeness across processes in scope.",
+     "Consistency with inventory, vendor list and architecture.",
+     "Legal accuracy on transfers and roles.",
+     "Assumptions where evidence was missing.",
+     "Limits: processes not mapped.",
+     "Readability for non-technical readers."
+    ]
+   },
+   "teamQs": [
+    {
+     "q": "Where does data leave the systems by email or spreadsheet?",
+     "good": "Listed, with volumes and recipients.",
+     "worry": "\"It doesn't.\""
+    },
+    {
+     "q": "Which SDKs are in the mobile app?",
+     "good": "From the build manifest, each mapped with its data.",
+     "worry": "\"We didn't look at the app build.\""
+    },
+    {
+     "q": "Where are backups and DR copies?",
+     "good": "Region and retention shown.",
+     "worry": "\"Same as production.\""
+    },
+    {
+     "q": "Who can access data remotely from abroad?",
+     "good": "Vendor support locations listed.",
+     "worry": "\"All data is in India.\""
+    },
+    {
+     "q": "Does every arrow have a hop-table row?",
+     "good": "Yes, numbered.",
+     "worry": "\"The picture is self-explanatory.\""
+    },
+    {
+     "q": "Where is notice and consent captured?",
+     "good": "Marked on the map for each channel.",
+     "worry": "\"In the app somewhere.\""
+    },
+    {
+     "q": "Did architects confirm?",
+     "good": "Yes, with unresolved flows tracked.",
+     "worry": "\"We drew it from the workshop.\""
+    },
+    {
+     "q": "What does s. 16 require for the US-hosted analytics?",
+     "good": "Nothing unless the US is notified as restricted; check sector rules.",
+     "worry": "\"Customer consent.\""
+    }
+   ],
+   "clientQs": [
+    {
+     "q": "Do we need consent to send data abroad?",
+     "a": "No. The Act allows transfers to any country except those the Government notifies as restricted. None has been notified so far. Sector rules may still require local storage.",
+     "cite": [
+      "s16.1",
+      "s16.2"
+     ]
+    },
+    {
+     "q": "Why include email and spreadsheets?",
+     "a": "Because that is where most leaks happen. Security safeguards must cover data in your possession or control, including what your staff export.",
+     "cite": [
+      "s8.5"
+     ]
+    },
+    {
+     "q": "Our architecture diagrams exist. Why redo them?",
+     "a": "Architecture diagrams show systems; data flow maps show personal data, purposes, roles and countries. We reuse yours and add what the law needs."
+    },
+    {
+     "q": "How do we keep them current?",
+     "a": "Update on every new integration, vendor or product, through change management."
+    },
+    {
+     "q": "Are SDKs our responsibility?",
+     "a": "Yes. Data collected through your app by an SDK is processed on your behalf or shared by you; you are responsible.",
+     "cite": [
+      "s8.1"
+     ]
+    }
+   ],
+   "signoff": [
+    {
+     "item": "Every key process mapped from collection to erasure.",
+     "stop": true
+    },
+    {
+     "item": "Each external recipient shown with role and country.",
+     "stop": true
+    },
+    {
+     "item": "Manual flows and SDKs included."
+    },
+    {
+     "item": "Backups, DR and remote support access shown."
+    },
+    {
+     "item": "Hop table complete for every arrow."
+    },
+    {
+     "item": "Reconciled with the inventory and vendor list.",
+     "stop": true
+    },
+    {
+     "item": "Transfer statements legally accurate.",
+     "stop": true
+    },
+    {
+     "item": "Notice and consent points marked."
+    },
+    {
+     "item": "Architects and owners confirmed."
+    },
+    {
+     "item": "Version and date shown."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "cb-fl-1",
+   "day": 10,
+   "part": "B",
+   "topic": "d-flows",
+   "front": "Three duties a data flow map makes testable.",
+   "back": "Processor contracts (s. 8(2)), security across the path (s. 8(5)), transfers (s. 16).",
+   "cite": [
+    "s8.2",
+    "s8.5",
+    "s16.1"
+   ]
+  },
+  {
+   "id": "cb-fl-2",
+   "day": 10,
+   "part": "B",
+   "topic": "d-flows",
+   "front": "Most commonly missed flows.",
+   "back": "Email and spreadsheet exports, app SDKs, backups and DR, remote vendor support.",
+   "tag": "Practice"
+  },
+  {
+   "id": "cb-fl-3",
+   "day": 10,
+   "part": "B",
+   "topic": "d-flows",
+   "front": "What should a hop table record?",
+   "back": "Data, purpose, ground, recipient role, country, protection in transit and at rest, retention.",
+   "tag": "Practice"
+  },
+  {
+   "id": "cb-fl-4",
+   "day": 10,
+   "part": "B",
+   "topic": "d-flows",
+   "front": "Does a transfer abroad need consent?",
+   "back": "No. Only countries notified under s. 16(1) are restricted; none notified so far. Sector rules still apply.",
+   "cite": [
+    "s16.1",
+    "s16.2"
+   ]
+  },
+  {
+   "id": "cb-fl-5",
+   "day": 10,
+   "part": "B",
+   "topic": "d-flows",
+   "front": "Where should a map start and end?",
+   "back": "At collection (where notice and consent are captured) and at erasure, including backups.",
+   "cite": [
+    "s5.1",
+    "s8.7"
+   ]
+  },
+  {
+   "id": "cb-fl-6",
+   "day": 10,
+   "part": "B",
+   "topic": "d-flows",
+   "front": "Who answers for data collected by an app SDK?",
+   "back": "The Fiduciary that put the SDK in its app.",
+   "cite": [
+    "s8.1"
+   ]
+  },
+  {
+   "id": "cb-fl-7",
+   "day": 10,
+   "part": "B",
+   "topic": "d-flows",
+   "front": "Map vs architecture diagram?",
+   "back": "Architecture shows systems; a data flow map shows personal data, purposes, roles and countries.",
+   "tag": "Practice"
+  },
+  {
+   "id": "cb-fl-8",
+   "day": 10,
+   "part": "B",
+   "topic": "d-flows",
+   "front": "Evidence to validate a map.",
+   "back": "Interface specs, API gateway logs, app build manifests, data-sharing agreements, architect confirmation.",
+   "tag": "Practice"
+  }
+ ],
+ "labs": [
+  {
+   "id": "lab-fl-1",
+   "deliverable": "d-flows",
+   "title": "Hop table for a credit card journey",
+   "minutes": 15,
+   "context": "**Fictional.** Hop table accompanying the data flow map for Malabar Bank's (fictional) credit card application journey. Review it.",
+   "doc": [
+    {
+     "h": "Scope",
+     "segs": [
+      {
+       "id": "n1",
+       "t": "This hop table covers the digital credit card application journey from download of the app to card activation."
+      },
+      {
+       "id": "n2",
+       "t": "Branch-assisted applications are mapped separately."
+      },
+      {
+       "id": "n3",
+       "t": "Hops were confirmed with the solution architect on 18 January 2027."
+      }
+     ]
+    },
+    {
+     "h": "Hop table",
+     "table": {
+      "head": [
+       "#",
+       "From → To",
+       "Data",
+       "Recipient role and country",
+       "Protection"
+      ],
+      "rows": [
+       [
+        "1",
+        {
+         "id": "c1",
+         "t": "Applicant → mobile app"
+        },
+        {
+         "id": "s1",
+         "t": "Identity, income, employer, selfie"
+        },
+        {
+         "id": "c2",
+         "t": "Bank (Fiduciary), India"
+        },
+        {
+         "id": "s2",
+         "t": "TLS 1.2+; notice and consent captured at step 2 of the app"
+        }
+       ],
+       [
+        "2",
+        {
+         "id": "c3",
+         "t": "App → analytics SDK"
+        },
+        {
+         "id": "s3",
+         "t": "Device ID, screen events, typed form fields"
+        },
+        {
+         "id": "s4",
+         "t": "Internal system"
+        },
+        {
+         "id": "s5",
+         "t": "Vendor default settings"
+        }
+       ],
+       [
+        "3",
+        {
+         "id": "c4",
+         "t": "App → card origination system"
+        },
+        {
+         "id": "c5",
+         "t": "All application data"
+        },
+        {
+         "id": "c6",
+         "t": "Bank (Fiduciary), India"
+        },
+        {
+         "id": "c7",
+         "t": "Encrypted in transit; database encryption at rest"
+        }
+       ],
+       [
+        "4",
+        {
+         "id": "c8",
+         "t": "Origination → credit bureau"
+        },
+        {
+         "id": "c9",
+         "t": "Identity, PAN"
+        },
+        {
+         "id": "s6",
+         "t": "Credit bureau (separate Fiduciary for its own records), India"
+        },
+        {
+         "id": "c10",
+         "t": "Secure API"
+        }
+       ],
+       [
+        "5",
+        {
+         "id": "c11",
+         "t": "Origination → collections agency"
+        },
+        {
+         "id": "s7",
+         "t": "Full customer file"
+        },
+        {
+         "id": "c12",
+         "t": "Agency (Processor), India"
+        },
+        {
+         "id": "s8",
+         "t": "Monthly spreadsheet by email"
+        }
+       ],
+       [
+        "6",
+        {
+         "id": "c13",
+         "t": "Origination → card processor"
+        },
+        {
+         "id": "c14",
+         "t": "Card and identity data"
+        },
+        {
+         "id": "s9",
+         "t": "Card processor (Processor), Singapore"
+        },
+        {
+         "id": "c15",
+         "t": "Encrypted; contract in place"
+        }
+       ],
+       [
+        "7",
+        {
+         "id": "c16",
+         "t": "Backups"
+        },
+        {
+         "id": "s10",
+         "t": "Full database"
+        },
+        {
+         "id": "s11",
+         "t": "Not shown"
+        },
+        {
+         "id": "c17",
+         "t": "Encrypted"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "h": "Notes",
+     "segs": [
+      {
+       "id": "s12",
+       "t": "Transfer to Singapore requires the explicit consent of each cardholder under s. 16."
+      },
+      {
+       "id": "s13",
+       "t": "The card processor's Singapore hosting must also be checked against RBI payment-data storage requirements, which s. 16(2) preserves."
+      },
+      {
+       "id": "s14",
+       "t": "Vendor remote support access for the origination system was not discussed in workshops."
+      }
+     ]
+    }
+   ],
+   "errors": [
+    {
+     "seg": "s3",
+     "sev": "Critical",
+     "issue": "SDK captures typed form fields, which may include identity and income data.",
+     "why": "Unnecessary collection by a third party; a likely breach of purpose limitation and security, and possibly undisclosed sharing.",
+     "fix": "Disable field capture; mask inputs; review SDK configuration and contract.",
+     "cite": [
+      "s6.1",
+      "s8.5"
+     ]
+    },
+    {
+     "seg": "s4",
+     "sev": "Major",
+     "issue": "An external SDK vendor is labelled \"internal system\".",
+     "why": "Hides a recipient; no processor contract or role assessment will follow.",
+     "fix": "Record the vendor, role and country; put a contract in place.",
+     "cite": [
+      "s8.2"
+     ]
+    },
+    {
+     "seg": "s5",
+     "sev": "Minor",
+     "issue": "Protection described as vendor defaults.",
+     "why": "No evidence of reasonable safeguards.",
+     "fix": "Record the actual configuration and controls.",
+     "cite": [
+      "r6.1"
+     ]
+    },
+    {
+     "seg": "s7",
+     "sev": "Major",
+     "issue": "Collections agency receives the full customer file.",
+     "why": "More data than the purpose needs; increases breach impact.",
+     "fix": "Limit to the data needed for collections.",
+     "tag": "Practice"
+    },
+    {
+     "seg": "s8",
+     "sev": "Critical",
+     "issue": "Bulk personal data sent monthly by email spreadsheet.",
+     "why": "Weak security for a high-volume flow; a misdirected email is a reportable breach.",
+     "fix": "Move to a secure file transfer with encryption and access logging.",
+     "cite": [
+      "s8.5",
+      "r6.1"
+     ]
+    },
+    {
+     "seg": "s11",
+     "sev": "Major",
+     "issue": "Backup location not shown.",
+     "why": "Erasure, security and sector storage checks cannot be done.",
+     "fix": "Record the region and retention for backups.",
+     "cite": [
+      "s8.7"
+     ]
+    },
+    {
+     "seg": "s12",
+     "sev": "Critical",
+     "issue": "States that transfers need explicit consent under s. 16.",
+     "why": "Wrong law: s. 16(1) restricts only notified countries. Building consent journeys on this is wasted and confusing.",
+     "fix": "Replace with the correct s. 16 position and the sector check in s13.",
+     "cite": [
+      "s16.1"
+     ]
+    }
+   ],
+   "decoys": [
+    {
+     "seg": "s6",
+     "why": "Reasonable: a credit bureau keeps its own records under its own legal regime and is commonly treated as a separate Fiduciary for that.",
+     "cite": [
+      "s2.i"
+     ]
+    },
+    {
+     "seg": "s13",
+     "why": "Correct: stricter sector rules on data location continue under s. 16(2).",
+     "cite": [
+      "s16.2"
+     ]
+    },
+    {
+     "seg": "s14",
+     "why": "Honest open point; it is a gap to follow up, not an error in the document."
+    }
+   ],
+   "modelComment": "**The map is useful, but three hops need urgent attention and one note is legally wrong.**\n- **SDK (hop 2):** it captures typed fields and is labelled internal. Name the vendor, put a contract in place, and turn off field capture.\n- **Collections (hop 5):** full file by monthly email. Minimise the data and move to secure transfer.\n- **Backups (hop 7):** show region and retention.\n- **Note on s. 16:** delete. Transfers need no consent; only notified countries are restricted. Keep the RBI storage check.\n- **Minor:** replace \"vendor defaults\" with the actual controls."
+  }
+ ]
+}

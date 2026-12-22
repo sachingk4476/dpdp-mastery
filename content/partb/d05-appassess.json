@@ -1,0 +1,1262 @@
+{
+ "deliverables": [
+  {
+   "id": "d-appassess",
+   "n": 5,
+   "short": "Application assessment",
+   "title": "Application assessment",
+   "phase": "Assess",
+   "lawBasis": "Not required by law; tests s. 5–8, s. 11–13, s. 16, Rules 3, 6, 8",
+   "oneLine": "Tests each application that handles personal data against DPDP controls: data, purpose, consent, retention, access, logging, processors and transfers.",
+   "dependsOn": [
+    "d-inventory",
+    "d-flows"
+   ],
+   "feeds": [
+    "d-gap",
+    "d-risk"
+   ],
+   "what": {
+    "purpose": "An application-by-application assessment of how each system collects, uses, protects, shares, retains and erases personal data, with findings rated and evidenced.",
+    "reader": "CIO, CISO, application owners, DPO; the gap report team.",
+    "decision": "Which applications need which technical changes, in what order, before 13 May 2027."
+   },
+   "why": {
+    "notes": [
+     {
+      "tag": "Interpretation",
+      "text": "No provision requires application assessments. They are how a Fiduciary shows that its systems give effect to its duties: consent and withdrawal (s. 6), security safeguards (s. 8(5), Rule 6), erasure (s. 8(7), Rule 8), and rights handling (ss. 11–13).",
+      "cite": [
+       "s6.1",
+       "s8.5",
+       "r6.1",
+       "s8.7",
+       "s11"
+      ]
+     },
+     {
+      "tag": "Law",
+      "text": "Rule 6(1) lists minimum safeguards that application assessments test directly: encryption, obfuscation or masking; access control; visibility of access through logs and monitoring; continued processing through backups; and retention of logs.",
+      "cite": [
+       "r6.1"
+      ]
+     },
+     {
+      "tag": "Practice",
+      "text": "Policies say what should happen; applications show what does happen. Most material DPDP gaps are found here: hard-coded retention, consent flags not enforced downstream, shared admin accounts, logs kept for 90 days."
+     }
+    ]
+   },
+   "how": [
+    {
+     "step": "Inputs",
+     "text": "Application inventory (with owner, criticality, data held, users, hosting), data flow maps, inventory rows, architecture documents, previous security assessments.",
+     "who": "Manager agrees the in-scope list with the CIO."
+    },
+    {
+     "step": "Prioritise",
+     "text": "Tier applications by volume and sensitivity of personal data, children's data, internet exposure and external sharing. Assess tier 1 in depth, tier 2 by questionnaire plus sampling.",
+     "who": "Manager with client CIO and DPO."
+    },
+    {
+     "step": "Interviews",
+     "text": "Application owner, architect, DBA and support lead for each tier 1 application, using a standard question set.",
+     "who": "Technical consultants; privacy consultant joins for purpose and consent."
+    },
+    {
+     "step": "Evidence",
+     "text": "Screenshots of consent screens, database schemas, retention job configuration, role matrices and user access reviews, log settings, encryption settings, vendor contracts, hosting regions.",
+     "who": "Technical consultants collect; client teams provide."
+    },
+    {
+     "step": "Testing",
+     "text": "Walk-through and sample tests: withdraw consent and see whether downstream use stops; search for a closed account's data; check a leaver's access; check log retention.",
+     "who": "Technical consultants, with client staff running the tests."
+    },
+    {
+     "step": "Analysis",
+     "text": "Record each finding with control area, evidence, clause, rating, root cause and recommendation; avoid duplicate findings across applications.",
+     "who": "Senior consultant; manager calibrates ratings across applications."
+    },
+    {
+     "step": "Drafting",
+     "text": "One assessment per application plus a cross-application summary.",
+     "who": "Consultants draft; manager edits."
+    },
+    {
+     "step": "Internal review",
+     "text": "Partner reviews tier 1 assessments and the summary; specialist checks Rule 6 points.",
+     "who": "Partner and specialist."
+    },
+    {
+     "step": "Client validation",
+     "text": "Owners confirm facts (not ratings); disagreements are recorded.",
+     "who": "Application owners; manager."
+    },
+    {
+     "step": "Sign-off",
+     "text": "CIO and DPO accept; findings flow to the gap report and risk register.",
+     "who": "Client CIO and DPO."
+    }
+   ],
+   "anatomy": [
+    {
+     "section": "Application profile",
+     "must": "Name, owner, business process, users, hosting and region, tier, interfaces, data volumes.",
+     "good": "Profile drawn from evidence and cross-checked with the flow map.",
+     "weak": "Vendor brochure description."
+    },
+    {
+     "section": "Personal data held",
+     "must": "Data categories and Data Principals, including children, and any data not needed for the purpose.",
+     "good": "Schema-based list with unnecessary fields flagged.",
+     "weak": "\"Customer data.\"",
+     "cite": [
+      "s6.1"
+     ]
+    },
+    {
+     "section": "Purpose and ground",
+     "must": "Purposes the application serves, each with a ground (consent or s. 7 clause).",
+     "good": "Separate purposes for servicing, marketing and analytics.",
+     "weak": "One purpose for everything.",
+     "cite": [
+      "s4.1",
+      "s7"
+     ]
+    },
+    {
+     "section": "Notice and consent capture",
+     "must": "Where notice is shown, how consent is recorded, whether withdrawal flows downstream.",
+     "good": "Consent record with notice version, timestamp and purpose; withdrawal tested.",
+     "weak": "\"Consent captured at onboarding.\"",
+     "cite": [
+      "s5.1",
+      "s6.4",
+      "s6.10"
+     ]
+    },
+    {
+     "section": "Retention and erasure",
+     "must": "Configured retention, erasure method, backups, and the one-year minimum for data and logs.",
+     "good": "Retention job configuration evidenced; backups included.",
+     "weak": "\"Data kept as long as required.\"",
+     "cite": [
+      "s8.7",
+      "r8.3"
+     ]
+    },
+    {
+     "section": "Access control",
+     "must": "Role design, privileged access, joiner-mover-leaver, access reviews.",
+     "good": "Evidence of last review and leaver removal times.",
+     "weak": "\"Role-based access in place.\"",
+     "cite": [
+      "r6.1.b"
+     ]
+    },
+    {
+     "section": "Logging and monitoring",
+     "must": "What is logged, who reviews, how long kept.",
+     "good": "Access to personal data logged and retained for at least a year.",
+     "weak": "\"Logs enabled.\"",
+     "cite": [
+      "r6.1.c",
+      "r6.1.e"
+     ]
+    },
+    {
+     "section": "Security of data",
+     "must": "Encryption in transit and at rest, masking in non-production, backups.",
+     "good": "Masked test data evidenced.",
+     "weak": "Production copies in UAT.",
+     "cite": [
+      "r6.1.a",
+      "r6.1.d"
+     ]
+    },
+    {
+     "section": "Processors and transfers",
+     "must": "Each vendor with access, role, contract terms, hosting country.",
+     "good": "Contract security clause cited.",
+     "weak": "\"Hosted on cloud.\"",
+     "cite": [
+      "s8.2",
+      "r6.1.f",
+      "s16.1"
+     ]
+    },
+    {
+     "section": "Findings",
+     "must": "Each with evidence, clause, rating, root cause, recommendation, owner and target date.",
+     "good": "One finding per root cause, cross-referenced.",
+     "weak": "Long lists of symptoms."
+    }
+   ],
+   "defects": [
+    {
+     "defect": "Consent recorded but not enforced downstream",
+     "consequence": "Processing continues after withdrawal; direct breach of s. 6(4) and s. 6(6); found by the first complaint.",
+     "cite": [
+      "s6.4",
+      "s6.6"
+     ]
+    },
+    {
+     "defect": "Findings based on interviews without evidence",
+     "consequence": "Findings disputed or, worse, false assurance given."
+    },
+    {
+     "defect": "Log retention below one year accepted as compliant",
+     "consequence": "Breach of Rule 6(1)(e) and Rule 8(3); investigations impossible.",
+     "cite": [
+      "r6.1.e",
+      "r8.3"
+     ]
+    },
+    {
+     "defect": "Production personal data in test environments missed",
+     "consequence": "Large, poorly protected copies; breach exposure.",
+     "cite": [
+      "r6.1.a"
+     ]
+    },
+    {
+     "defect": "Ratings inconsistent across applications",
+     "consequence": "Roadmap priorities wrong; client challenges the whole report."
+    },
+    {
+     "defect": "Same root cause reported as many findings",
+     "consequence": "Inflated gap counts; remediation duplicated."
+    },
+    {
+     "defect": "Processors with access not identified",
+     "consequence": "Contracts and breach chains incomplete.",
+     "cite": [
+      "s8.2"
+     ]
+    },
+    {
+     "defect": "Erasure tested only in the primary database",
+     "consequence": "Backups, data lakes and reports keep data indefinitely.",
+     "cite": [
+      "s8.7"
+     ]
+    },
+    {
+     "defect": "Application inventory incomplete (shadow IT, SaaS)",
+     "consequence": "Unassessed systems hold personal data."
+    },
+    {
+     "defect": "Children's data not identified at application level",
+     "consequence": "Parental consent and s. 9(3) controls not built.",
+     "cite": [
+      "s9.1"
+     ]
+    }
+   ],
+   "review": {
+    "five": [
+     "Do the findings tell the CIO what to fix first, and why?",
+     "Are the tier 1 applications the right ones?",
+     "Are the most serious findings backed by evidence, not just interviews?",
+     "Do ratings look consistent across applications?"
+    ],
+    "twenty": [
+     "Pick three high-rated findings; trace each to evidence, clause, rating rationale, recommendation, owner and date.",
+     "Check one consent finding: was withdrawal actually tested?",
+     "Check log retention and backup statements against configuration evidence.",
+     "Check processors listed against the vendor register."
+    ],
+    "full": [
+     "Completeness of the application inventory and control areas.",
+     "Consistency with flow maps, inventory and gap report.",
+     "Legal accuracy of every clause cited.",
+     "Assumptions where evidence was unavailable.",
+     "Limits of sampling and testing.",
+     "Tone: specific, non-blaming."
+    ],
+    "deep": [
+     {
+      "title": "Testing the application inventory",
+      "text": "Reconcile the list against the CMDB, SSO and identity-provider app lists, cloud subscriptions, finance's SaaS spend, and the data flow maps. Ask: which applications hold personal data but were excluded, and why? A tier 1 list with no SaaS tools is usually incomplete."
+     },
+     {
+      "title": "Testing data flows",
+      "text": "For each tier 1 application, every interface in the assessment must appear in the flow map and the other way round. Check exports, reporting feeds and SDKs specifically."
+     },
+     {
+      "title": "Testing personal data identified",
+      "text": "Compare the data list with the schema. Look for free-text fields holding identity numbers or health details, and for fields not needed for any stated purpose.",
+      "cite": [
+       "s6.1"
+      ]
+     },
+     {
+      "title": "Testing purpose and ground",
+      "text": "Each purpose must have consent or a named s. 7 clause. Treat \"legitimate interest\", \"contract\" or \"business need\" as findings. Check that analytics and marketing are not riding on servicing consent.",
+      "cite": [
+       "s4.1",
+       "s7"
+      ]
+     },
+     {
+      "title": "Testing consent capture",
+      "text": "Ask for a consent record for a sample customer: notice version, timestamp, purposes, channel. Then withdraw consent in a test account and check downstream systems stop within the documented time.",
+      "cite": [
+       "s6.4",
+       "s6.6",
+       "s6.10"
+      ]
+     },
+     {
+      "title": "Testing retention",
+      "text": "Ask for the retention job configuration, not the policy. Search for a closed account older than the retention period in the database, data lake and backups. Check the one-year minimum for logs and data is kept.",
+      "cite": [
+       "s8.7",
+       "r8.3"
+      ]
+     },
+     {
+      "title": "Testing access",
+      "text": "Sample leavers and movers; check removal times. Check privileged and shared accounts, and whether access reviews actually removed anything.",
+      "cite": [
+       "r6.1.b"
+      ]
+     },
+     {
+      "title": "Testing logging",
+      "text": "Check that read access to personal data is logged, not just changes; that logs are protected and reviewed; and that retention is at least one year.",
+      "cite": [
+       "r6.1.c",
+       "r6.1.e"
+      ]
+     },
+     {
+      "title": "Testing processors",
+      "text": "For each vendor with access, check the contract has security provisions and breach notice to the client, and that the vendor's role is right.",
+      "cite": [
+       "s8.2",
+       "r6.1.f"
+      ]
+     },
+     {
+      "title": "Testing transfers",
+      "text": "Record hosting, backup and support countries. Check against any s. 16(1) notification (none so far) and stricter sector rules.",
+      "cite": [
+       "s16.1",
+       "s16.2"
+      ]
+     }
+    ]
+   },
+   "teamQs": [
+    {
+     "q": "How did we choose tier 1 applications?",
+     "good": "Criteria applied to the full inventory: volume, sensitivity, children, exposure, sharing; list agreed with the CIO.",
+     "worry": "\"The client told us which ones.\""
+    },
+    {
+     "q": "Did we test consent withdrawal end to end?",
+     "good": "Yes, in a test account; downstream marketing stopped in two days for three of four systems; the fourth is a finding.",
+     "worry": "\"The owner confirmed it works.\""
+    },
+    {
+     "q": "What evidence supports the log retention finding?",
+     "good": "SIEM and application log configuration screenshots dated during fieldwork.",
+     "worry": "\"The CISO said logs are kept.\""
+    },
+    {
+     "q": "Were test environments checked for production data?",
+     "good": "Yes; masking evidenced for two, not for the third.",
+     "worry": "\"Out of scope.\""
+    },
+    {
+     "q": "How did we calibrate ratings across applications?",
+     "good": "Calibration session with a rating scale based on impact and likelihood; outliers adjusted.",
+     "worry": "\"Each consultant rated their own.\""
+    },
+    {
+     "q": "Which findings share a root cause?",
+     "good": "Grouped: no central consent service causes four findings.",
+     "worry": "\"Every application has its own findings.\""
+    },
+    {
+     "q": "Which vendors can see the data?",
+     "good": "List with role, contract clause, and country.",
+     "worry": "\"The cloud provider only.\""
+    },
+    {
+     "q": "What did we not test, and why?",
+     "good": "Stated limits, with reasons and risk.",
+     "worry": "\"We covered everything.\""
+    },
+    {
+     "q": "Did we search backups and the data lake for erased data?",
+     "good": "Yes, sample searches; data lake copies found.",
+     "worry": "\"Erasure is done in the core system.\""
+    }
+   ],
+   "clientQs": [
+    {
+     "q": "Our ISO 27001 certificate covers security. Why test again?",
+     "a": "Certification shows an information security management system exists. DPDP needs evidence that specific safeguards and privacy controls work in each application: consent enforcement, retention, erasure, logging for a year.",
+     "cite": [
+      "r6.1",
+      "r8.3"
+     ]
+    },
+    {
+     "q": "How many applications must we fix before May 2027?",
+     "a": "All that process personal data must comply, but we prioritise by risk: tier 1 first, then the rest through standard patterns such as a central consent service and common retention jobs."
+    },
+    {
+     "q": "Why is 90-day log retention a finding? CERT-In asks for 180 days.",
+     "a": "Rule 6(1)(e) requires keeping logs and personal data for at least one year for detecting and investigating unauthorised access, unless law requires otherwise. CERT-In's 180 days is a separate obligation; both apply.",
+     "cite": [
+      "r6.1.e",
+      "ext:certin-2022"
+     ]
+    },
+    {
+     "q": "Do we need to delete backups when a customer's data is erased?",
+     "a": "The Act requires erasure once the purpose is served. Immediate deletion from backups is often impractical; the usual approach is to restrict access and let backups expire on a defined cycle. Document the approach; the law does not set a method.",
+     "cite": [
+      "s8.7"
+     ]
+    },
+    {
+     "q": "Can our vendor's assurance report replace your testing?",
+     "a": "It helps for the vendor's controls, but not for how your applications are configured and used. We rely on it where it covers the right scope and period."
+    },
+    {
+     "q": "Are findings rated by law or by risk?",
+     "a": "By risk to individuals and to the organisation, with the clause each finding relates to. A clear breach of a duty with large exposure rates highest."
+    }
+   ],
+   "signoff": [
+    {
+     "item": "Application inventory reconciled with independent sources; exclusions explained.",
+     "stop": true
+    },
+    {
+     "item": "Tier 1 findings backed by evidence, with dates.",
+     "stop": true
+    },
+    {
+     "item": "Each finding has clause, rating, root cause, recommendation, owner and date."
+    },
+    {
+     "item": "Consent withdrawal tested, not just described."
+    },
+    {
+     "item": "Retention, logging and backup findings checked against configuration.",
+     "stop": true
+    },
+    {
+     "item": "Ratings calibrated across applications."
+    },
+    {
+     "item": "Duplicate findings merged by root cause."
+    },
+    {
+     "item": "Processors and hosting countries listed and correct."
+    },
+    {
+     "item": "Legal statements correct (no consent-for-transfer, no legitimate interests).",
+     "stop": true
+    },
+    {
+     "item": "Limits of testing stated."
+    },
+    {
+     "item": "Owners confirmed facts; disagreements recorded."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "cb-aa-1",
+   "day": 10,
+   "part": "B",
+   "topic": "d-appassess",
+   "front": "Rule 6(1) safeguards an application assessment tests.",
+   "back": "Encryption or masking; access control; logs and monitoring; backups; one-year log retention; processor contract terms.",
+   "cite": [
+    "r6.1"
+   ]
+  },
+  {
+   "id": "cb-aa-2",
+   "day": 10,
+   "part": "B",
+   "topic": "d-appassess",
+   "front": "Best single test of consent?",
+   "back": "Withdraw consent in a test account and check downstream systems stop (s. 6(4), 6(6)).",
+   "cite": [
+    "s6.4",
+    "s6.6"
+   ]
+  },
+  {
+   "id": "cb-aa-3",
+   "day": 10,
+   "part": "B",
+   "topic": "d-appassess",
+   "front": "Minimum log retention under the Rules.",
+   "back": "One year, for detection and investigation (Rule 6(1)(e); Rule 8(3)).",
+   "cite": [
+    "r6.1.e",
+    "r8.3"
+   ]
+  },
+  {
+   "id": "cb-aa-4",
+   "day": 10,
+   "part": "B",
+   "topic": "d-appassess",
+   "front": "How to test retention.",
+   "back": "Ask for the job configuration, not the policy; search for an old closed account in the database, data lake and backups.",
+   "tag": "Practice"
+  },
+  {
+   "id": "cb-aa-5",
+   "day": 10,
+   "part": "B",
+   "topic": "d-appassess",
+   "front": "How to test the application inventory.",
+   "back": "Reconcile with CMDB, SSO app lists, cloud subscriptions, SaaS spend and data flow maps.",
+   "tag": "Practice"
+  },
+  {
+   "id": "cb-aa-6",
+   "day": 10,
+   "part": "B",
+   "topic": "d-appassess",
+   "front": "Tiering criteria for applications.",
+   "back": "Volume and sensitivity of personal data, children's data, internet exposure, external sharing.",
+   "tag": "Practice"
+  },
+  {
+   "id": "cb-aa-7",
+   "day": 10,
+   "part": "B",
+   "topic": "d-appassess",
+   "front": "Why merge findings by root cause?",
+   "back": "Avoids inflated counts and duplicated remediation; points to the real fix (for example, a central consent service).",
+   "tag": "Practice"
+  },
+  {
+   "id": "cb-aa-8",
+   "day": 10,
+   "part": "B",
+   "topic": "d-appassess",
+   "front": "Finding: production data in UAT. Which rule?",
+   "back": "Rule 6(1)(a): encryption, obfuscation or masking; plus s. 8(5) reasonable safeguards.",
+   "cite": [
+    "r6.1.a",
+    "s8.5"
+   ]
+  },
+  {
+   "id": "cb-aa-9",
+   "day": 10,
+   "part": "B",
+   "topic": "d-appassess",
+   "front": "Ten control areas of an application assessment.",
+   "back": "Profile; data held; purpose and ground; notice and consent; retention; access; logging; security; processors and transfers; findings.",
+   "tag": "Practice"
+  },
+  {
+   "id": "cb-aa-10",
+   "day": 10,
+   "part": "B",
+   "topic": "d-appassess",
+   "front": "What should application owners confirm?",
+   "back": "Facts, not ratings. Record disagreements.",
+   "tag": "Practice"
+  }
+ ],
+ "labs": [
+  {
+   "id": "lab-aa-1",
+   "deliverable": "d-appassess",
+   "title": "Assessment of a retail loan origination system",
+   "minutes": 20,
+   "context": "**Fictional.** Draft tier 1 application assessment for LoanFlow, the retail loan origination system at Godavari Bank (fictional). Fieldwork ran in January 2027. You are the Partner.",
+   "doc": [
+    {
+     "h": "1. Profile",
+     "segs": [
+      {
+       "id": "s1",
+       "t": "LoanFlow handles applications for personal and home loans: about 4 lakh applications a year, entered by branch staff and through the mobile app."
+      },
+      {
+       "id": "s2",
+       "t": "Hosted in the Bank's Mumbai data centre; DR in Chennai."
+      },
+      {
+       "id": "s3",
+       "t": "Interfaces: core banking, credit bureau, e-sign provider, and a document verification vendor."
+      }
+     ]
+    },
+    {
+     "h": "2. Personal data and purposes",
+     "segs": [
+      {
+       "id": "s4",
+       "t": "Data held: identity and KYC, income and bank statements, employer details, co-applicant data, and a free-text \"remarks\" field."
+      },
+      {
+       "id": "s5",
+       "t": "Purposes: credit decision, loan servicing, and marketing of other products to rejected applicants."
+      },
+      {
+       "id": "s6",
+       "t": "Ground for all purposes: the applicant's consent captured on the application form."
+      },
+      {
+       "id": "s7",
+       "t": "Co-applicants sign the same form and receive the same notice."
+      }
+     ]
+    },
+    {
+     "h": "3. Controls",
+     "segs": [
+      {
+       "id": "s8",
+       "t": "Consent withdrawal: the owner confirmed that withdrawal is recorded in LoanFlow and propagated to the marketing platform; this was not tested."
+      },
+      {
+       "id": "s9",
+       "t": "Retention: rejected applications are kept indefinitely for model training."
+      },
+      {
+       "id": "s10",
+       "t": "Access: roles are defined; the last access review was in March 2026. Twelve leavers sampled; three still had active accounts."
+      },
+      {
+       "id": "s11",
+       "t": "Logging: application logs record changes but not views of customer records; retained for 90 days."
+      },
+      {
+       "id": "s12",
+       "t": "UAT uses a masked copy of production refreshed quarterly; masking script reviewed."
+      },
+      {
+       "id": "s13",
+       "t": "The document verification vendor's contract has no security or breach notification clause."
+      }
+     ]
+    },
+    {
+     "h": "4. Findings summary",
+     "table": {
+      "head": [
+       "#",
+       "Finding",
+       "Rating"
+      ],
+      "rows": [
+       [
+        "F1",
+        {
+         "id": "s14",
+         "t": "Leavers retain access (3 of 12 sampled)"
+        },
+        {
+         "id": "s15",
+         "t": "Low"
+        }
+       ],
+       [
+        "F2",
+        {
+         "id": "c1",
+         "t": "Logs do not capture views and are kept 90 days"
+        },
+        "High"
+       ],
+       [
+        "F3",
+        {
+         "id": "c2",
+         "t": "Indefinite retention of rejected applications"
+        },
+        "High"
+       ],
+       [
+        "F4",
+        {
+         "id": "c3",
+         "t": "Vendor contract lacks security terms"
+        },
+        {
+         "id": "c4",
+         "t": "Medium"
+        }
+       ],
+       [
+        "F5",
+        {
+         "id": "s16",
+         "t": "Consent withdrawal not tested"
+        },
+        {
+         "id": "s17",
+         "t": "Compliant"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "errors": [
+    {
+     "seg": "s5",
+     "sev": "Major",
+     "issue": "Marketing to rejected applicants is listed as a purpose without being treated as a finding.",
+     "why": "It is a separate purpose needing its own, unbundled consent; bundling it into the application consent fails s. 6(1).",
+     "fix": "Raise a finding: separate optional consent for marketing, with notice.",
+     "cite": [
+      "s6.1"
+     ]
+    },
+    {
+     "seg": "s6",
+     "sev": "Critical",
+     "issue": "One form consent for all purposes, including marketing.",
+     "why": "Consent must be specific and limited to necessary data for each purpose; bundled consent is not valid for the marketing purpose.",
+     "fix": "Split consents by purpose; consider s. 7(a) for the core loan application where appropriate, documented.",
+     "cite": [
+      "s6.1",
+      "s7"
+     ]
+    },
+    {
+     "seg": "s9",
+     "sev": "Critical",
+     "issue": "Indefinite retention of rejected applications.",
+     "why": "Erasure is required when the purpose is served unless law requires retention; model training is a new purpose needing its own ground.",
+     "fix": "Set a retention period with legal basis; obtain consent or anonymise for model training.",
+     "cite": [
+      "s8.7"
+     ]
+    },
+    {
+     "seg": "s15",
+     "sev": "Major",
+     "issue": "Leaver access rated Low despite a 25% failure rate.",
+     "why": "Active accounts for leavers are a direct access-control failure under Rule 6(1)(b); rating understates the risk and skews priorities.",
+     "fix": "Rate High; recommend immediate clean-up and an access-review fix.",
+     "cite": [
+      "r6.1.b"
+     ]
+    },
+    {
+     "seg": "s17",
+     "sev": "Critical",
+     "issue": "Untested control rated \"Compliant\".",
+     "why": "Gives false assurance on a core duty (withdrawal under s. 6(4) and processor stop under s. 6(6)).",
+     "fix": "Rate as \"Not tested\"; test before the report is final.",
+     "cite": [
+      "s6.4",
+      "s6.6"
+     ]
+    },
+    {
+     "seg": "s4",
+     "sev": "Minor",
+     "issue": "Free-text remarks field is noted but not assessed.",
+     "why": "Free text often holds sensitive or unnecessary data, such as health or family details.",
+     "fix": "Sample the field and raise a finding if needed.",
+     "tag": "Practice"
+    },
+    {
+     "seg": "s7",
+     "sev": "Minor",
+     "issue": "Co-applicants receive the applicant's notice.",
+     "why": "Co-applicants are separate Data Principals; the notice may not describe their data and purposes accurately.",
+     "fix": "Check the notice covers co-applicants' data and purposes.",
+     "cite": [
+      "s5.1",
+      "r3"
+     ]
+    },
+    {
+     "seg": "s3",
+     "sev": "Minor",
+     "issue": "Interfaces omit the marketing platform that s8 says receives data.",
+     "why": "Inconsistency between sections; the flow map may be incomplete.",
+     "fix": "Add the marketing platform interface and reconcile with the flow map.",
+     "tag": "Practice"
+    }
+   ],
+   "decoys": [
+    {
+     "seg": "s12",
+     "why": "Good control: masked UAT data with a reviewed script meets Rule 6(1)(a) expectations.",
+     "cite": [
+      "r6.1.a"
+     ]
+    },
+    {
+     "seg": "s13",
+     "why": "A correct and important observation (and F4 records it); the rating may be debated but the statement is right.",
+     "cite": [
+      "r6.1.f"
+     ]
+    },
+    {
+     "seg": "s2",
+     "why": "Factual profile information; DR in another Indian city raises no DPDP issue."
+    }
+   ],
+   "modelComment": "**Strong fieldwork, but the conclusions do not yet follow from the evidence.**\n- **Consent and purposes:** marketing to rejected applicants rides on the application consent. That is bundled consent (s. 6(1)). Raise a Critical finding and split the consents.\n- **F5:** withdrawal was not tested, so it cannot be Compliant. Mark it Not tested and test it this week.\n- **F1:** three of twelve leavers still active is High, not Low (Rule 6(1)(b)).\n- **Retention:** indefinite retention for model training is a new purpose without a ground. Keep it Critical and recommend a period plus consent or anonymisation.\n- **Minor:** sample the remarks field; check the co-applicant notice; add the marketing interface to section 1."
+  },
+  {
+   "id": "lab-aa-2",
+   "deliverable": "d-appassess",
+   "title": "Assessment of an insurer's customer portal",
+   "minutes": 20,
+   "context": "**Fictional.** Draft application assessment of MyPolicy, the customer self-service portal of Tapti General Insurance (fictional). Fieldwork in February 2027.",
+   "doc": [
+    {
+     "h": "Scope and method",
+     "segs": [
+      {
+       "id": "n1",
+       "t": "MyPolicy was classified as tier 1 because of its volume of customers and the health data it holds."
+      },
+      {
+       "id": "n2",
+       "t": "Evidence included configuration screenshots, the cloud storage policy export and the SIEM retention settings."
+      },
+      {
+       "id": "n3",
+       "t": "The application owner confirmed the facts in this assessment on 21 February 2027."
+      }
+     ]
+    },
+    {
+     "h": "Profile and data",
+     "segs": [
+      {
+       "id": "s1",
+       "t": "MyPolicy lets 30 lakh customers view policies, renew, file claims and update nominees."
+      },
+      {
+       "id": "s2",
+       "t": "Hosted on a public cloud in the Mumbai region; backups replicated to the Singapore region."
+      },
+      {
+       "id": "s3",
+       "t": "Data includes identity, policy, claims, bank details, nominee details and uploaded medical documents."
+      }
+     ]
+    },
+    {
+     "h": "Purpose and consent",
+     "segs": [
+      {
+       "id": "s4",
+       "t": "Servicing policies relies on consent given when the policy was bought; the portal's own notice was last updated in 2022."
+      },
+      {
+       "id": "s5",
+       "t": "Nominee details are entered by policyholders; nominees receive no notice."
+      },
+      {
+       "id": "s6",
+       "t": "A cookie banner obtains consent for analytics; rejecting it still loads the analytics script."
+      }
+     ]
+    },
+    {
+     "h": "Security and operations",
+     "segs": [
+      {
+       "id": "s7",
+       "t": "Multi-factor authentication is enforced for customers and administrators."
+      },
+      {
+       "id": "s8",
+       "t": "Uploaded medical documents are stored unencrypted in an object storage bucket; access is limited to the claims team."
+      },
+      {
+       "id": "s9",
+       "t": "Security logs are retained for 13 months in the SIEM."
+      },
+      {
+       "id": "s10",
+       "t": "Backups in Singapore require customer consent for cross-border transfer, which the portal does not collect."
+      },
+      {
+       "id": "s11",
+       "t": "Grievances raised through the portal are acknowledged automatically; the published response period is 120 days."
+      }
+     ]
+    },
+    {
+     "h": "Rights",
+     "segs": [
+      {
+       "id": "s12",
+       "t": "Customers can download policy documents but cannot request a summary of their personal data or the list of recipients."
+      },
+      {
+       "id": "s13",
+       "t": "Erasure requests are handled by email to customer service with no tracking."
+      }
+     ]
+    }
+   ],
+   "errors": [
+    {
+     "seg": "s4",
+     "sev": "Major",
+     "issue": "Notice last updated in 2022, before the Rules.",
+     "why": "A notice meeting s. 5 and Rule 3 is needed; existing customers need a s. 5(2) notice as soon as reasonably practicable after commencement.",
+     "fix": "Redesign the notice to Rule 3 and plan s. 5(2) notices.",
+     "cite": [
+      "s5.2",
+      "r3"
+     ]
+    },
+    {
+     "seg": "s6",
+     "sev": "Critical",
+     "issue": "Analytics loads even after the user rejects it.",
+     "why": "Processing without consent, in direct contradiction of the user's choice.",
+     "fix": "Block the script until consent; test.",
+     "cite": [
+      "s6.1",
+      "s6.4"
+     ]
+    },
+    {
+     "seg": "s8",
+     "sev": "Critical",
+     "issue": "Medical documents stored unencrypted.",
+     "why": "Highly sensitive data without encryption is a likely failure of reasonable safeguards; exposure up to ₹250 crore.",
+     "fix": "Encrypt at rest; review bucket policies and access logs.",
+     "cite": [
+      "r6.1.a",
+      "s8.5",
+      "asch.1"
+     ]
+    },
+    {
+     "seg": "s10",
+     "sev": "Major",
+     "issue": "States that cross-border backups need consent.",
+     "why": "Wrong: s. 16(1) restricts only notified countries. The real check is sector rules, such as IRDAI requirements on records kept in India.",
+     "fix": "Correct the statement; check IRDAI requirements for records and data location.",
+     "cite": [
+      "s16.1",
+      "s16.2"
+     ]
+    },
+    {
+     "seg": "s11",
+     "sev": "Major",
+     "issue": "Published grievance response period of 120 days.",
+     "why": "Rule 14(3) caps the period at 90 days.",
+     "fix": "Reduce to 90 days or less.",
+     "cite": [
+      "r14.3"
+     ]
+    },
+    {
+     "seg": "s12",
+     "sev": "Major",
+     "issue": "No way to obtain a summary of data or list of recipients.",
+     "why": "s. 11(1) gives these rights; the portal is the natural channel and Rule 14 requires the means to be published.",
+     "fix": "Add a request route and back-end process.",
+     "cite": [
+      "s11.1",
+      "r14.1"
+     ]
+    },
+    {
+     "seg": "s13",
+     "sev": "Minor",
+     "issue": "Erasure requests by untracked email.",
+     "why": "Requests can be lost and timelines missed; no evidence for the Board.",
+     "fix": "Use a tracked workflow.",
+     "cite": [
+      "s12.3"
+     ]
+    }
+   ],
+   "decoys": [
+    {
+     "seg": "s5",
+     "why": "Raises a real question but is not an error as written: nominees' data is provided by the policyholder, and whether a notice to nominees is required is uncertain. Better recorded as an open point."
+    },
+    {
+     "seg": "s7",
+     "why": "Good control, accurately described."
+    },
+    {
+     "seg": "s9",
+     "why": "Thirteen months exceeds the one-year minimum in Rule 6(1)(e).",
+     "cite": [
+      "r6.1.e"
+     ]
+    }
+   ],
+   "modelComment": "**Two Critical findings need to be escalated now: unencrypted medical documents, and analytics that ignore rejection.**\n- **Encryption:** encrypt medical uploads at rest (Rule 6(1)(a)) and check access logs for past exposure.\n- **Analytics:** block the script until consent is given; test it.\n- **Correct the law:** backups abroad need no consent; check IRDAI record and location rules instead.\n- **Grievance:** 120 days breaches Rule 14(3); maximum 90.\n- **Rights:** add data summary and recipient requests; move erasure to a tracked workflow.\n- **Notice:** update to Rule 3 and plan s. 5(2) notices.\n- **Nominees:** leave as an open question for counsel, not a finding."
+  },
+  {
+   "id": "lab-aa-3",
+   "deliverable": "d-appassess",
+   "title": "Assessment of a broker's trading app",
+   "minutes": 20,
+   "context": "**Fictional.** Draft assessment of the TradeEasy mobile app of Krishna Securities (fictional), February 2027.",
+   "doc": [
+    {
+     "h": "Profile",
+     "segs": [
+      {
+       "id": "s1",
+       "t": "TradeEasy has 12 lakh active clients; it handles onboarding, trading, fund transfers and reports."
+      },
+      {
+       "id": "s2",
+       "t": "Third-party SDKs: crash reporting, product analytics and a marketing attribution SDK."
+      },
+      {
+       "id": "s3",
+       "t": "Hosting: a cloud provider in India; customer support outsourced to a vendor in Manila with read access to client profiles."
+      }
+     ]
+    },
+    {
+     "h": "Assessment",
+     "table": {
+      "head": [
+       "Control area",
+       "Observation",
+       "Rating"
+      ],
+      "rows": [
+       [
+        {
+         "id": "c1",
+         "t": "Data minimisation"
+        },
+        {
+         "id": "s4",
+         "t": "App requests contacts and location permissions at install; neither is used for trading."
+        },
+        {
+         "id": "s5",
+         "t": "Medium"
+        }
+       ],
+       [
+        {
+         "id": "c2",
+         "t": "Consent"
+        },
+        {
+         "id": "s6",
+         "t": "Separate consents for KYC, marketing and analytics; marketing and analytics are optional and unticked."
+        },
+        "Good"
+       ],
+       [
+        {
+         "id": "c3",
+         "t": "Withdrawal"
+        },
+        {
+         "id": "s7",
+         "t": "Withdrawal available in settings in two taps; tested — marketing SDK stopped within 24 hours."
+        },
+        "Good"
+       ],
+       [
+        {
+         "id": "c4",
+         "t": "Processors"
+        },
+        {
+         "id": "s8",
+         "t": "Manila support vendor: contract has security clause; no clause requiring breach notification to the broker."
+        },
+        {
+         "id": "s9",
+         "t": "Low"
+        }
+       ],
+       [
+        {
+         "id": "c5",
+         "t": "Transfers"
+        },
+        {
+         "id": "s10",
+         "t": "Philippines access is a cross-border transfer; permitted unless restricted by notification; SEBI requirements to be checked."
+        },
+        "Note"
+       ],
+       [
+        {
+         "id": "c6",
+         "t": "Logging"
+        },
+        {
+         "id": "s11",
+         "t": "Support vendor access is not logged."
+        },
+        {
+         "id": "s12",
+         "t": "Medium"
+        }
+       ],
+       [
+        {
+         "id": "c7",
+         "t": "Retention"
+        },
+        {
+         "id": "s13",
+         "t": "Client data kept for the period required by securities regulations after account closure, then erased."
+        },
+        "Good"
+       ],
+       [
+        {
+         "id": "c8",
+         "t": "Children"
+        },
+        {
+         "id": "s14",
+         "t": "Not applicable: minors cannot trade."
+        },
+        "N/A"
+       ],
+       [
+        {
+         "id": "c9",
+         "t": "Breach"
+        },
+        {
+         "id": "s15",
+         "t": "Incidents are reported to CERT-In and SEBI; DPDP notification to be considered case by case depending on severity."
+        },
+        {
+         "id": "s16",
+         "t": "Low"
+        }
+       ]
+      ]
+     }
+    }
+   ],
+   "errors": [
+    {
+     "seg": "s5",
+     "sev": "Major",
+     "issue": "Unnecessary contacts and location access rated only Medium and not tied to the law.",
+     "why": "Consent is limited to data necessary for the purpose; collecting unrelated data is a clear breach risk and a reputational issue.",
+     "fix": "Rate High; remove the permissions.",
+     "cite": [
+      "s6.1"
+     ]
+    },
+    {
+     "seg": "s9",
+     "sev": "Major",
+     "issue": "Missing breach notification clause rated Low.",
+     "why": "Without it, the broker may not learn of vendor breaches in time to notify the Board and clients without delay.",
+     "fix": "Rate High; add the clause with a short notification deadline.",
+     "cite": [
+      "s8.6",
+      "r7.1",
+      "r6.1.f"
+     ]
+    },
+    {
+     "seg": "s12",
+     "sev": "Minor",
+     "issue": "Rating understates the issue: unlogged offshore vendor access to client profiles.",
+     "why": "Rule 6(1)(c) expects visibility of access; with offshore access this is at least High.",
+     "fix": "Rate High; enable access logging and review.",
+     "cite": [
+      "r6.1.c"
+     ]
+    },
+    {
+     "seg": "s15",
+     "sev": "Critical",
+     "issue": "DPDP notification treated as depending on severity.",
+     "why": "Every personal data breach must be intimated to the Board and each affected client; there is no threshold.",
+     "fix": "Correct the procedure; notify every breach.",
+     "cite": [
+      "s8.6",
+      "r7"
+     ]
+    },
+    {
+     "seg": "s16",
+     "sev": "Major",
+     "issue": "Breach control rated Low despite a non-compliant procedure.",
+     "why": "A wrong procedure leads to a notice breach, up to ₹200 crore.",
+     "fix": "Rate Critical.",
+     "cite": [
+      "asch.2"
+     ]
+    },
+    {
+     "seg": "s14",
+     "sev": "Minor",
+     "issue": "Children marked not applicable without checking.",
+     "why": "Minors can hold demat accounts operated by guardians in some cases; the assumption should be verified.",
+     "fix": "Verify whether minor accounts exist; if so, assess s. 9.",
+     "cite": [
+      "s9.1"
+     ]
+    }
+   ],
+   "decoys": [
+    {
+     "seg": "s6",
+     "why": "Good practice and correct: separate, optional, unticked consents meet s. 6(1).",
+     "cite": [
+      "s6.1"
+     ]
+    },
+    {
+     "seg": "s7",
+     "why": "Good and tested: easy withdrawal with downstream effect meets s. 6(4).",
+     "cite": [
+      "s6.4"
+     ]
+    },
+    {
+     "seg": "s10",
+     "why": "Correct statement of s. 16(1) and s. 16(2).",
+     "cite": [
+      "s16.1",
+      "s16.2"
+     ]
+    },
+    {
+     "seg": "s13",
+     "why": "Correct: retention required by law is allowed under s. 8(7).",
+     "cite": [
+      "s8.7"
+     ]
+    }
+   ],
+   "modelComment": "**Consent design is a model for other apps. Breach handling and vendor controls are not.**\n- **Breach (Critical):** DPDP has no severity threshold; every breach goes to the Board and each affected client. Fix the procedure and rerate.\n- **Vendor:** add a breach-notification clause and log offshore access; both are High.\n- **Permissions:** remove contacts and location; rerate High under s. 6(1).\n- **Children:** verify minor accounts rather than assume."
+  }
+ ]
+}

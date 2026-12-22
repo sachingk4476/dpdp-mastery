@@ -29,7 +29,7 @@ def main():
     app_files, content_files = collect()
     # meta.json: fill file lists from what exists
     meta = json.loads((CONTENT / "meta.json").read_text(encoding="utf-8"))
-    meta["files"]["banks"] = [f for f in content_files if f.startswith("content/banks/") or f.startswith("content/deliverables/")]
+    meta["files"]["banks"] = [f for f in content_files if f.startswith("content/banks/") or f.startswith("content/partb/")]
     meta["files"]["days"] = [f for f in content_files if f.startswith("content/days/")]
     h = hashlib.sha256()
     for f in app_files + ["sw.js"]:

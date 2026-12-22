@@ -1,0 +1,21 @@
+{
+ "day": 11, "date": "2027-01-02", "theme": "Design and operating deliverables", "status": "ready", "part": "B",
+ "summary": "Seven deliverables that turn the roadmap into working controls: notices and consent, processor contracts, DPIA, retention schedule, breach playbook, rights and grievance workflow, and policies. The core path covers what each is, the law behind it and what goes wrong. Labs and the breach build-order drill are under Go deeper; security safeguards and training are in the deliverable library.",
+ "core": ["d11-rev", "d11-nt", "d11-pr", "d11-dp", "d11-rt", "d11-br", "d11-rg", "d11-gv", "d11-q"],
+ "deeper": ["d11-lab1", "d11-lab2", "d11-lab3", "d11-bo"],
+ "blocks": [
+  {"id": "d11-rev", "type": "revision", "title": "Law revision: your weakest topics", "minutes": 10, "limit": 6},
+  {"id": "d11-nt", "type": "deliverable", "title": "Notices and consent design", "minutes": 10, "ref": "d-notice", "sections": ["what", "why", "defects"]},
+  {"id": "d11-pr", "type": "deliverable", "title": "Processor assessment and contract clauses", "minutes": 10, "ref": "d-processor", "sections": ["what", "why", "defects"]},
+  {"id": "d11-dp", "type": "deliverable", "title": "Data Protection Impact Assessment", "minutes": 10, "ref": "d-dpia", "sections": ["what", "why", "defects"]},
+  {"id": "d11-rt", "type": "deliverable", "title": "Retention and erasure schedule", "minutes": 10, "ref": "d-retention", "sections": ["what", "why", "defects"]},
+  {"id": "d11-br", "type": "deliverable", "title": "Breach response playbook", "minutes": 10, "ref": "d-breach", "sections": ["what", "why", "defects"]},
+  {"id": "d11-rg", "type": "deliverable", "title": "Rights and grievance workflow", "minutes": 10, "ref": "d-rights", "sections": ["what", "why", "defects"]},
+  {"id": "d11-gv", "type": "deliverable", "title": "Privacy governance framework and policies", "minutes": 10, "ref": "d-governance", "sections": ["what", "why", "defects"]},
+  {"id": "d11-q", "type": "quiz", "title": "Day 11 quiz", "minutes": 10, "ref": "q-d11"},
+  {"id": "d11-lab1", "type": "lab", "title": "Review lab: consent notice for a digital lender", "minutes": 15, "ref": "lab-nt-1"},
+  {"id": "d11-lab2", "type": "lab", "title": "Review lab: breach playbook for a fintech", "minutes": 15, "ref": "lab-br-1"},
+  {"id": "d11-lab3", "type": "lab", "title": "Review lab: DPDP clause set for a bank's vendors", "minutes": 15, "ref": "lab-pr-1"},
+  {"id": "d11-bo", "type": "buildorder", "title": "Build order: breach response steps", "minutes": 15, "ref": "bo-2"}
+ ]
+}

@@ -34,14 +34,14 @@ Before every commit: `python tools/check_content.py && python tools/leak_check.p
 - [x] totals: 153 law cards, 102 drills, 24 scenarios, 42 boardroom, 24 mistakes; content/banks/summary.json; mock in law-mock.json (sets mock1–3)
 - [x] check, leak check, build, smoke + flows passed; committed and pushed
 ## Stage 4 — Days 8–12, deliverable library, labs, test, publish
-- [ ] content/deliverables/*.json or banks/deliv-*.json: 18 deliverable lessons (9 parts each), cards ≥8 each (part 'B')
-- [ ] labs: 3 gap report, 3 application assessment, 1 each for other 16, plus 2 final-test labs
-- [ ] consistency + build-order drills; quizzes q-d8..q-d11 (part 'B'); final test (20 Qs + 2 labs)
-- [ ] day08–day12.json (core includes a 10-min revision block)
-- [ ] check, leak check, build, tests, commit, push
+- [x] content/partb/d01–d18 (folder named partb so the deliverables/ ignore rule cannot hide it): 18 deliverable lessons (9 parts each), 148 deliverable cards + 8 project-method cards (156 Part B cards)
+- [x] labs: 22 (3 gap, 3 app assessment, 16 others) + 2 final-test labs (content/partb/partb.json)
+- [x] 3 consistency + 3 build-order drills; quizzes q-d8..q-d11; final test (20 Qs + 2 labs)
+- [x] day08–day12.json (each core path starts with a 10-min law revision block)
+- [x] check --strict, leak check, build, smoke (390/1440) and flows (all 4 widths, incl. lab and consistency) passed; committed and pushed
 ## Stage 5 — Private content from deliverables/ (confirmed) → private/ ; pack tool; ADD-PRIVATE-CONTENT.md
 ## Stage 6 — Section 9 checks (scripts, subagent review, Playwright at 4 widths, offline, schedule dates, leak search)
 ## Stage 7 — Final message
 
 ## Leftover files to delete manually (deletion is blocked in this environment)
-- none yet
+- `docs/content/deliverables/` (19 stale JSON files from before the folder was renamed to `content/partb/`; git-ignored, not precached, not published)

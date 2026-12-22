@@ -1,0 +1,589 @@
+{
+ "deliverables": [
+  {
+   "id": "d-governance",
+   "n": 9,
+   "short": "Governance and policies",
+   "title": "Privacy governance framework and policies",
+   "phase": "Design",
+   "lawBasis": "s. 8(4), s. 8(9), s. 8(10); s. 10 for SDFs; Rules 9, 13, 14",
+   "oneLine": "Sets who is accountable for privacy, how decisions are made, and the policies and standards that everyone follows.",
+   "dependsOn": [
+    "d-roadmap"
+   ],
+   "feeds": [
+    "d-training",
+    "d-rights",
+    "d-breach"
+   ],
+   "what": {
+    "purpose": "Defines privacy roles and committees, decision rights, policies, standards and procedures, metrics and assurance.",
+    "reader": "Board, executive committee, DPO or privacy lead, policy owners, internal audit.",
+    "decision": "Approve the operating model and policy set for privacy."
+   },
+   "why": {
+    "notes": [
+     {
+      "tag": "Law",
+      "text": "A Data Fiduciary shall implement appropriate technical and organisational measures to ensure effective observance of the Act and Rules (s. 8(4)).",
+      "cite": [
+       "s8.4"
+      ]
+     },
+     {
+      "tag": "Law",
+      "text": "Every Fiduciary must publish the business contact information of a DPO, if applicable, or a person able to answer questions on processing (s. 8(9), Rule 9), and establish an effective grievance mechanism (s. 8(10)).",
+      "cite": [
+       "s8.9",
+       "r9",
+       "s8.10"
+      ]
+     },
+     {
+      "tag": "Law",
+      "text": "A notified SDF must appoint a DPO based in India, responsible to the Board of Directors or similar governing body, and an independent data auditor (s. 10(2)).",
+      "cite": [
+       "s10.2"
+      ]
+     },
+     {
+      "tag": "Interpretation",
+      "text": "The Act does not require written policies by name; they are the usual way to show organisational measures under s. 8(4).",
+      "cite": [
+       "s8.4"
+      ]
+     }
+    ]
+   },
+   "how": [
+    {
+     "step": "Inputs",
+     "text": "Gap report, current policies, organisation chart, committee charters, risk framework.",
+     "who": "Manager."
+    },
+    {
+     "step": "Interviews",
+     "text": "Board secretary, General Counsel, CRO, CISO, CHRO, business heads on decision rights.",
+     "who": "Partner and manager."
+    },
+    {
+     "step": "Design",
+     "text": "Operating model: three lines of defence, DPO or privacy lead, privacy champions, committee oversight, escalation.",
+     "who": "Manager with privacy specialist."
+    },
+    {
+     "step": "Drafting",
+     "text": "Privacy policy (internal), standards (notice, consent, retention, breach, rights, vendors, children), procedures, RACI.",
+     "who": "Consultants; specialist reviews."
+    },
+    {
+     "step": "Internal review",
+     "text": "Check each policy statement against the law and against what the client can operate.",
+     "who": "Partner, quality reviewer."
+    },
+    {
+     "step": "Client validation",
+     "text": "Policy owners and Legal review; adjust to existing policy framework.",
+     "who": "Policy owners."
+    },
+    {
+     "step": "Approval",
+     "text": "Board or committee approval of the policy; executive approval of standards.",
+     "who": "Board secretary, sponsor."
+    },
+    {
+     "step": "Rollout",
+     "text": "Publish, communicate, train, and set metrics.",
+     "who": "DPO or privacy lead."
+    }
+   ],
+   "anatomy": [
+    {
+     "section": "Operating model",
+     "must": "Roles, committees, reporting lines, decision rights.",
+     "good": "Privacy lead with direct access to the risk committee.",
+     "weak": "\"Compliance will handle privacy.\""
+    },
+    {
+     "section": "Policy",
+     "must": "Principles and commitments tied to the Act; scope; ownership; review cycle.",
+     "good": "Short, board-approved, cross-referenced to standards.",
+     "weak": "GDPR policy with \"DPDP\" substituted."
+    },
+    {
+     "section": "Standards and procedures",
+     "must": "Detailed rules for each duty area.",
+     "good": "Breach standard says every breach is reported.",
+     "weak": "Breach standard with a risk threshold.",
+     "cite": [
+      "s8.6"
+     ]
+    },
+    {
+     "section": "Published contact and grievance",
+     "must": "Who answers questions; how grievances are handled; response period.",
+     "good": "Contact on website and in every rights response.",
+     "weak": "Generic email with no owner.",
+     "cite": [
+      "r9",
+      "r14.3"
+     ]
+    },
+    {
+     "section": "Metrics and assurance",
+     "must": "KPIs, reporting, internal audit coverage.",
+     "good": "Quarterly dashboard to the risk committee.",
+     "weak": "None."
+    }
+   ],
+   "defects": [
+    {
+     "defect": "GDPR policy copied with legitimate interests and 72-hour risk-based breach notice",
+     "consequence": "Staff follow the wrong rules; breaches go unreported.",
+     "cite": [
+      "s4.1",
+      "s8.6"
+     ]
+    },
+    {
+     "defect": "DPO mandated as legally required when the client is not an SDF",
+     "consequence": "Misstates the law; not harmful if chosen deliberately, but misleading.",
+     "cite": [
+      "s10.2"
+     ]
+    },
+    {
+     "defect": "No published contact person",
+     "consequence": "Breach of s. 8(9) and Rule 9.",
+     "cite": [
+      "s8.9",
+      "r9"
+     ]
+    },
+    {
+     "defect": "Decision rights unclear",
+     "consequence": "Privacy questions stall or get decided by the wrong people."
+    },
+    {
+     "defect": "Policies the client cannot operate",
+     "consequence": "Instant non-compliance with its own policy; worse in an inquiry."
+    },
+    {
+     "defect": "No metrics or reporting",
+     "consequence": "Leadership cannot oversee; drift after the project."
+    },
+    {
+     "defect": "Grievance period above 90 days",
+     "consequence": "Breach of Rule 14(3).",
+     "cite": [
+      "r14.3"
+     ]
+    },
+    {
+     "defect": "Policies not approved at the right level",
+     "consequence": "No authority; ignored."
+    },
+    {
+     "defect": "Children's and vendor standards missing",
+     "consequence": "High-exposure areas without rules.",
+     "cite": [
+      "s9.1",
+      "s8.2"
+     ]
+    }
+   ],
+   "review": {
+    "five": [
+     "Is there a clear owner for privacy with access to the board?",
+     "Is the policy short, approved and accurate?",
+     "Do standards cover every duty area?",
+     "Are metrics defined?"
+    ],
+    "twenty": [
+     "Read the breach and consent standards against the law.",
+     "Check the published contact meets Rule 9.",
+     "Check decision rights for risk acceptance.",
+     "Check the grievance period."
+    ],
+    "full": [
+     "Completeness across duty areas.",
+     "Consistency with the roadmap, playbook and rights workflow.",
+     "Legal accuracy.",
+     "Operability.",
+     "Limits.",
+     "Tone and readability."
+    ]
+   },
+   "teamQs": [
+    {
+     "q": "Which policy statements came from a GDPR template?",
+     "good": "Reviewed line by line; legitimate interests and risk thresholds removed.",
+     "worry": "\"Most of it; the law is similar.\""
+    },
+    {
+     "q": "Is the client an SDF, and does the DPO section say so correctly?",
+     "good": "Not notified; DPO is optional, recommended as a privacy lead.",
+     "worry": "\"DPO is mandatory.\""
+    },
+    {
+     "q": "Who is the published contact?",
+     "good": "Named role, on website and in every rights response.",
+     "worry": "\"privacy@ inbox.\""
+    },
+    {
+     "q": "Who can accept privacy risk?",
+     "good": "Defined thresholds by role.",
+     "worry": "\"Anyone senior.\""
+    },
+    {
+     "q": "Can the client operate these standards on day one?",
+     "good": "Yes; tested with process owners.",
+     "worry": "\"They will grow into them.\""
+    },
+    {
+     "q": "What metrics go to the risk committee?",
+     "good": "Breaches, time to notify, rights requests, vendor remediation, training.",
+     "worry": "\"To be decided.\""
+    },
+    {
+     "q": "Who approves the policy?",
+     "good": "Board or its committee.",
+     "worry": "\"The DPO.\""
+    },
+    {
+     "q": "Are children and vendors covered?",
+     "good": "Dedicated standards.",
+     "worry": "\"In the general policy.\""
+    }
+   ],
+   "clientQs": [
+    {
+     "q": "Do we need a DPO?",
+     "a": "Only if notified as an SDF. Otherwise you must publish a person who can answer questions. Many clients appoint a privacy lead anyway.",
+     "cite": [
+      "s10.2",
+      "s8.9",
+      "r9"
+     ]
+    },
+    {
+     "q": "Can we use our group's GDPR policy?",
+     "a": "As a base, yes, but remove legitimate interests and risk-based breach notice, and add children under 18, Indian retention laws and Rule 14 grievance periods.",
+     "cite": [
+      "s4.1",
+      "s8.6",
+      "r14.3"
+     ]
+    },
+    {
+     "q": "Who should own privacy at board level?",
+     "a": "A board committee, usually risk or audit, with a named executive accountable."
+    },
+    {
+     "q": "How many policies do we need?",
+     "a": "One short policy and a set of standards by duty area. Fewer documents that people follow beat many that nobody reads."
+    },
+    {
+     "q": "How do we show the Board we are governed well?",
+     "a": "Approved policy, clear roles, metrics, and evidence that issues were escalated and fixed.",
+     "cite": [
+      "s33.2"
+     ]
+    }
+   ],
+   "signoff": [
+    {
+     "item": "No GDPR-only concepts (legitimate interests, breach thresholds).",
+     "stop": true
+    },
+    {
+     "item": "DPO statements match SDF status.",
+     "stop": true
+    },
+    {
+     "item": "Published contact meets s. 8(9) and Rule 9.",
+     "stop": true
+    },
+    {
+     "item": "Grievance period ≤ 90 days.",
+     "stop": true
+    },
+    {
+     "item": "Decision rights and risk acceptance thresholds defined."
+    },
+    {
+     "item": "Standards cover every duty area, including children and vendors."
+    },
+    {
+     "item": "Metrics and reporting defined."
+    },
+    {
+     "item": "Policy approved at board or committee level."
+    },
+    {
+     "item": "Operability confirmed with owners."
+    },
+    {
+     "item": "Consistent with playbook and rights workflow."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "cb-gv-1",
+   "day": 11,
+   "part": "B",
+   "topic": "d-governance",
+   "front": "Which provision underpins privacy governance?",
+   "back": "s. 8(4): appropriate technical and organisational measures for effective observance.",
+   "cite": [
+    "s8.4"
+   ]
+  },
+  {
+   "id": "cb-gv-2",
+   "day": 11,
+   "part": "B",
+   "topic": "d-governance",
+   "front": "Contact publication duty.",
+   "back": "Publish business contact of the DPO, if applicable, or a person who can answer questions; mention it in every rights response (s. 8(9), Rule 9).",
+   "cite": [
+    "s8.9",
+    "r9"
+   ]
+  },
+  {
+   "id": "cb-gv-3",
+   "day": 11,
+   "part": "B",
+   "topic": "d-governance",
+   "front": "Who must appoint a DPO?",
+   "back": "Only notified SDFs; based in India and responsible to the board (s. 10(2)).",
+   "cite": [
+    "s10.2"
+   ]
+  },
+  {
+   "id": "cb-gv-4",
+   "day": 11,
+   "part": "B",
+   "topic": "d-governance",
+   "front": "Two GDPR template errors in DPDP policies.",
+   "back": "Legitimate interests; risk-based breach notification.",
+   "cite": [
+    "s4.1",
+    "s8.6"
+   ]
+  },
+  {
+   "id": "cb-gv-5",
+   "day": 11,
+   "part": "B",
+   "topic": "d-governance",
+   "front": "Five parts of a governance framework.",
+   "back": "Operating model; policy; standards and procedures; published contact and grievance; metrics and assurance.",
+   "tag": "Practice"
+  },
+  {
+   "id": "cb-gv-6",
+   "day": 11,
+   "part": "B",
+   "topic": "d-governance",
+   "front": "Maximum grievance response period.",
+   "back": "90 days, published (Rule 14(3)).",
+   "cite": [
+    "r14.3"
+   ]
+  },
+  {
+   "id": "cb-gv-7",
+   "day": 11,
+   "part": "B",
+   "topic": "d-governance",
+   "front": "Why must policies be operable on day one?",
+   "back": "A policy the client breaches immediately is evidence against it in an inquiry.",
+   "tag": "Practice"
+  },
+  {
+   "id": "cb-gv-8",
+   "day": 11,
+   "part": "B",
+   "topic": "d-governance",
+   "front": "Metrics for the risk committee.",
+   "back": "Breaches and time to notify; rights requests and response times; vendor remediation; consent journeys fixed; training completion.",
+   "tag": "Practice"
+  }
+ ],
+ "labs": [
+  {
+   "id": "lab-gv-1",
+   "deliverable": "d-governance",
+   "title": "Privacy policy extract for an asset manager",
+   "minutes": 15,
+   "context": "**Fictional.** Draft internal privacy policy for Kaveri Asset Management (fictional), not notified as an SDF. March 2027.",
+   "doc": [
+    {
+     "h": "Ownership",
+     "segs": [
+      {
+       "id": "n1",
+       "t": "This policy is owned by the Chief Risk Officer and maintained by the privacy lead."
+      },
+      {
+       "id": "n2",
+       "t": "Exceptions require written approval from the privacy lead, recorded in the exceptions log."
+      },
+      {
+       "id": "n3",
+       "t": "Breaches of this policy may lead to disciplinary action."
+      }
+     ]
+    },
+    {
+     "h": "Policy statements",
+     "segs": [
+      {
+       "id": "s1",
+       "t": "1. This policy applies to all digital personal data processed by the Company, including that of investors, distributors' staff, employees and visitors."
+      },
+      {
+       "id": "s2",
+       "t": "2. The Company processes personal data only with consent or for a legitimate use under section 7 of the Act."
+      },
+      {
+       "id": "s3",
+       "t": "3. Where neither applies, the Company may rely on its legitimate interests after a balancing test."
+      },
+      {
+       "id": "s4",
+       "t": "4. As required by law, the Company appoints a Data Protection Officer who reports to the Board."
+      },
+      {
+       "id": "s5",
+       "t": "5. The Company publishes on its website the contact details of the person who can answer questions about processing, and includes them in every response to a rights request."
+      },
+      {
+       "id": "s6",
+       "t": "6. Personal data breaches likely to result in a risk to individuals are notified to the Data Protection Board within 72 hours."
+      },
+      {
+       "id": "s7",
+       "t": "7. Grievances are resolved within the period published on the website, which shall not exceed 120 days."
+      },
+      {
+       "id": "s8",
+       "t": "8. Children are persons under 16; their data is processed with parental consent."
+      },
+      {
+       "id": "s9",
+       "t": "9. Processors are engaged only under written contracts with security provisions."
+      },
+      {
+       "id": "s10",
+       "t": "10. Personal data is erased when the purpose is served, unless retention is required by law."
+      },
+      {
+       "id": "s11",
+       "t": "11. This policy is approved by the Board's Risk Committee and reviewed annually."
+      }
+     ]
+    }
+   ],
+   "errors": [
+    {
+     "seg": "s3",
+     "sev": "Critical",
+     "issue": "Legitimate interests is not a ground under DPDP.",
+     "why": "Authorises unlawful processing across the company.",
+     "fix": "Delete the statement.",
+     "cite": [
+      "s4.1"
+     ]
+    },
+    {
+     "seg": "s4",
+     "sev": "Minor",
+     "issue": "Says a DPO is required by law; the Company is not an SDF.",
+     "why": "Misstates the law; a voluntary DPO is fine if described as a choice.",
+     "fix": "Reword: the Company has chosen to appoint a DPO.",
+     "cite": [
+      "s10.2"
+     ]
+    },
+    {
+     "seg": "s6",
+     "sev": "Critical",
+     "issue": "Risk threshold for breach notice, and only to the Board.",
+     "why": "Every breach must be intimated to the Board and each affected Data Principal; detailed report within 72 hours.",
+     "fix": "Restate per s. 8(6) and Rule 7.",
+     "cite": [
+      "s8.6",
+      "r7"
+     ]
+    },
+    {
+     "seg": "s7",
+     "sev": "Major",
+     "issue": "Allows a grievance period of up to 120 days.",
+     "why": "Rule 14(3) caps it at 90 days.",
+     "fix": "Change to not exceeding 90 days.",
+     "cite": [
+      "r14.3"
+     ]
+    },
+    {
+     "seg": "s8",
+     "sev": "Critical",
+     "issue": "Defines children as under 16.",
+     "why": "Under DPDP a child is under 18; under-18 investors would be processed without verifiable parental consent.",
+     "fix": "Change to under 18; add verifiable consent and s. 9(3) restrictions.",
+     "cite": [
+      "s2.f",
+      "s9.1"
+     ]
+    },
+    {
+     "seg": "s2",
+     "sev": "Minor",
+     "issue": "Uses \"legitimate use\" where the Act says \"certain legitimate uses\".",
+     "why": "Loose wording invites confusion with GDPR's legitimate interests, which s3 then compounds.",
+     "fix": "Use the statutory phrase.",
+     "cite": [
+      "s7"
+     ]
+    }
+   ],
+   "decoys": [
+    {
+     "seg": "s1",
+     "why": "Good scope: covers all categories of Data Principals."
+    },
+    {
+     "seg": "s5",
+     "why": "Correct statement of s. 8(9) and Rule 9.",
+     "cite": [
+      "s8.9",
+      "r9"
+     ]
+    },
+    {
+     "seg": "s9",
+     "why": "Correct: s. 8(2) and Rule 6(1)(f).",
+     "cite": [
+      "s8.2",
+      "r6.1.f"
+     ]
+    },
+    {
+     "seg": "s10",
+     "why": "Correct summary of s. 8(7).",
+     "cite": [
+      "s8.7"
+     ]
+    }
+   ],
+   "modelComment": "**This reads as a GDPR policy. Four statements would make the Company non-compliant if staff followed them.**\n- **Legitimate interests (3):** delete; no such ground exists.\n- **Breach (6):** every breach goes to the Board and each affected person, with no risk threshold.\n- **Children (8):** under 18, not 16; add verifiable parental consent and the s. 9(3) bans.\n- **Grievance (7):** maximum 90 days.\n- **Minor:** say a DPO is a choice, not a legal requirement; use \"certain legitimate uses\"."
+  }
+ ]
+}

@@ -1,0 +1,627 @@
+{
+ "deliverables": [
+  {
+   "id": "d-breach",
+   "n": 15,
+   "short": "Breach playbook",
+   "title": "Breach response playbook",
+   "phase": "Implement",
+   "lawBasis": "s. 2(u), s. 8(6); Rule 7; CERT-In 2022 and sector rules",
+   "oneLine": "Sets out how the client detects, assesses, contains and reports personal data breaches to the Board, each affected person and other regulators.",
+   "dependsOn": [
+    "d-governance",
+    "d-processor",
+    "d-security"
+   ],
+   "feeds": [
+    "d-training"
+   ],
+   "what": {
+    "purpose": "Roles, triggers, timelines, decision steps, templates and evidence requirements for every personal data breach.",
+    "reader": "Incident response team, CISO, DPO, Legal, communications, customer service.",
+    "decision": "Approve the procedure and authorise the team to act within it."
+   },
+   "why": {
+    "notes": [
+     {
+      "tag": "Law",
+      "text": "A personal data breach is any unauthorised processing or accidental disclosure, acquisition, sharing, use, alteration, destruction or loss of access to personal data that compromises its confidentiality, integrity or availability (s. 2(u)).",
+      "cite": [
+       "s2.u"
+      ]
+     },
+     {
+      "tag": "Law",
+      "text": "In the event of a breach, the Fiduciary must intimate the Board and each affected Data Principal (s. 8(6)). Rule 7(1) sets the content for individuals; Rule 7(2) requires intimation to the Board without delay and a detailed report within 72 hours of becoming aware, or a longer period the Board allows on written request.",
+      "cite": [
+       "s8.6",
+       "r7.1",
+       "r7.2"
+      ]
+     },
+     {
+      "tag": "Law",
+      "text": "Failure to give the Board or Data Principals intimation of a breach carries a penalty of up to ₹200 crore (Schedule item 2).",
+      "cite": [
+       "asch.2"
+      ]
+     },
+     {
+      "tag": "Interpretation",
+      "text": "CERT-In's six-hour reporting of specified incidents and sector reporting duties apply in parallel; the playbook must run them together.",
+      "cite": [
+       "ext:certin-2022"
+      ]
+     }
+    ]
+   },
+   "how": [
+    {
+     "step": "Inputs",
+     "text": "Existing incident response plans, CERT-In and sector procedures, contracts, flow maps.",
+     "who": "Consultant with CISO's team."
+    },
+    {
+     "step": "Workshops",
+     "text": "Walk through scenarios with SOC, IT, Legal, DPO, communications and customer service.",
+     "who": "Manager facilitates."
+    },
+    {
+     "step": "Design",
+     "text": "Single intake for all breaches (cyber and non-cyber); decision tree; clocks; roles; regulator matrix.",
+     "who": "Privacy and security specialists."
+    },
+    {
+     "step": "Templates",
+     "text": "Board intimation, 72-hour report, customer notice with Rule 7(1) contents, extension request, internal log.",
+     "who": "Consultants; Legal reviews."
+    },
+    {
+     "step": "Integration",
+     "text": "Processor notice clauses, CERT-In and sector reporting, evidence preservation.",
+     "who": "Manager with procurement and CISO."
+    },
+    {
+     "step": "Internal review",
+     "text": "Check every step against s. 8(6) and Rule 7; check no thresholds.",
+     "who": "Partner."
+    },
+    {
+     "step": "Tabletop exercise",
+     "text": "Test with a realistic scenario; fix gaps.",
+     "who": "Client team with facilitator."
+    },
+    {
+     "step": "Sign-off",
+     "text": "Approved by the risk committee; owners trained.",
+     "who": "CRO, DPO."
+    }
+   ],
+   "anatomy": [
+    {
+     "section": "Scope and definitions",
+     "must": "Statutory breach definition; covers non-cyber events (misdirected email, lost files).",
+     "good": "Examples of everyday breaches.",
+     "weak": "Cyber incidents only.",
+     "cite": [
+      "s2.u"
+     ]
+    },
+    {
+     "section": "Roles",
+     "must": "Incident lead, DPO, Legal, communications, customer service, executive decision-maker.",
+     "good": "Named deputies and 24×7 contacts.",
+     "weak": "\"IT will handle.\""
+    },
+    {
+     "section": "Clock and decisions",
+     "must": "When awareness starts; intimation to the Board without delay; 72-hour report; customer notice without delay.",
+     "good": "States the working definition of awareness.",
+     "weak": "\"Report high-risk breaches within 72 hours.\"",
+     "cite": [
+      "r7.2"
+     ]
+    },
+    {
+     "section": "Regulator matrix",
+     "must": "Board, CERT-In, sector regulators, police where needed.",
+     "good": "Timelines per regulator in one table.",
+     "weak": "Only CERT-In.",
+     "cite": [
+      "ext:certin-2022"
+     ]
+    },
+    {
+     "section": "Templates",
+     "must": "Rule 7(1) customer content; Rule 7(2) report content.",
+     "good": "Plain-language customer notice with safety steps and a contact.",
+     "weak": "Legalistic notice.",
+     "cite": [
+      "r7.1",
+      "r7.2"
+     ]
+    },
+    {
+     "section": "Evidence and lessons",
+     "must": "Log of decisions and timings; root cause; mitigation.",
+     "good": "Supports s. 33(2) mitigation evidence.",
+     "weak": "None.",
+     "cite": [
+      "s33.2"
+     ]
+    }
+   ],
+   "defects": [
+    {
+     "defect": "Risk or harm threshold before notifying",
+     "consequence": "Most breaches go unreported; ₹200 crore head.",
+     "cite": [
+      "s8.6",
+      "asch.2"
+     ]
+    },
+    {
+     "defect": "Only cyber incidents in scope",
+     "consequence": "Misdirected emails and lost files unreported.",
+     "cite": [
+      "s2.u"
+     ]
+    },
+    {
+     "defect": "Customers notified only if the Board agrees",
+     "consequence": "The duty is the Fiduciary's and immediate.",
+     "cite": [
+      "r7.1"
+     ]
+    },
+    {
+     "defect": "72 hours treated as the deadline for the first Board intimation",
+     "consequence": "The first intimation is without delay; 72 hours is for the detailed report.",
+     "cite": [
+      "r7.2"
+     ]
+    },
+    {
+     "defect": "No processor notice route",
+     "consequence": "Clock runs before the client knows.",
+     "cite": [
+      "r6.1.f"
+     ]
+    },
+    {
+     "defect": "Customer notice missing safety steps or contact",
+     "consequence": "Fails Rule 7(1).",
+     "cite": [
+      "r7.1"
+     ]
+    },
+    {
+     "defect": "No decision log",
+     "consequence": "Cannot evidence timeliness or mitigation."
+    },
+    {
+     "defect": "CERT-In and Board processes run separately",
+     "consequence": "Inconsistent facts to regulators."
+    },
+    {
+     "defect": "Not tested",
+     "consequence": "Fails under pressure."
+    }
+   ],
+   "review": {
+    "five": [
+     "Does every breach go to the Board and each affected person?",
+     "Are non-cyber events covered?",
+     "Are clocks right?",
+     "Has it been tested?"
+    ],
+    "twenty": [
+     "Read the decision tree for thresholds.",
+     "Check the customer template against Rule 7(1).",
+     "Check the 72-hour report template against Rule 7(2).",
+     "Check processor notice and CERT-In integration."
+    ],
+    "full": [
+     "Completeness of roles and scenarios.",
+     "Consistency with policies and contracts.",
+     "Legal accuracy.",
+     "Assumptions on awareness.",
+     "Limits.",
+     "Tone of customer notices."
+    ]
+   },
+   "teamQs": [
+    {
+     "q": "Is there any threshold before we notify?",
+     "good": "No; every breach is intimated.",
+     "worry": "\"Only if there is risk.\""
+    },
+    {
+     "q": "Does a misdirected email trigger the playbook?",
+     "good": "Yes, with an example in the playbook.",
+     "worry": "\"That is not a cyber incident.\""
+    },
+    {
+     "q": "When does the 72-hour clock start?",
+     "good": "On becoming aware; working definition documented as an assumption.",
+     "worry": "\"When forensics confirm.\""
+    },
+    {
+     "q": "What does the customer notice contain?",
+     "good": "The Rule 7(1) items: description, consequences, mitigation, safety steps, contact.",
+     "worry": "\"A short apology.\""
+    },
+    {
+     "q": "How do processors tell us?",
+     "good": "Contract clause with a short deadline and a 24×7 contact.",
+     "worry": "\"They will email.\""
+    },
+    {
+     "q": "How do we align CERT-In and the Board?",
+     "good": "One incident record feeds both.",
+     "worry": "\"Different teams.\""
+    },
+    {
+     "q": "Who decides to notify?",
+     "good": "Named executive within the playbook; no veto on statutory duties.",
+     "worry": "\"The CEO decides whether to tell customers.\""
+    },
+    {
+     "q": "When was it last tested?",
+     "good": "Tabletop with results and fixes.",
+     "worry": "\"Not yet.\""
+    }
+   ],
+   "clientQs": [
+    {
+     "q": "Do we report a breach that affects only ten customers?",
+     "a": "Yes. There is no threshold; the Board and each affected customer must be informed.",
+     "cite": [
+      "s8.6",
+      "r7"
+     ]
+    },
+    {
+     "q": "Do we have 72 hours to tell the Board?",
+     "a": "No. Intimate without delay; the detailed report is due within 72 hours of becoming aware, unless the Board allows longer on written request.",
+     "cite": [
+      "r7.2"
+     ]
+    },
+    {
+     "q": "We already report to CERT-In. Is that enough?",
+     "a": "No. CERT-In reporting is separate. The Board and individuals must be told under DPDP.",
+     "cite": [
+      "ext:certin-2022",
+      "s8.6"
+     ]
+    },
+    {
+     "q": "Can we wait until we know the full impact?",
+     "a": "No. Intimate what you know without delay and update in the detailed report.",
+     "cite": [
+      "r7.2"
+     ]
+    },
+    {
+     "q": "What reduces the penalty if it happens?",
+     "a": "Timely, effective mitigation and full cooperation, which the Board considers under s. 33(2). Good records help prove it.",
+     "cite": [
+      "s33.2"
+     ]
+    }
+   ],
+   "signoff": [
+    {
+     "item": "No threshold: every breach to the Board and each affected person.",
+     "stop": true
+    },
+    {
+     "item": "Non-cyber breaches in scope.",
+     "stop": true
+    },
+    {
+     "item": "Clocks correct: without delay; 72-hour report; extension route.",
+     "stop": true
+    },
+    {
+     "item": "Customer template meets Rule 7(1).",
+     "stop": true
+    },
+    {
+     "item": "Board report template meets Rule 7(2)."
+    },
+    {
+     "item": "Processor notice route defined."
+    },
+    {
+     "item": "CERT-In and sector reporting integrated."
+    },
+    {
+     "item": "Roles with deputies and 24×7 contacts."
+    },
+    {
+     "item": "Decision log required."
+    },
+    {
+     "item": "Tested by tabletop."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "cb-br-1",
+   "day": 11,
+   "part": "B",
+   "topic": "d-breach",
+   "front": "Breach intimation to the Board: timing.",
+   "back": "Without delay; detailed report within 72 hours of becoming aware, or longer if the Board allows on written request.",
+   "cite": [
+    "r7.2"
+   ]
+  },
+  {
+   "id": "cb-br-2",
+   "day": 11,
+   "part": "B",
+   "topic": "d-breach",
+   "front": "Customer notice contents (Rule 7(1)).",
+   "back": "Description of the breach; likely consequences; mitigation done; safety steps; contact person.",
+   "cite": [
+    "r7.1"
+   ]
+  },
+  {
+   "id": "cb-br-3",
+   "day": 11,
+   "part": "B",
+   "topic": "d-breach",
+   "front": "Threshold for DPDP breach notice.",
+   "back": "None: every breach is intimated to the Board and each affected person.",
+   "cite": [
+    "s8.6"
+   ]
+  },
+  {
+   "id": "cb-br-4",
+   "day": 11,
+   "part": "B",
+   "topic": "d-breach",
+   "front": "Is a misdirected email a breach?",
+   "back": "Yes: accidental disclosure compromising confidentiality (s. 2(u)).",
+   "cite": [
+    "s2.u"
+   ]
+  },
+  {
+   "id": "cb-br-5",
+   "day": 11,
+   "part": "B",
+   "topic": "d-breach",
+   "front": "Penalty for failing to notify.",
+   "back": "Up to ₹200 crore (Schedule item 2).",
+   "cite": [
+    "asch.2"
+   ]
+  },
+  {
+   "id": "cb-br-6",
+   "day": 11,
+   "part": "B",
+   "topic": "d-breach",
+   "front": "CERT-In vs DPDP.",
+   "back": "CERT-In: six hours for specified incidents; DPDP: Board and individuals. Both apply.",
+   "cite": [
+    "ext:certin-2022",
+    "s8.6"
+   ]
+  },
+  {
+   "id": "cb-br-7",
+   "day": 11,
+   "part": "B",
+   "topic": "d-breach",
+   "front": "Why keep a decision log?",
+   "back": "To evidence timeliness and mitigation under s. 33(2).",
+   "cite": [
+    "s33.2"
+   ]
+  },
+  {
+   "id": "cb-br-8",
+   "day": 11,
+   "part": "B",
+   "topic": "d-breach",
+   "front": "Six parts of a breach playbook.",
+   "back": "Scope and definitions; roles; clock and decisions; regulator matrix; templates; evidence and lessons.",
+   "tag": "Practice"
+  }
+ ],
+ "labs": [
+  {
+   "id": "lab-br-1",
+   "deliverable": "d-breach",
+   "title": "Breach playbook extract for a fintech",
+   "minutes": 15,
+   "context": "**Fictional.** Draft breach playbook for Bhima Pay (fictional), March 2027.",
+   "doc": [
+    {
+     "h": "Scope",
+     "segs": [
+      {
+       "id": "s1",
+       "t": "This playbook covers cyber security incidents detected by the Security Operations Centre."
+      },
+      {
+       "id": "s2",
+       "t": "A personal data breach means any unauthorised processing or accidental disclosure, sharing, alteration or loss of access to personal data that compromises its confidentiality, integrity or availability."
+      }
+     ]
+    },
+    {
+     "h": "Roles",
+     "segs": [
+      {
+       "id": "n1",
+       "t": "The incident lead is the Head of Security Operations; the DPO is the deputy."
+      },
+      {
+       "id": "n2",
+       "t": "Legal and communications join the response for any breach affecting customers."
+      },
+      {
+       "id": "n3",
+       "t": "A 24×7 incident desk number is published on the intranet."
+      }
+     ]
+    },
+    {
+     "h": "Decision and timelines",
+     "segs": [
+      {
+       "id": "s3",
+       "t": "Step 1: The incident lead assesses whether the breach is likely to cause significant harm. If not, no notification is required."
+      },
+      {
+       "id": "s4",
+       "t": "Step 2: CERT-In is notified within six hours of noticing a reportable incident."
+      },
+      {
+       "id": "s5",
+       "t": "Step 3: The Data Protection Board is first informed within 72 hours."
+      },
+      {
+       "id": "s6",
+       "t": "Step 4: Customers are notified after the Board confirms that notification is needed."
+      },
+      {
+       "id": "s7",
+       "t": "Step 5: If the detailed report cannot be completed in 72 hours, the DPO requests an extension from the Board in writing before the deadline."
+      }
+     ]
+    },
+    {
+     "h": "Customer notice template",
+     "segs": [
+      {
+       "id": "s8",
+       "t": "We are writing to tell you about an incident affecting your data. We have contained the issue."
+      },
+      {
+       "id": "s9",
+       "t": "Please be alert to calls or messages asking for your OTP or PIN, and check your account statements."
+      },
+      {
+       "id": "s10",
+       "t": "Contact: grievance@example.in, 1800-000-000."
+      }
+     ]
+    },
+    {
+     "h": "Records",
+     "segs": [
+      {
+       "id": "s11",
+       "t": "Every decision, time and person involved is recorded in the incident log."
+      }
+     ]
+    }
+   ],
+   "errors": [
+    {
+     "seg": "s1",
+     "sev": "Major",
+     "issue": "Scope limited to cyber incidents from the SOC.",
+     "why": "Misdirected emails, lost files and staff misuse are breaches too.",
+     "fix": "Cover all personal data breaches with a single intake.",
+     "cite": [
+      "s2.u"
+     ]
+    },
+    {
+     "seg": "s3",
+     "sev": "Critical",
+     "issue": "Significant-harm threshold.",
+     "why": "Every breach must be intimated; no threshold exists.",
+     "fix": "Remove; assess to inform content, not whether to notify.",
+     "cite": [
+      "s8.6",
+      "r7"
+     ]
+    },
+    {
+     "seg": "s5",
+     "sev": "Critical",
+     "issue": "First Board intimation within 72 hours.",
+     "why": "First intimation is without delay; 72 hours is for the detailed report.",
+     "fix": "Intimate without delay; detailed report within 72 hours.",
+     "cite": [
+      "r7.2"
+     ]
+    },
+    {
+     "seg": "s6",
+     "sev": "Critical",
+     "issue": "Customers notified only after Board confirmation.",
+     "why": "The Fiduciary must intimate each affected person without delay; the Board does not decide this.",
+     "fix": "Notify customers in parallel, without delay.",
+     "cite": [
+      "r7.1"
+     ]
+    },
+    {
+     "seg": "s8",
+     "sev": "Major",
+     "issue": "Template lacks description, likely consequences and mitigation detail.",
+     "why": "Rule 7(1) requires these items.",
+     "fix": "Add a description of the breach (nature, extent and timing), its likely consequences for the customer, and the mitigation measures taken.",
+     "cite": [
+      "r7.1"
+     ]
+    },
+    {
+     "seg": "s10",
+     "sev": "Minor",
+     "issue": "Contact is a generic grievance inbox, not a person able to answer about the breach.",
+     "why": "Rule 7(1) requires business contact information of a person who can respond on the Fiduciary's behalf.",
+     "fix": "Name a responsible contact or role.",
+     "cite": [
+      "r7.1"
+     ]
+    }
+   ],
+   "decoys": [
+    {
+     "seg": "s2",
+     "why": "Accurate paraphrase of s. 2(u).",
+     "cite": [
+      "s2.u"
+     ]
+    },
+    {
+     "seg": "s4",
+     "why": "Correct: CERT-In's six hours.",
+     "cite": [
+      "ext:certin-2022"
+     ]
+    },
+    {
+     "seg": "s7",
+     "why": "Correct: Rule 7(2)(b) allows a longer period on written request.",
+     "cite": [
+      "r7.2"
+     ]
+    },
+    {
+     "seg": "s9",
+     "why": "Good: safety steps as Rule 7(1) requires.",
+     "cite": [
+      "r7.1"
+     ]
+    }
+   ],
+   "modelComment": "**Steps 1, 3 and 4 would breach Rule 7 on almost every incident.**\n- **Threshold (Step 1):** remove it; every breach is intimated.\n- **Board timing (Step 3):** without delay first; 72 hours is the detailed report.\n- **Customers (Step 4):** notify without delay; the Board does not approve it.\n- **Scope:** include non-cyber breaches.\n- **Template:** add description, likely consequences and mitigation, and a responsible contact."
+  }
+ ]
+}

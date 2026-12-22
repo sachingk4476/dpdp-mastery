@@ -1,0 +1,632 @@
+{
+ "deliverables": [
+  {
+   "id": "d-security",
+   "n": 13,
+   "short": "Security safeguards",
+   "title": "Security safeguards assessment",
+   "phase": "Design",
+   "lawBasis": "s. 8(5); Rule 6",
+   "oneLine": "Tests whether the client's security controls meet the reasonable safeguards in s. 8(5) and the Rule 6 minimums for personal data.",
+   "dependsOn": [
+    "d-flows",
+    "d-roadmap"
+   ],
+   "feeds": [
+    "d-breach",
+    "d-risk"
+   ],
+   "what": {
+    "purpose": "Maps existing security controls to each Rule 6(1) safeguard for personal data, tests effectiveness, and recommends improvements.",
+    "reader": "CISO, CIO, DPO, risk committee.",
+    "decision": "Approve security improvements needed to defend a \"reasonable safeguards\" position."
+   },
+   "why": {
+    "notes": [
+     {
+      "tag": "Law",
+      "text": "A Data Fiduciary shall protect personal data in its possession or under its control, including processing by a Processor, by taking reasonable security safeguards to prevent personal data breach (s. 8(5)).",
+      "cite": [
+       "s8.5"
+      ]
+     },
+     {
+      "tag": "Law",
+      "text": "Rule 6(1) sets minimum safeguards: encryption, obfuscation, masking or virtual tokens; access control; visibility of access through logs, monitoring and review; continued processing through backups; retention of logs and personal data for one year; processor contract provisions; and technical and organisational measures for observance.",
+      "cite": [
+       "r6.1"
+      ]
+     },
+     {
+      "tag": "Law",
+      "text": "Failure to take reasonable security safeguards carries the highest penalty head: up to ₹250 crore (Schedule item 1).",
+      "cite": [
+       "asch.1"
+      ]
+     }
+    ]
+   },
+   "how": [
+    {
+     "step": "Inputs",
+     "text": "Security policies, ISO or SOC reports, risk assessments, flow maps, gap findings.",
+     "who": "Security consultant."
+    },
+    {
+     "step": "Mapping",
+     "text": "Map existing controls to each Rule 6(1) clause for personal data systems.",
+     "who": "Security consultant."
+    },
+    {
+     "step": "Interviews",
+     "text": "CISO, IAM, SOC, infrastructure, application teams.",
+     "who": "Security consultants."
+    },
+    {
+     "step": "Testing",
+     "text": "Sample access reviews, log settings and retention, encryption configuration, backup restores, masking in non-production.",
+     "who": "Security consultants with client staff."
+    },
+    {
+     "step": "Analysis",
+     "text": "Effectiveness rating per clause; gaps with root causes.",
+     "who": "Senior security consultant."
+    },
+    {
+     "step": "Drafting",
+     "text": "Clause-by-clause assessment and recommendations.",
+     "who": "Consultants."
+    },
+    {
+     "step": "Internal review",
+     "text": "Check evidence and legal mapping.",
+     "who": "Partner and specialist."
+    },
+    {
+     "step": "Sign-off",
+     "text": "CISO accepts; actions to roadmap.",
+     "who": "CISO."
+    }
+   ],
+   "anatomy": [
+    {
+     "section": "Scope",
+     "must": "Systems and processors holding personal data.",
+     "good": "Linked to flow maps.",
+     "weak": "Whole enterprise with no focus."
+    },
+    {
+     "section": "Clause mapping",
+     "must": "Each Rule 6(1) clause with controls and evidence.",
+     "good": "Clause (e) shows one-year retention evidence.",
+     "weak": "ISO control numbers only.",
+     "cite": [
+      "r6.1"
+     ]
+    },
+    {
+     "section": "Effectiveness",
+     "must": "Test results, not design statements.",
+     "good": "Sampled leavers removed within SLA.",
+     "weak": "\"Policy in place.\""
+    },
+    {
+     "section": "Processor coverage",
+     "must": "How safeguards reach processors.",
+     "good": "Contract clauses and assurance reports.",
+     "weak": "Silent.",
+     "cite": [
+      "s8.5",
+      "r6.1.f"
+     ]
+    },
+    {
+     "section": "Recommendations",
+     "must": "Prioritised, owned, dated.",
+     "good": "Linked to gaps and roadmap.",
+     "weak": "Generic best practice list."
+    }
+   ],
+   "defects": [
+    {
+     "defect": "Log retention under one year accepted",
+     "consequence": "Breach of Rule 6(1)(e).",
+     "cite": [
+      "r6.1.e"
+     ]
+    },
+    {
+     "defect": "ISO certification treated as proof of compliance",
+     "consequence": "False assurance."
+    },
+    {
+     "defect": "Processors not covered",
+     "consequence": "s. 8(5) covers processing by processors.",
+     "cite": [
+      "s8.5"
+     ]
+    },
+    {
+     "defect": "Design assessed, not effectiveness",
+     "consequence": "Controls that fail in practice are rated as working."
+    },
+    {
+     "defect": "Read access to personal data not logged",
+     "consequence": "Cannot detect insider misuse; weak Rule 6(1)(c).",
+     "cite": [
+      "r6.1.c"
+     ]
+    },
+    {
+     "defect": "Production data in non-production",
+     "consequence": "Unprotected copies.",
+     "cite": [
+      "r6.1.a"
+     ]
+    },
+    {
+     "defect": "Backups untested",
+     "consequence": "Continued processing claim unsupported.",
+     "cite": [
+      "r6.1.d"
+     ]
+    },
+    {
+     "defect": "Statement that a breach proves unreasonable safeguards",
+     "consequence": "Wrong test; the question is whether safeguards were reasonable."
+    },
+    {
+     "defect": "CERT-In and DPDP requirements conflated",
+     "consequence": "Wrong timelines and retention periods.",
+     "cite": [
+      "ext:certin-2022"
+     ]
+    }
+   ],
+   "review": {
+    "five": [
+     "Is each Rule 6(1) clause addressed?",
+     "Is effectiveness tested?",
+     "Are processors covered?",
+     "Are the biggest gaps clear?"
+    ],
+    "twenty": [
+     "Check log retention evidence.",
+     "Check one access test.",
+     "Check masking in non-production.",
+     "Check processor contract coverage."
+    ],
+    "full": [
+     "Completeness.",
+     "Consistency with application assessments.",
+     "Legal accuracy.",
+     "Assumptions.",
+     "Limits.",
+     "Tone."
+    ]
+   },
+   "teamQs": [
+    {
+     "q": "Where is the evidence for one-year log retention?",
+     "good": "SIEM and application configuration screenshots.",
+     "worry": "\"CISO confirmed.\""
+    },
+    {
+     "q": "Do we log reads, not just changes?",
+     "good": "Yes for tier 1 systems; gaps listed.",
+     "worry": "\"Change logs are enough.\""
+    },
+    {
+     "q": "How did we cover processors?",
+     "good": "Contract clauses plus assurance reports for tier 1.",
+     "worry": "\"Out of scope.\""
+    },
+    {
+     "q": "When was a backup restore last tested?",
+     "good": "Date and result.",
+     "worry": "\"Backups run nightly.\""
+    },
+    {
+     "q": "Is non-production masked?",
+     "good": "Evidence for each tier 1 system.",
+     "worry": "\"Usually.\""
+    },
+    {
+     "q": "How do CERT-In and DPDP differ for logs?",
+     "good": "180 days vs one year; both apply.",
+     "worry": "\"Same thing.\""
+    },
+    {
+     "q": "Did we rely on ISO?",
+     "good": "As input; tested key controls ourselves.",
+     "worry": "\"Yes, they are certified.\""
+    },
+    {
+     "q": "Which gaps matter most?",
+     "good": "Ranked by exposure and harm.",
+     "worry": "Unranked list."
+    }
+   ],
+   "clientQs": [
+    {
+     "q": "If we are breached, will we be fined?",
+     "a": "Not automatically. The Board asks whether reasonable safeguards were taken. Strong, evidenced Rule 6 controls are your defence.",
+     "cite": [
+      "s8.5",
+      "r6.1"
+     ]
+    },
+    {
+     "q": "Is our ISO certificate enough?",
+     "a": "It helps, but Rule 6 has specific points, such as one-year log retention and processor contract terms, that certification may not test.",
+     "cite": [
+      "r6.1"
+     ]
+    },
+    {
+     "q": "How long must we keep logs?",
+     "a": "At least one year under Rule 6(1)(e), unless another law requires longer; CERT-In's 180 days applies separately.",
+     "cite": [
+      "r6.1.e",
+      "ext:certin-2022"
+     ]
+    },
+    {
+     "q": "Are we responsible for our vendors' security?",
+     "a": "Yes, for processing done on your behalf.",
+     "cite": [
+      "s8.5",
+      "s8.1"
+     ]
+    },
+    {
+     "q": "Does the law name specific technologies?",
+     "a": "It names measures such as encryption, masking and access control, not products.",
+     "cite": [
+      "r6.1"
+     ]
+    }
+   ],
+   "signoff": [
+    {
+     "item": "Every Rule 6(1) clause assessed.",
+     "stop": true
+    },
+    {
+     "item": "Effectiveness tested for key controls.",
+     "stop": true
+    },
+    {
+     "item": "Log retention evidence at one year or more."
+    },
+    {
+     "item": "Processors covered.",
+     "stop": true
+    },
+    {
+     "item": "CERT-In and DPDP requirements distinguished.",
+     "stop": true
+    },
+    {
+     "item": "Recommendations prioritised, owned, dated."
+    },
+    {
+     "item": "Consistent with application assessments."
+    },
+    {
+     "item": "No claim that a breach alone proves unreasonable safeguards."
+    },
+    {
+     "item": "Limits stated."
+    },
+    {
+     "item": "CISO acceptance recorded."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "cb-sc-1",
+   "day": 11,
+   "part": "B",
+   "topic": "d-security",
+   "front": "Rule 6(1) safeguards (a)–(g).",
+   "back": "(a) encryption, masking, tokens; (b) access control; (c) visibility via logs and review; (d) backups for continued processing; (e) one-year logs and data; (f) processor contract terms; (g) technical and organisational measures.",
+   "cite": [
+    "r6.1"
+   ]
+  },
+  {
+   "id": "cb-sc-2",
+   "day": 11,
+   "part": "B",
+   "topic": "d-security",
+   "front": "Penalty head for security failure.",
+   "back": "Up to ₹250 crore (Schedule item 1).",
+   "cite": [
+    "asch.1"
+   ]
+  },
+  {
+   "id": "cb-sc-3",
+   "day": 11,
+   "part": "B",
+   "topic": "d-security",
+   "front": "Does a breach prove unreasonable safeguards?",
+   "back": "No; the test is whether reasonable safeguards were taken.",
+   "cite": [
+    "s8.5"
+   ]
+  },
+  {
+   "id": "cb-sc-4",
+   "day": 11,
+   "part": "B",
+   "topic": "d-security",
+   "front": "Log retention: DPDP vs CERT-In.",
+   "back": "One year (Rule 6(1)(e)) vs 180 days (CERT-In 2022); both apply.",
+   "cite": [
+    "r6.1.e",
+    "ext:certin-2022"
+   ]
+  },
+  {
+   "id": "cb-sc-5",
+   "day": 11,
+   "part": "B",
+   "topic": "d-security",
+   "front": "Does s. 8(5) cover processors?",
+   "back": "Yes: it covers data in the Fiduciary's possession or control, including processing by a Processor.",
+   "cite": [
+    "s8.5"
+   ]
+  },
+  {
+   "id": "cb-sc-6",
+   "day": 11,
+   "part": "B",
+   "topic": "d-security",
+   "front": "Design vs effectiveness.",
+   "back": "Test controls in operation (samples, configurations, restores), not just policies.",
+   "tag": "Practice"
+  },
+  {
+   "id": "cb-sc-7",
+   "day": 11,
+   "part": "B",
+   "topic": "d-security",
+   "front": "Commonly missed logging gap.",
+   "back": "Read access to personal data not logged.",
+   "cite": [
+    "r6.1.c"
+   ]
+  },
+  {
+   "id": "cb-sc-8",
+   "day": 11,
+   "part": "B",
+   "topic": "d-security",
+   "front": "ISO certificate as evidence?",
+   "back": "Useful input, not proof; Rule 6 has specific points to test.",
+   "tag": "Practice"
+  }
+ ],
+ "labs": [
+  {
+   "id": "lab-sc-1",
+   "deliverable": "d-security",
+   "title": "Rule 6 mapping for an insurer",
+   "minutes": 15,
+   "context": "**Fictional.** Draft Rule 6 mapping for Indravati General Insurance (fictional), March 2027.",
+   "doc": [
+    {
+     "h": "Clause mapping",
+     "table": {
+      "head": [
+       "Rule 6(1)",
+       "Control and evidence",
+       "Conclusion"
+      ],
+      "rows": [
+       [
+        {
+         "id": "c1",
+         "t": "(a) Encryption, masking"
+        },
+        {
+         "id": "s1",
+         "t": "Databases encrypted at rest (config evidence); UAT uses unmasked production copies"
+        },
+        {
+         "id": "s2",
+         "t": "Effective"
+        }
+       ],
+       [
+        {
+         "id": "c2",
+         "t": "(b) Access control"
+        },
+        {
+         "id": "s3",
+         "t": "Quarterly access reviews; 20 leavers sampled, all removed within 24 hours"
+        },
+        {
+         "id": "c3",
+         "t": "Effective"
+        }
+       ],
+       [
+        {
+         "id": "c4",
+         "t": "(c) Visibility of access"
+        },
+        {
+         "id": "s4",
+         "t": "Change logs enabled; read access not logged"
+        },
+        {
+         "id": "s5",
+         "t": "Effective"
+        }
+       ],
+       [
+        {
+         "id": "c5",
+         "t": "(d) Continued processing"
+        },
+        {
+         "id": "s6",
+         "t": "Nightly backups; restore last tested in 2023"
+        },
+        {
+         "id": "c6",
+         "t": "Partially effective"
+        }
+       ],
+       [
+        {
+         "id": "c7",
+         "t": "(e) Log and data retention"
+        },
+        {
+         "id": "s7",
+         "t": "Logs kept 180 days, meeting the DPDP requirement"
+        },
+        {
+         "id": "s8",
+         "t": "Effective"
+        }
+       ],
+       [
+        {
+         "id": "c8",
+         "t": "(f) Processor contracts"
+        },
+        {
+         "id": "s9",
+         "t": "Not assessed: vendors are responsible for their own security"
+        },
+        "N/A"
+       ],
+       [
+        {
+         "id": "c9",
+         "t": "(g) Organisational measures"
+        },
+        {
+         "id": "c10",
+         "t": "Information security policy approved by the board"
+        },
+        {
+         "id": "c11",
+         "t": "Effective"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "h": "Overall",
+     "segs": [
+      {
+       "id": "s10",
+       "t": "The insurer holds ISO 27001 certification, and therefore meets the reasonable security safeguards requirement."
+      },
+      {
+       "id": "s11",
+       "t": "Recommendations will be prioritised by exposure and harm to policyholders."
+      }
+     ]
+    }
+   ],
+   "errors": [
+    {
+     "seg": "s2",
+     "sev": "Major",
+     "issue": "Rated Effective despite unmasked production data in UAT.",
+     "why": "Contradicts its own evidence; unprotected copies of personal data.",
+     "fix": "Rate Partially effective; recommend masking.",
+     "cite": [
+      "r6.1.a"
+     ]
+    },
+    {
+     "seg": "s5",
+     "sev": "Major",
+     "issue": "Rated Effective although read access is not logged.",
+     "why": "Visibility of access to personal data is the point of clause (c).",
+     "fix": "Rate Partially effective; log reads on tier 1 systems.",
+     "cite": [
+      "r6.1.c"
+     ]
+    },
+    {
+     "seg": "s7",
+     "sev": "Critical",
+     "issue": "Says 180 days meets DPDP.",
+     "why": "Rule 6(1)(e) requires one year; 180 days is CERT-In.",
+     "fix": "Correct; extend retention to at least one year.",
+     "cite": [
+      "r6.1.e",
+      "ext:certin-2022"
+     ]
+    },
+    {
+     "seg": "s8",
+     "sev": "Minor",
+     "issue": "Conclusion follows the wrong requirement.",
+     "why": "Ineffective against the one-year duty.",
+     "fix": "Rate Not effective.",
+     "cite": [
+      "r6.1.e"
+     ]
+    },
+    {
+     "seg": "s9",
+     "sev": "Critical",
+     "issue": "Processor clause not assessed; claims vendors are responsible.",
+     "why": "s. 8(5) covers processing by processors; Rule 6(1)(f) requires contract terms.",
+     "fix": "Assess tier 1 vendor contracts.",
+     "cite": [
+      "s8.5",
+      "r6.1.f"
+     ]
+    },
+    {
+     "seg": "s10",
+     "sev": "Major",
+     "issue": "ISO certification treated as meeting the legal test.",
+     "why": "Certification does not prove each Rule 6 safeguard; the mapping itself shows gaps.",
+     "fix": "Remove; conclude from the clause results.",
+     "tag": "Practice"
+    },
+    {
+     "seg": "s6",
+     "sev": "Minor",
+     "issue": "Restore test from 2023 is noted, but no recommendation follows.",
+     "why": "Untested backups weaken clause (d).",
+     "fix": "Recommend an annual restore test.",
+     "cite": [
+      "r6.1.d"
+     ]
+    }
+   ],
+   "decoys": [
+    {
+     "seg": "s3",
+     "why": "Good, tested evidence for clause (b).",
+     "cite": [
+      "r6.1.b"
+     ]
+    },
+    {
+     "seg": "s11",
+     "why": "Correct approach."
+    }
+   ],
+   "modelComment": "**The conclusions contradict the evidence in four rows.**\n- **(e):** 180 days is CERT-In. DPDP requires one year. Rate it Not effective.\n- **(f):** vendors' processing is covered by s. 8(5); assess the contracts.\n- **(a) and (c):** unmasked UAT data and unlogged reads cannot be Effective.\n- **Overall:** remove the ISO conclusion; let the clause results speak.\n- **(d):** recommend restore testing."
+  }
+ ]
+}

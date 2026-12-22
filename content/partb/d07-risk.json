@@ -1,0 +1,593 @@
+{
+ "deliverables": [
+  {
+   "id": "d-risk",
+   "n": 7,
+   "short": "Risk register",
+   "title": "Risk register",
+   "phase": "Assess",
+   "lawBasis": "Not required by law; supports s. 8(4) and s. 33(2)",
+   "oneLine": "Turns gaps into owned, rated privacy risks with responses, so leadership can decide what to fix, accept or monitor.",
+   "dependsOn": [
+    "d-gap",
+    "d-appassess"
+   ],
+   "feeds": [
+    "d-roadmap",
+    "d-steerco"
+   ],
+   "what": {
+    "purpose": "A living register of privacy risks: cause, event, consequence, inherent and residual ratings, controls, response, owner and review date.",
+    "reader": "CRO, DPO, risk committee, steering committee.",
+    "decision": "Which risks to treat, accept, transfer or avoid, and who owns each."
+   },
+   "why": {
+    "notes": [
+     {
+      "tag": "Interpretation",
+      "text": "The Act does not require a privacy risk register. Risk ownership is one of the organisational measures in s. 8(4), and the register shows the Board that risks were known and managed (s. 33(2)(e) mitigation).",
+      "cite": [
+       "s8.4",
+       "s33.2"
+      ]
+     },
+     {
+      "tag": "Law",
+      "text": "A notified SDF must carry out periodic DPIAs and audits (Rule 13(1)) and observe due diligence on algorithmic software (Rule 13(3)). A risk register is the natural place to track the results.",
+      "cite": [
+       "r13.1",
+       "r13.3"
+      ]
+     },
+     {
+      "tag": "Practice",
+      "text": "Gaps describe what is missing; risks describe what could happen because of it. Boards act on risks."
+     }
+    ]
+   },
+   "how": [
+    {
+     "step": "Inputs",
+     "text": "Gap report, application assessments, DPIAs, incident history, enterprise risk taxonomy and rating scale.",
+     "who": "Manager aligns with the client's ERM team."
+    },
+    {
+     "step": "Workshops",
+     "text": "Risk workshops by area to agree cause–event–consequence statements and ratings.",
+     "who": "Manager facilitates; Partner joins for top risks."
+    },
+    {
+     "step": "Evidence",
+     "text": "Control evidence from the gap report; incident and complaint data.",
+     "who": "Consultants."
+    },
+    {
+     "step": "Analysis",
+     "text": "Rate inherent risk, assess controls, rate residual risk using the client's scale; map to penalty heads and impact on individuals.",
+     "who": "Senior consultant; manager calibrates."
+    },
+    {
+     "step": "Drafting",
+     "text": "Register entries with owners, responses and review dates; top-risk summary.",
+     "who": "Consultants."
+    },
+    {
+     "step": "Internal review",
+     "text": "Check each risk links to gaps and roadmap actions; check ratings use the client scale.",
+     "who": "Manager and Partner."
+    },
+    {
+     "step": "Client validation",
+     "text": "Risk owners accept ownership and ratings; acceptance decisions approved at the right level.",
+     "who": "Risk owners, CRO."
+    },
+    {
+     "step": "Sign-off",
+     "text": "Risk committee adopts; register handed to the DPO or CRO to maintain.",
+     "who": "CRO and risk committee."
+    }
+   ],
+   "anatomy": [
+    {
+     "section": "Risk statement",
+     "must": "Cause, event and consequence in one sentence.",
+     "good": "\"Because withdrawal does not reach the marketing platform, customers who withdraw continue to receive offers, leading to complaints, Board inquiries and penalties.\"",
+     "weak": "\"Consent risk.\""
+    },
+    {
+     "section": "Ratings",
+     "must": "Inherent and residual likelihood and impact on the client's scale; impact on individuals and exposure noted.",
+     "good": "Notes the relevant Schedule head.",
+     "weak": "Single colour with no scale.",
+     "cite": [
+      "asch"
+     ]
+    },
+    {
+     "section": "Controls",
+     "must": "Existing controls and their effectiveness, linked to evidence.",
+     "good": "References to gap report findings.",
+     "weak": "Controls listed that the gap report says do not work."
+    },
+    {
+     "section": "Response",
+     "must": "Treat, accept, transfer or avoid, with actions and roadmap link.",
+     "good": "Accepted risks have approver and expiry.",
+     "weak": "\"Monitor\" for everything."
+    },
+    {
+     "section": "Ownership and review",
+     "must": "Named owner, review date, trigger events.",
+     "good": "Senior business owner, quarterly review.",
+     "weak": "\"IT\" as owner."
+    }
+   ],
+   "defects": [
+    {
+     "defect": "Gaps copied in as risks without cause–event–consequence",
+     "consequence": "Leadership cannot judge impact; register becomes a duplicate list."
+    },
+    {
+     "defect": "Residual rating lower than inherent with no effective controls",
+     "consequence": "False comfort at board level."
+    },
+    {
+     "defect": "Risk accepted for a clear breach of a duty",
+     "consequence": "The client knowingly breaches the law; serious exposure for decision-makers.",
+     "cite": [
+      "s33.2"
+     ]
+    },
+    {
+     "defect": "Owners are functions, not people",
+     "consequence": "No accountability."
+    },
+    {
+     "defect": "Rating scale not the client's ERM scale",
+     "consequence": "Privacy risks cannot be compared with others; ignored by the risk committee."
+    },
+    {
+     "defect": "Impact on individuals ignored",
+     "consequence": "Ratings reflect only money; the Act's purpose is protecting individuals.",
+     "cite": [
+      "s33.2"
+     ]
+    },
+    {
+     "defect": "No link to roadmap actions",
+     "consequence": "Treatments never funded."
+    },
+    {
+     "defect": "No review dates or triggers",
+     "consequence": "Register goes stale after the project."
+    },
+    {
+     "defect": "Penalty exposure overstated as a certainty",
+     "consequence": "Credibility loss; penalties are maximums per instance, set by s. 33(2) factors.",
+     "cite": [
+      "s33.1",
+      "s33.2"
+     ]
+    }
+   ],
+   "review": {
+    "five": [
+     "Are the top risks the ones that would hurt most?",
+     "Does each have a named senior owner?",
+     "Are residual ratings believable given the gap report?",
+     "Are any clear legal breaches accepted?"
+    ],
+    "twenty": [
+     "Trace three top risks to gaps, controls, ratings and roadmap actions.",
+     "Check the rating scale matches the client's ERM.",
+     "Check acceptance decisions have approvers and expiry.",
+     "Check exposure language is accurate."
+    ],
+    "full": [
+     "Completeness against gap themes and DPIAs.",
+     "Consistency with gap report and roadmap.",
+     "Legal accuracy on penalties and duties.",
+     "Assumptions in ratings.",
+     "Limits.",
+     "Tone suitable for the risk committee."
+    ]
+   },
+   "teamQs": [
+    {
+     "q": "Why is residual lower than inherent here?",
+     "good": "An effective control, evidenced in finding X.",
+     "worry": "\"We expect the roadmap to fix it.\""
+    },
+    {
+     "q": "Whose scale are we using?",
+     "good": "The client's ERM scale, with privacy-specific impact descriptors.",
+     "worry": "\"Our standard scale.\""
+    },
+    {
+     "q": "Has anyone accepted a risk that is a breach of law?",
+     "good": "No; such items are treated, with interim controls.",
+     "worry": "\"Business accepted the marketing risk.\""
+    },
+    {
+     "q": "Who owns the top risk?",
+     "good": "A named executive who agreed.",
+     "worry": "\"Compliance.\""
+    },
+    {
+     "q": "How did we reflect harm to individuals?",
+     "good": "An impact dimension for individuals alongside financial and regulatory.",
+     "worry": "\"Only penalty amounts.\""
+    },
+    {
+     "q": "How do risks link to the roadmap?",
+     "good": "Each treated risk names roadmap initiatives.",
+     "worry": "\"Separately.\""
+    },
+    {
+     "q": "What triggers a review?",
+     "good": "Incidents, new products, vendor changes, SDF notification, quarterly cycle.",
+     "worry": "\"Annual.\""
+    },
+    {
+     "q": "How do we describe penalty exposure?",
+     "good": "Maximum per instance under the Schedule, set by s. 33(2) factors; not a prediction.",
+     "worry": "\"The client will be fined ₹250 crore.\""
+    }
+   ],
+   "clientQs": [
+    {
+     "q": "Why have a separate privacy risk register?",
+     "a": "It need not be separate; we recommend feeding privacy risks into your enterprise register using your scale, with the DPO maintaining the detail."
+    },
+    {
+     "q": "Can we accept a risk instead of fixing it?",
+     "a": "For genuine risks, yes, with a documented decision at the right level. Not for a clear breach of a legal duty."
+    },
+    {
+     "q": "How likely is a penalty?",
+     "a": "The Board acts on breach intimations, complaints and references, and imposes penalties only after an inquiry finds a significant breach. Likelihood rises with breaches and complaints, which is why breach handling and grievances rank high.",
+     "cite": [
+      "s27.1",
+      "s33.1"
+     ]
+    },
+    {
+     "q": "Who should own privacy risks?",
+     "a": "The business executives whose processes create them. The DPO or privacy lead coordinates and challenges."
+    },
+    {
+     "q": "How often should the risk committee see it?",
+     "a": "Quarterly, with top risks, changes and overdue actions."
+    }
+   ],
+   "signoff": [
+    {
+     "item": "Each risk states cause, event and consequence.",
+     "stop": true
+    },
+    {
+     "item": "Client ERM scale used; impact on individuals included."
+    },
+    {
+     "item": "Residual ratings supported by evidenced controls.",
+     "stop": true
+    },
+    {
+     "item": "No clear legal breach accepted.",
+     "stop": true
+    },
+    {
+     "item": "Each risk has a named owner who agreed."
+    },
+    {
+     "item": "Treatments link to roadmap initiatives."
+    },
+    {
+     "item": "Acceptances have approver and expiry."
+    },
+    {
+     "item": "Penalty exposure described accurately.",
+     "stop": true
+    },
+    {
+     "item": "Review dates and triggers set."
+    },
+    {
+     "item": "Consistent with the gap report."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "cb-rk-1",
+   "day": 9,
+   "part": "B",
+   "topic": "d-risk",
+   "front": "Gap vs risk.",
+   "back": "A gap is what is missing; a risk is what could happen because of it (cause → event → consequence).",
+   "tag": "Practice"
+  },
+  {
+   "id": "cb-rk-2",
+   "day": 9,
+   "part": "B",
+   "topic": "d-risk",
+   "front": "Which rating scale should the register use?",
+   "back": "The client's enterprise risk scale, with privacy impact descriptors including harm to individuals.",
+   "tag": "Practice"
+  },
+  {
+   "id": "cb-rk-3",
+   "day": 9,
+   "part": "B",
+   "topic": "d-risk",
+   "front": "Can a client accept a risk that is a clear breach of a duty?",
+   "back": "No; treat it, with interim controls. Acceptance is for genuine residual risk.",
+   "tag": "Practice"
+  },
+  {
+   "id": "cb-rk-4",
+   "day": 9,
+   "part": "B",
+   "topic": "d-risk",
+   "front": "How to describe penalty exposure.",
+   "back": "Maximum per instance under the Schedule; actual amount set by s. 33(2) factors after an inquiry finds a significant breach.",
+   "cite": [
+    "s33.1",
+    "s33.2"
+   ]
+  },
+  {
+   "id": "cb-rk-5",
+   "day": 9,
+   "part": "B",
+   "topic": "d-risk",
+   "front": "Most misleading register defect.",
+   "back": "Residual rating lowered without evidenced effective controls.",
+   "tag": "Practice"
+  },
+  {
+   "id": "cb-rk-6",
+   "day": 9,
+   "part": "B",
+   "topic": "d-risk",
+   "front": "Five parts of a register entry.",
+   "back": "Risk statement; ratings; controls; response; owner and review.",
+   "tag": "Practice"
+  },
+  {
+   "id": "cb-rk-7",
+   "day": 9,
+   "part": "B",
+   "topic": "d-risk",
+   "front": "How the register helps in a Board inquiry.",
+   "back": "Shows risks were known and mitigated: relevant to s. 33(2)(e).",
+   "cite": [
+    "s33.2"
+   ]
+  },
+  {
+   "id": "cb-rk-8",
+   "day": 9,
+   "part": "B",
+   "topic": "d-risk",
+   "front": "Review triggers for privacy risks.",
+   "back": "Incidents, new products, vendor changes, SDF notification, and a quarterly cycle.",
+   "tag": "Practice"
+  }
+ ],
+ "labs": [
+  {
+   "id": "lab-rk-1",
+   "deliverable": "d-risk",
+   "title": "Risk register extract for an NBFC",
+   "minutes": 15,
+   "context": "**Fictional.** Draft privacy risk register for Pench Capital NBFC (fictional), March 2027. Review the top entries.",
+   "doc": [
+    {
+     "h": "Introduction",
+     "segs": [
+      {
+       "id": "n1",
+       "t": "Risks were identified from the gap report of 2 March 2027 and two workshops with business and risk teams."
+      },
+      {
+       "id": "n2",
+       "t": "Ratings use the NBFC's enterprise risk scale (likelihood and impact, 1–5)."
+      },
+      {
+       "id": "n3",
+       "t": "The register will be maintained by the privacy lead and reviewed by the risk committee each quarter."
+      }
+     ]
+    },
+    {
+     "h": "Top risks",
+     "table": {
+      "head": [
+       "ID",
+       "Risk",
+       "Inherent",
+       "Controls",
+       "Residual",
+       "Response / owner"
+      ],
+      "rows": [
+       [
+        "R1",
+        {
+         "id": "s1",
+         "t": "Breach risk"
+        },
+        "20",
+        {
+         "id": "s2",
+         "t": "Breach playbook (gap B1 says it only covers high-risk breaches)"
+        },
+        {
+         "id": "s3",
+         "t": "6"
+        },
+        {
+         "id": "c1",
+         "t": "Treat — CRO"
+        }
+       ],
+       [
+        "R2",
+        {
+         "id": "c2",
+         "t": "Because collections agents receive full customer files by email, a misdirected email exposes customers' financial data, leading to notification duties, complaints and inquiry."
+        },
+        "16",
+        {
+         "id": "c3",
+         "t": "None effective"
+        },
+        "16",
+        {
+         "id": "s4",
+         "t": "Treat — Head of Collections; secure transfer by 15 Apr 2027"
+        }
+       ],
+       [
+        "R3",
+        {
+         "id": "c4",
+         "t": "Because marketing relies on bundled consent, customers receive offers without valid consent, leading to complaints and penalties."
+        },
+        "15",
+        "None",
+        "15",
+        {
+         "id": "s5",
+         "t": "Accept — CMO (cost of redesign too high)"
+        }
+       ],
+       [
+        "R4",
+        {
+         "id": "c5",
+         "t": "Because logs are kept 90 days, the NBFC cannot investigate unauthorised access, leading to failed breach reports."
+        },
+        "12",
+        "None",
+        "12",
+        {
+         "id": "s6",
+         "t": "Treat — IT"
+        }
+       ],
+       [
+        "R5",
+        {
+         "id": "c6",
+         "t": "Because data is retained indefinitely, a breach would expose former customers' data too."
+        },
+        "12",
+        {
+         "id": "c7",
+         "t": "Encryption at rest"
+        },
+        "9",
+        {
+         "id": "s7",
+         "t": "Treat — COO; retention schedule by 30 Apr 2027"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "h": "Exposure note",
+     "segs": [
+      {
+       "id": "s8",
+       "t": "If R1 materialises, the NBFC will be fined ₹250 crore."
+      },
+      {
+       "id": "s9",
+       "t": "Impact ratings consider financial, regulatory and reputational effects."
+      }
+     ]
+    }
+   ],
+   "errors": [
+    {
+     "seg": "s1",
+     "sev": "Major",
+     "issue": "Risk statement has no cause, event or consequence.",
+     "why": "Leadership cannot judge or act on it.",
+     "fix": "Rewrite: because the playbook covers only high-risk breaches, most breaches go unreported, leading to notice breaches and penalties.",
+     "tag": "Practice"
+    },
+    {
+     "seg": "s3",
+     "sev": "Critical",
+     "issue": "Residual reduced from 20 to 6 on a control the gap report says is defective.",
+     "why": "False comfort to the risk committee on a ₹200 crore head.",
+     "fix": "Residual equals inherent until the playbook is fixed.",
+     "cite": [
+      "asch.2"
+     ]
+    },
+    {
+     "seg": "s5",
+     "sev": "Critical",
+     "issue": "Accepting a clear breach of the consent duty.",
+     "why": "Processing without valid consent is unlawful; acceptance exposes the NBFC and decision-makers.",
+     "fix": "Treat: unbundle consent; interim stop to marketing for affected customers.",
+     "cite": [
+      "s6.1"
+     ]
+    },
+    {
+     "seg": "s6",
+     "sev": "Minor",
+     "issue": "Owner is a function, not a person.",
+     "why": "No accountability.",
+     "fix": "Name the CISO or Head of IT Operations.",
+     "tag": "Practice"
+    },
+    {
+     "seg": "s8",
+     "sev": "Major",
+     "issue": "States a fixed fine as certain, and quotes the wrong head.",
+     "why": "Penalties are maximums per instance set by s. 33(2) factors; a notice failure falls under item 2 (₹200 crore), security under item 1 (₹250 crore).",
+     "fix": "Describe as maximum exposure under the relevant head, depending on the inquiry.",
+     "cite": [
+      "s33.2",
+      "asch.1",
+      "asch.2"
+     ]
+    },
+    {
+     "seg": "s9",
+     "sev": "Minor",
+     "issue": "Impact ignores harm to individuals.",
+     "why": "The Act protects individuals; s. 33(2) looks at the nature and gravity of the breach.",
+     "fix": "Add an impact dimension for individuals.",
+     "cite": [
+      "s33.2"
+     ]
+    }
+   ],
+   "decoys": [
+    {
+     "seg": "s4",
+     "why": "Good: specific treatment, named owner and a date before commencement."
+    },
+    {
+     "seg": "s7",
+     "why": "Reasonable: encryption modestly reduces impact; treatment is owned and dated."
+    },
+    {
+     "seg": "n2",
+     "why": "Correct practice: use the client's ERM scale."
+    }
+   ],
+   "modelComment": "**R2 and R5 are the model. R1 and R3 must change before the risk committee sees this.**\n- **R1:** rewrite as cause–event–consequence. The residual cannot fall to 6 on a playbook the gap report calls defective; leave it at 20.\n- **R3:** we cannot accept marketing without valid consent; it is a breach of s. 6. Treat it, and pause affected marketing meanwhile.\n- **Exposure note:** penalties are maximums per instance, not certainties, and notice failures fall under the ₹200 crore head. Rewrite.\n- **Minor:** name R4's owner; add harm to individuals to the impact scale."
+  }
+ ]
+}

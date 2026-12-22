@@ -337,7 +337,7 @@ export function topic(id) {
     item(`#/revision?topic=${id}`, 'Five questions on this topic', C.questions.filter(q => q.topic === id).length),
     item(`#/drills?topic=${id}`, 'Clause drills', C.drills.filter(d => d.topic === id).length),
     item(`#/cards?topic=${id}`, 'Flashcards', allCards().filter(c => c.topic === id).length),
-    t.part === 'A' ? item(`#/clauses?topic=${id}`, 'Clauses for this topic') : item(`#/deliverable/${id}`, 'Deliverable lesson'),
+    t.part === 'A' ? item(`#/clauses?topic=${id}`, 'Clauses for this topic') : C.deliverables.some(d => d.id === id) ? item(`#/deliverable/${id}`, 'Deliverable lesson') : item('#/deliverables', 'Deliverable map'),
     lessons.length ? h('div', { class: 'section-label' }, 'Lessons') : null, ...lessons.map(blockItem));
 }
 
@@ -346,9 +346,9 @@ export function revision(q = {}, ctx = null) {
   const s = get().answers;
   let topics = q.topic ? [q.topic] : weakest('A', 5).map(t => t.id);
   const limit = q.topic ? 5 : (+q.limit || 6);
-  let pool = [...C.questions.filter(x => (x.part || 'A') === 'A' && x.set !== 'diag'), ...C.drills.map(drillAsMcq)].filter(x => topics.includes(x.topic));
+  let pool = [...C.questions.filter(x => (q.topic || (x.part || 'A') === 'A') && x.set !== 'diag'), ...C.drills.map(drillAsMcq)].filter(x => topics.includes(x.topic));
   pool = shuffle(pool).sort((a, b) => (s[a.id]?.ok ? 1 : 0) - (s[b.id]?.ok ? 1 : 0)).slice(0, limit);
-  if (!pool.length) pool = shuffle(C.questions.filter(x => (x.part || 'A') === 'A')).slice(0, limit);
+  if (!pool.length && !q.topic) pool = shuffle(C.questions.filter(x => (x.part || 'A') === 'A')).slice(0, limit);
   runQuestions(pool, { title: ctx ? ctx.block.title : `Revision: ${q.topic ? topicName(q.topic) : 'weakest law topics'}`, ctx, kindLabel: false });
 }
 

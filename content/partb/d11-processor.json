@@ -1,0 +1,594 @@
+{
+ "deliverables": [
+  {
+   "id": "d-processor",
+   "n": 11,
+   "short": "Processors and contracts",
+   "title": "Processor assessment and contract clauses",
+   "phase": "Design",
+   "lawBasis": "s. 8(1), s. 8(2), s. 6(6), s. 8(7)(b); Rule 6(1)(f), Rule 7",
+   "oneLine": "Identifies every vendor that processes personal data, tests its role and controls, and sets the contract terms the law and good practice require.",
+   "dependsOn": [
+    "d-flows",
+    "d-roadmap"
+   ],
+   "feeds": [
+    "d-breach"
+   ],
+   "what": {
+    "purpose": "Vendor inventory with roles, risk tiering, due-diligence results and a standard DPDP clause set, with a remediation plan for existing contracts.",
+    "reader": "Procurement, Legal, vendor managers, CISO, DPO.",
+    "decision": "Which contracts to amend, in what order, and which vendors to restrict or exit."
+   },
+   "why": {
+    "notes": [
+     {
+      "tag": "Law",
+      "text": "A Fiduciary may engage a Processor only under a valid contract (s. 8(2)), and remains responsible for processing on its behalf whatever any agreement says (s. 8(1)).",
+      "cite": [
+       "s8.1",
+       "s8.2"
+      ]
+     },
+     {
+      "tag": "Law",
+      "text": "Reasonable security safeguards include appropriate provision in the contract between the Fiduciary and the Processor for taking reasonable security safeguards (Rule 6(1)(f)).",
+      "cite": [
+       "r6.1.f"
+      ]
+     },
+     {
+      "tag": "Law",
+      "text": "On withdrawal, the Fiduciary must cause its Processors to stop processing (s. 6(6)); on erasure, it must cause its Processors to erase (s. 8(7)(b)).",
+      "cite": [
+       "s6.6",
+       "s8.7"
+      ]
+     },
+     {
+      "tag": "Interpretation",
+      "text": "Breach notification by the Processor to the Fiduciary is not stated in the Act, but without it the Fiduciary cannot intimate the Board and individuals without delay under Rule 7.",
+      "cite": [
+       "r7"
+      ]
+     }
+    ]
+   },
+   "how": [
+    {
+     "step": "Inputs",
+     "text": "Vendor master, flow maps, contracts, outsourcing registers, previous due diligence.",
+     "who": "Consultant with procurement."
+    },
+    {
+     "step": "Role test",
+     "text": "For each vendor and purpose: Processor, separate Fiduciary or joint Fiduciary.",
+     "who": "Privacy specialist; Legal confirms close calls."
+    },
+    {
+     "step": "Tiering",
+     "text": "By data volume, sensitivity, access type and criticality.",
+     "who": "Manager."
+    },
+    {
+     "step": "Due diligence",
+     "text": "Questionnaires and evidence for tier 1: security certifications, sub-processors, locations, breach history, erasure capability.",
+     "who": "Consultants; CISO's team for security."
+    },
+    {
+     "step": "Clause set",
+     "text": "Draft standard DPDP clauses: instructions, security, breach notice, sub-processors, withdrawal and erasure, assistance with rights, audit, location, return or deletion at end.",
+     "who": "Legal drafts; specialist reviews."
+    },
+    {
+     "step": "Gap analysis",
+     "text": "Compare each tier 1 contract with the clause set.",
+     "who": "Consultants."
+    },
+    {
+     "step": "Remediation plan",
+     "text": "Amendments, side letters or exits, prioritised.",
+     "who": "Manager with procurement."
+    },
+    {
+     "step": "Sign-off",
+     "text": "Legal approves clauses; procurement owns rollout.",
+     "who": "General Counsel, CPO."
+    }
+   ],
+   "anatomy": [
+    {
+     "section": "Vendor inventory",
+     "must": "Vendor, service, data, purpose, role, location, tier, contract reference.",
+     "good": "Reconciled with flow maps and accounts payable.",
+     "weak": "Only IT vendors."
+    },
+    {
+     "section": "Role determinations",
+     "must": "Facts on purpose and means for each.",
+     "good": "Separate calls for vendor's own uses.",
+     "weak": "Everyone called a Processor.",
+     "cite": [
+      "s2.i",
+      "s2.k"
+     ]
+    },
+    {
+     "section": "Due diligence results",
+     "must": "Evidence-based findings for tier 1.",
+     "good": "Dated evidence; follow-ups.",
+     "weak": "Questionnaire answers taken at face value."
+    },
+    {
+     "section": "Clause set",
+     "must": "Security (Rule 6(1)(f)); breach notice to the Fiduciary with a deadline; withdrawal and erasure on instruction; sub-processor control; assistance with rights; audit; location; end-of-contract return or deletion.",
+     "good": "Clauses mapped to the clause of law or practice reason.",
+     "weak": "\"Vendor will comply with all applicable laws.\"",
+     "cite": [
+      "r6.1.f",
+      "s6.6",
+      "s8.7"
+     ]
+    },
+    {
+     "section": "Remediation plan",
+     "must": "Contract-by-contract actions with dates and owners.",
+     "good": "Tier 1 side letters before 13 May 2027.",
+     "weak": "Fix at renewal.",
+     "cite": [
+      "r1.4"
+     ]
+    }
+   ],
+   "defects": [
+    {
+     "defect": "Vendor that uses data for its own purposes treated as Processor",
+     "consequence": "Wrong contracts and notices; unlawful disclosure.",
+     "cite": [
+      "s2.i"
+     ]
+    },
+    {
+     "defect": "No security clause",
+     "consequence": "Fails Rule 6(1)(f).",
+     "cite": [
+      "r6.1.f"
+     ]
+    },
+    {
+     "defect": "No breach notice to the Fiduciary, or a long deadline",
+     "consequence": "Client cannot notify without delay.",
+     "cite": [
+      "r7"
+     ]
+    },
+    {
+     "defect": "No withdrawal or erasure instructions",
+     "consequence": "Breach of s. 6(6) and s. 8(7)(b).",
+     "cite": [
+      "s6.6",
+      "s8.7"
+     ]
+    },
+    {
+     "defect": "Indemnity treated as transferring liability",
+     "consequence": "False comfort; s. 8(1) keeps responsibility with the Fiduciary.",
+     "cite": [
+      "s8.1"
+     ]
+    },
+    {
+     "defect": "Non-IT vendors missed (collections, call centres, printers)",
+     "consequence": "High-risk processing without contracts."
+    },
+    {
+     "defect": "Sub-processors uncontrolled",
+     "consequence": "Data spreads to unknown parties and countries."
+    },
+    {
+     "defect": "Remediation left to renewal dates",
+     "consequence": "Contracts non-compliant for years.",
+     "cite": [
+      "r1.4"
+     ]
+    },
+    {
+     "defect": "Clause requiring transfer consent",
+     "consequence": "Wrong law; unworkable.",
+     "cite": [
+      "s16.1"
+     ]
+    }
+   ],
+   "review": {
+    "five": [
+     "Is the vendor list complete, including non-IT?",
+     "Are roles decided on facts?",
+     "Does the clause set cover security, breach notice, withdrawal and erasure?",
+     "Are tier 1 fixes before commencement?"
+    ],
+    "twenty": [
+     "Check three role calls.",
+     "Read the clause set against Rule 6(1)(f), s. 6(6), s. 8(7)(b).",
+     "Sample two tier 1 contracts against the gap analysis.",
+     "Check sub-processor controls."
+    ],
+    "full": [
+     "Completeness.",
+     "Consistency with flows and breach playbook.",
+     "Legal accuracy.",
+     "Commercial practicality.",
+     "Limits.",
+     "Tone for vendor negotiations."
+    ]
+   },
+   "teamQs": [
+    {
+     "q": "How did we build the vendor list?",
+     "good": "Accounts payable, procurement and flow maps reconciled.",
+     "worry": "\"IT gave us their list.\""
+    },
+    {
+     "q": "Which vendors use data for their own purposes?",
+     "good": "Named, treated as Fiduciaries for those purposes.",
+     "worry": "\"None.\""
+    },
+    {
+     "q": "What breach notice deadline do we propose?",
+     "good": "Short, specific (for example, within hours of discovery), with content requirements.",
+     "worry": "\"Without undue delay.\""
+    },
+    {
+     "q": "How do vendors receive withdrawal and erasure instructions?",
+     "good": "Defined interface or process with confirmation.",
+     "worry": "\"By email when needed.\""
+    },
+    {
+     "q": "Does the indemnity solve our exposure?",
+     "good": "No; it helps recovery, but the client stays responsible.",
+     "worry": "\"Yes.\""
+    },
+    {
+     "q": "Which sub-processors sit behind tier 1 vendors?",
+     "good": "Listed, with locations.",
+     "worry": "\"Unknown.\""
+    },
+    {
+     "q": "Which contracts will be fixed before May 2027?",
+     "good": "All tier 1 by side letter.",
+     "worry": "\"At renewal.\""
+    },
+    {
+     "q": "Did we verify due-diligence answers?",
+     "good": "Evidence sampled for tier 1.",
+     "worry": "\"Vendors self-certified.\""
+    }
+   ],
+   "clientQs": [
+    {
+     "q": "If our vendor causes a breach, who pays the penalty?",
+     "a": "You do. The Fiduciary is responsible for processing by its Processors. Contracts can help you recover costs, not shift the penalty.",
+     "cite": [
+      "s8.1"
+     ]
+    },
+    {
+     "q": "Do we need to renegotiate every contract?",
+     "a": "Prioritise by tier. Tier 1 vendors get side letters before 13 May 2027; others at renewal with interim instructions.",
+     "cite": [
+      "r1.4"
+     ]
+    },
+    {
+     "q": "Is a vendor's ISO certificate enough?",
+     "a": "It helps on security but does not cover breach notice, withdrawal, erasure or sub-processors."
+    },
+    {
+     "q": "Our card network uses our data for fraud models. Processor?",
+     "a": "For its own fraud models it likely decides purpose and means, making it a Fiduciary for that use. That needs its own ground and appropriate contract terms.",
+     "cite": [
+      "s2.i"
+     ]
+    },
+    {
+     "q": "Do overseas vendors need special clauses?",
+     "a": "No consent is needed for transfer, but check s. 16(1) notifications and sector location rules, and require notice of location changes.",
+     "cite": [
+      "s16.1",
+      "s16.2"
+     ]
+    }
+   ],
+   "signoff": [
+    {
+     "item": "Vendor list complete, including non-IT vendors.",
+     "stop": true
+    },
+    {
+     "item": "Roles decided on facts.",
+     "stop": true
+    },
+    {
+     "item": "Clause set covers security, breach notice, withdrawal, erasure, sub-processors.",
+     "stop": true
+    },
+    {
+     "item": "No clause misstates the law (consent for transfers, liability shifting).",
+     "stop": true
+    },
+    {
+     "item": "Tier 1 due diligence evidenced."
+    },
+    {
+     "item": "Tier 1 remediation before 13 May 2027."
+    },
+    {
+     "item": "Sub-processors and locations listed."
+    },
+    {
+     "item": "Consistent with breach playbook timelines."
+    },
+    {
+     "item": "Owners and dates for each contract action."
+    },
+    {
+     "item": "Legal approval of clause set."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "cb-pr-1",
+   "day": 11,
+   "part": "B",
+   "topic": "d-processor",
+   "front": "Two statutory duties for processor contracts.",
+   "back": "Valid contract (s. 8(2)); security provision in the contract (Rule 6(1)(f)).",
+   "cite": [
+    "s8.2",
+    "r6.1.f"
+   ]
+  },
+  {
+   "id": "cb-pr-2",
+   "day": 11,
+   "part": "B",
+   "topic": "d-processor",
+   "front": "Does an indemnity shift DPDP liability?",
+   "back": "No. s. 8(1): the Fiduciary is responsible irrespective of any agreement.",
+   "cite": [
+    "s8.1"
+   ]
+  },
+  {
+   "id": "cb-pr-3",
+   "day": 11,
+   "part": "B",
+   "topic": "d-processor",
+   "front": "What must processors do on withdrawal and erasure?",
+   "back": "Stop processing (s. 6(6)) and erase (s. 8(7)(b)), as caused by the Fiduciary.",
+   "cite": [
+    "s6.6",
+    "s8.7"
+   ]
+  },
+  {
+   "id": "cb-pr-4",
+   "day": 11,
+   "part": "B",
+   "topic": "d-processor",
+   "front": "Why a processor breach-notice clause?",
+   "back": "So the Fiduciary can intimate the Board and individuals without delay (Rule 7); the Act does not impose it on processors directly.",
+   "cite": [
+    "r7"
+   ]
+  },
+  {
+   "id": "cb-pr-5",
+   "day": 11,
+   "part": "B",
+   "topic": "d-processor",
+   "front": "Eight clauses in a DPDP clause set.",
+   "back": "Instructions; security; breach notice; sub-processors; withdrawal and erasure; rights assistance; audit; location and end-of-contract deletion.",
+   "tag": "Practice"
+  },
+  {
+   "id": "cb-pr-6",
+   "day": 11,
+   "part": "B",
+   "topic": "d-processor",
+   "front": "Vendors most often missed.",
+   "back": "Collections agencies, call centres, printers and mailers, marketing agencies, SDK providers.",
+   "tag": "Practice"
+  },
+  {
+   "id": "cb-pr-7",
+   "day": 11,
+   "part": "B",
+   "topic": "d-processor",
+   "front": "Vendor using data for its own models?",
+   "back": "A Fiduciary for that purpose; needs its own ground.",
+   "cite": [
+    "s2.i"
+   ]
+  },
+  {
+   "id": "cb-pr-8",
+   "day": 11,
+   "part": "B",
+   "topic": "d-processor",
+   "front": "Timing for tier 1 contract fixes.",
+   "back": "Side letters before 13 May 2027, not at renewal.",
+   "cite": [
+    "r1.4"
+   ]
+  }
+ ],
+ "labs": [
+  {
+   "id": "lab-pr-1",
+   "deliverable": "d-processor",
+   "title": "DPDP clause set for a bank's vendors",
+   "minutes": 15,
+   "context": "**Fictional.** Draft standard DPDP clauses for Mahanadi Bank's (fictional) vendor contracts, March 2027.",
+   "doc": [
+    {
+     "h": "Application",
+     "segs": [
+      {
+       "id": "n1",
+       "t": "These clauses apply to every vendor that processes personal data on the Bank's behalf."
+      },
+      {
+       "id": "n2",
+       "t": "Schedule 1 lists the services, data categories and processing locations."
+      },
+      {
+       "id": "n3",
+       "t": "If these clauses conflict with the main agreement, these clauses prevail."
+      }
+     ]
+    },
+    {
+     "h": "Clauses",
+     "segs": [
+      {
+       "id": "s1",
+       "t": "1. The Vendor shall process personal data only on the Bank's documented instructions and for the purposes in Schedule 1."
+      },
+      {
+       "id": "s2",
+       "t": "2. The Vendor shall implement reasonable security safeguards, at least those in Rule 6 of the DPDP Rules, and evidence them annually."
+      },
+      {
+       "id": "s3",
+       "t": "3. The Vendor shall notify the Bank of any personal data breach within 30 days of confirming it."
+      },
+      {
+       "id": "s4",
+       "t": "4. The Vendor may engage sub-processors without notice, provided they are reputable."
+      },
+      {
+       "id": "s5",
+       "t": "5. On the Bank's instruction following withdrawal of consent or erasure, the Vendor shall stop processing and erase the relevant personal data, and confirm in writing."
+      },
+      {
+       "id": "s6",
+       "t": "6. The Vendor shall assist the Bank in responding to requests from Data Principals."
+      },
+      {
+       "id": "s7",
+       "t": "7. The Vendor shall not transfer personal data outside India without obtaining each customer's consent."
+      },
+      {
+       "id": "s8",
+       "t": "8. The Vendor indemnifies the Bank for all penalties, so that liability under the DPDP Act passes to the Vendor."
+      },
+      {
+       "id": "s9",
+       "t": "9. At the end of the contract, the Vendor shall return or erase all personal data, unless the law requires it to keep the data."
+      },
+      {
+       "id": "s10",
+       "t": "10. The Bank may audit the Vendor's compliance on reasonable notice."
+      },
+      {
+       "id": "s11",
+       "t": "11. The Vendor may use de-identified data for improving its own services."
+      }
+     ]
+    }
+   ],
+   "errors": [
+    {
+     "seg": "s3",
+     "sev": "Critical",
+     "issue": "30-day breach notice after confirmation.",
+     "why": "The Bank must intimate the Board and individuals without delay and report within 72 hours; this clause makes that impossible.",
+     "fix": "Notify within a few hours of discovery, with defined content.",
+     "cite": [
+      "r7"
+     ]
+    },
+    {
+     "seg": "s4",
+     "sev": "Major",
+     "issue": "Uncontrolled sub-processors.",
+     "why": "Data can reach unknown parties and countries; Rule 6(1)(f) security terms do not flow down.",
+     "fix": "Prior notice and right to object; flow-down obligations.",
+     "cite": [
+      "r6.1.f"
+     ]
+    },
+    {
+     "seg": "s7",
+     "sev": "Major",
+     "issue": "Requires customer consent for transfers.",
+     "why": "Wrong law; s. 16(1) restricts only notified countries. The real control is location approval and sector rules.",
+     "fix": "Require Bank approval and compliance with s. 16 and sector location rules.",
+     "cite": [
+      "s16.1",
+      "s16.2"
+     ]
+    },
+    {
+     "seg": "s8",
+     "sev": "Critical",
+     "issue": "Claims liability under the Act passes to the Vendor.",
+     "why": "s. 8(1) keeps responsibility with the Bank; the clause misleads the business into lowering controls.",
+     "fix": "Keep indemnity for recovery, but state that the Bank's statutory responsibility remains.",
+     "cite": [
+      "s8.1"
+     ]
+    },
+    {
+     "seg": "s11",
+     "sev": "Major",
+     "issue": "Allows the Vendor to use data for its own services.",
+     "why": "Turns the Vendor into a Fiduciary for that use without a ground; \"de-identified\" is undefined in the Act.",
+     "fix": "Delete, or treat as a separate arrangement with its own legal basis and safeguards.",
+     "cite": [
+      "s2.i"
+     ]
+    },
+    {
+     "seg": "s6",
+     "sev": "Minor",
+     "issue": "Assistance has no timeline.",
+     "why": "The Bank's grievance and rights periods depend on vendor responsiveness.",
+     "fix": "Add a response deadline.",
+     "cite": [
+      "r14.3"
+     ]
+    }
+   ],
+   "decoys": [
+    {
+     "seg": "s2",
+     "why": "Good: anchors security to Rule 6 with annual evidence.",
+     "cite": [
+      "r6.1"
+     ]
+    },
+    {
+     "seg": "s5",
+     "why": "Correct: gives effect to s. 6(6) and s. 8(7)(b).",
+     "cite": [
+      "s6.6",
+      "s8.7"
+     ]
+    },
+    {
+     "seg": "s9",
+     "why": "Correct and standard."
+    },
+    {
+     "seg": "s1",
+     "why": "Correct: instructions define the Processor role."
+    }
+   ],
+   "modelComment": "**Good foundation, but four clauses would hurt the Bank.**\n- **Breach (3):** 30 days after confirmation makes the Bank's Rule 7 duties impossible. Require notice within hours of discovery.\n- **Indemnity (8):** liability does not pass to the Vendor (s. 8(1)). Keep the indemnity for recovery and remove the statement.\n- **Own use (11):** delete; it makes the Vendor a Fiduciary.\n- **Transfers (7):** no consent is needed. Require approval of locations and compliance with s. 16 and RBI rules.\n- **Sub-processors (4):** notice, objection and flow-down.\n- **Minor:** add a deadline to clause 6."
+  }
+ ]
+}

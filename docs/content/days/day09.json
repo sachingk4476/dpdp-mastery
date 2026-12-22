@@ -1,0 +1,19 @@
+{
+ "day": 9, "date": "2026-12-31", "theme": "Gap report", "status": "ready", "part": "B",
+ "summary": "The gap report is the deliverable a client remembers. Study it in depth: anatomy, how to test scope, evidence, severity ratings, root causes and duplicated findings, and whether the roadmap follows from the gaps. Mark up a draft, write the review comment, then link gaps to the risk register and the roadmap.",
+ "core": ["d9-rev", "d9-l1", "d9-l2", "d9-lab1", "d9-rk", "d9-cx", "d9-q"],
+ "deeper": ["d9-lab2", "d9-lab3", "d9-l3", "d9-cards"],
+ "blocks": [
+  {"id": "d9-rev", "type": "revision", "title": "Law revision: your weakest topics", "minutes": 10, "limit": 6},
+  {"id": "d9-l1", "type": "deliverable", "title": "Gap report: purpose, law, method and anatomy", "minutes": 15, "ref": "d-gap", "sections": ["what", "why", "how", "anatomy"]},
+  {"id": "d9-l2", "type": "deliverable", "title": "Gap report: how a Partner reviews it", "minutes": 15, "ref": "d-gap", "sections": ["review"]},
+  {"id": "d9-lab1", "type": "lab", "title": "Review lab: consent and notice findings", "minutes": 20, "ref": "lab-gp-1"},
+  {"id": "d9-rk", "type": "deliverable", "title": "Risk register: from gaps to owned risks", "minutes": 10, "ref": "d-risk", "sections": ["what", "anatomy", "defects"]},
+  {"id": "d9-cx", "type": "consistency", "title": "Consistency drill: gap report vs roadmap", "minutes": 10, "ref": "cx-1"},
+  {"id": "d9-q", "type": "quiz", "title": "Day 9 quiz", "minutes": 10, "ref": "q-d9"},
+  {"id": "d9-lab2", "type": "lab", "title": "Review lab: security, breach and retention findings", "minutes": 20, "ref": "lab-gp-2"},
+  {"id": "d9-lab3", "type": "lab", "title": "Review lab: rights, children, vendors and the roadmap link", "minutes": 20, "ref": "lab-gp-3"},
+  {"id": "d9-l3", "type": "deliverable", "title": "Gap report: defects, questions and sign-off", "minutes": 10, "ref": "d-gap", "sections": ["defects", "teamQs", "clientQs", "signoff"]},
+  {"id": "d9-cards", "type": "cards", "title": "Day 9 deliverable flashcards", "minutes": 10, "filter": {"day": "9", "part": "B"}, "limit": 18}
+ ]
+}

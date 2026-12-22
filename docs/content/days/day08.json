@@ -1,0 +1,120 @@
+{
+ "day": 8, "date": "2026-12-30", "theme": "How a DPDP project runs", "status": "ready", "part": "B",
+ "summary": "Part B begins. Learn how a DPDP programme runs from mobilisation to steady state, which deliverables it produces and in what order, who does what, and how a Partner reviews a draft in 5 minutes, 20 minutes and in full. Then study the first two deliverables: the project charter and the applicability and role assessment. The core path starts with 10 minutes of law revision aimed at your weak areas.",
+ "core": ["d8-rev", "d8-l1", "d8-l2", "d8-ch", "d8-ap", "d8-bo", "d8-q"],
+ "deeper": ["d8-lab1", "d8-lab2", "d8-ch2", "d8-cards"],
+ "blocks": [
+  {"id": "d8-rev", "type": "revision", "title": "Law revision: your weakest topics", "minutes": 10, "limit": 6},
+  {
+   "id": "d8-l1", "type": "lesson", "title": "Phases, deliverables and who does what", "minutes": 15, "topic": "b-method",
+   "screens": [
+    {
+     "point": "A DPDP programme runs in six phases: Mobilise, Discover, Assess, Design, Implement, Steady state.",
+     "body": [
+      {"tag": "Practice", "text": "**Mobilise:** charter, plan, governance, applicability. **Discover:** inventory and data flow maps. **Assess:** application assessments, gap report, risk register, roadmap. **Design:** governance and policies, notices and consent, processor terms, DPIA, security, retention. **Implement:** build and roll out, breach playbook, rights workflow, training. **Steady state:** run, monitor, report, and close the programme."},
+      {"tag": "Interpretation", "text": "The law sets outcomes, not deliverables. All main duties start on 13 May 2027, so a programme starting in late 2026 has about six months to move from Mobilise to Implement for its Critical items.", "cite": ["r1.4"]}
+     ],
+     "clause": [],
+     "client": "Clients often want to jump to Design (new notices, new consent screens). Without Discover and Assess, they redesign the wrong things.",
+     "check": {"q": "In which phase are the inventory and data flow maps produced?", "options": [
+      {"t": "Mobilise, together with the charter and plan.", "why": "Mobilise sets scope and governance."},
+      {"t": "Discover, before any assessment begins.", "why": "Correct."},
+      {"t": "Design, alongside the notices and contracts.", "why": "Design depends on them."},
+      {"t": "Steady state, once the programme has closed.", "why": "Far too late."}
+     ], "answer": 1}
+    },
+    {
+     "point": "The deliverables form a chain: each one feeds the next, and a weak link breaks everything after it.",
+     "body": [
+      {"tag": "Practice", "text": "Charter → applicability → inventory → flow maps → application assessment → gap report → risk register → roadmap → design deliverables (policies, notices, contracts, DPIA, security, retention) → operating deliverables (breach playbook, rights workflow, training) → steering, board pack and closure report."},
+      {"tag": "Practice", "text": "Open the **deliverable map** (Practise → Deliverables) to see all 18, with what feeds each one and what depends on it."}
+     ],
+     "clause": [],
+     "client": "When a client asks why the roadmap is late, the answer is usually upstream: the inventory or the application list arrived late.",
+     "check": {"q": "Which deliverable should the remediation roadmap follow from most directly?", "options": [
+      {"t": "The project charter, which sets the programme dates.", "why": "The charter sets scope, not remediation."},
+      {"t": "The training plan, which sets staff readiness.", "why": "Training follows the roadmap."},
+      {"t": "The gap report, through a two-way mapping of gaps.", "why": "Correct."},
+      {"t": "The breach playbook, which sets incident timelines.", "why": "The playbook is an output of the roadmap."}
+     ], "answer": 2}
+    },
+    {
+     "point": "Who does what: the Partner sets direction and signs off, the manager runs the work, consultants gather evidence, and the client owns facts and decisions.",
+     "body": [
+      {"tag": "Practice", "text": "**Partner:** scope, CXO conversations, review at each stage, final sign-off, difficult ratings. **Manager:** plan, workstream coordination, drafting the main documents, rating calibration. **Consultants:** interviews, evidence, testing, first drafts. **Specialists:** legal interpretation flags, security testing. **Client:** sponsor, process and application owners, evidence, factual validation, decisions and risk acceptance."},
+      {"tag": "Practice", "text": "Clients confirm **facts**; the firm owns **ratings**. Disagreements are recorded, not hidden."}
+     ],
+     "clause": [],
+     "client": "Name client owners early. Most delays on DPDP programmes come from waiting for owners who were never named.",
+     "check": {"q": "An application owner disagrees with a High rating but accepts the facts. What should happen?", "options": [
+      {"t": "Keep the rating if it follows the scale; record the disagreement.", "why": "Correct."},
+      {"t": "Lower the rating so that the owner agrees with it.", "why": "Ratings are the firm's judgement."},
+      {"t": "Remove the finding from the report to avoid dispute.", "why": "Hides risk."},
+      {"t": "Ask the Data Protection Board to decide the rating.", "why": "Not its role."}
+     ], "answer": 0}
+    }
+   ],
+   "cxo": {"text": "We will run this in six phases. First we agree scope and owners, then we map your data and systems, assess them against the Act, and give you a funded roadmap. Critical fixes land before 13 May 2027, when duties and penalties start. Your people own the facts and decisions; we own the assessment.", "cite": ["r1.4"]}
+  },
+  {
+   "id": "d8-l2", "type": "lesson", "title": "The Partner review method", "minutes": 15, "topic": "b-method",
+   "screens": [
+    {
+     "point": "Five minutes: is the main message right, supported and usable?",
+     "body": [
+      {"tag": "Practice", "text": "Read the executive summary and the top findings only. Ask three questions. **Right:** is the main message correct, including the law? **Supported:** do the top findings rest on evidence? **Usable:** can the reader act on it: owners, dates, decisions?"},
+      {"tag": "Practice", "text": "Scan for the classic legal errors: legitimate interests, a breach threshold, consent for transfers, a DPO for every Fiduciary, sensitive data categories, a 30-day deadline."},
+      {"tag": "Law", "text": "The facts behind those errors: only consent or certain legitimate uses (s. 4(1)); every breach is intimated (s. 8(6)); transfers are restricted only to notified countries (s. 16(1)); a DPO is required only for SDFs (s. 10(2)).", "cite": ["s4.1", "s8.6", "s16.1", "s10.2"]}
+     ],
+     "clause": ["s4.1"],
+     "client": "If a draft fails the 5-minute review, send it back without a detailed mark-up. Your time is better spent once the message is right.",
+     "check": {"q": "Which finding should stop a draft in the 5-minute review?", "options": [
+      {"t": "A requirement saying high-risk breaches only are notified.", "why": "Correct: wrong law."},
+      {"t": "A table that uses a different font from the template.", "why": "Cosmetic."},
+      {"t": "An appendix that repeats the interview schedule.", "why": "Minor."},
+      {"t": "A recommendation phrased as a question to the client.", "why": "Style point."}
+     ], "answer": 0}
+    },
+    {
+     "point": "Twenty minutes: trace the top findings to evidence, clause, rating, recommendation, owner and date.",
+     "body": [
+      {"tag": "Practice", "text": "Pick the three to five most important findings. For each, check six links: **evidence** (dated, specific), **clause** (correct section or rule), **rating** (follows the scale), **recommendation** (fixes the cause), **owner** (a named person), **date** (before 13 May 2027 for Critical items)."},
+      {"tag": "Practice", "text": "A broken link in the top findings usually means more broken links elsewhere. Ask the team to check the rest before you read further."}
+     ],
+     "clause": [],
+     "client": "Clients rarely challenge the number of findings. They challenge the evidence and the rating of the one that hurts them most. Test that one first.",
+     "check": {"q": "Which link is most often missing in a weak finding?", "options": [
+      {"t": "The section heading above the finding.", "why": "Not a link in the chain."},
+      {"t": "The page number of the finding in the report.", "why": "Not a link in the chain."},
+      {"t": "Dated evidence that supports the rating.", "why": "Correct."},
+      {"t": "The consultant's name who wrote it up.", "why": "Not a link in the chain."}
+     ], "answer": 2}
+    },
+    {
+     "point": "Full review: completeness, consistency, legal accuracy, assumptions, limits and tone.",
+     "body": [
+      {"tag": "Practice", "text": "**Completeness:** every requirement or area has a conclusion. **Consistency:** numbers, ratings and owners match the other deliverables. **Legal accuracy:** every clause checked against the text. **Assumptions:** stated where evidence or law is uncertain. **Limits:** what was not covered. **Tone:** factual, non-blaming, decision-focused."},
+      {"tag": "Practice", "text": "Every deliverable lesson ends with a printable sign-off checklist. Items marked **STOP** must be fixed before the document goes out."}
+     ],
+     "clause": [],
+     "client": "A full review is where contradictions between deliverables surface: a roadmap that skips a Critical gap, or a playbook that contradicts the vendor clause.",
+     "check": {"q": "Which check belongs to the full review rather than the 5-minute review?", "options": [
+      {"t": "Whether the main message is right.", "why": "That is the 5-minute review."},
+      {"t": "Whether the top findings are supported.", "why": "That is the 5-minute review."},
+      {"t": "Whether the reader can act on it.", "why": "That is the 5-minute review."},
+      {"t": "Whether numbers match the other deliverables.", "why": "Correct: consistency."}
+     ], "answer": 3}
+    }
+   ],
+   "cxo": {"text": "Before anything reaches you, I review it three ways: is the message right and usable; do the top findings trace to evidence, the clause, a rating, an owner and a date; and does it agree with every other document we have given you. Wrong law or unsupported findings never leave the team.", "cite": ["s4.1", "s8.6"]}
+  },
+  {"id": "d8-ch", "type": "deliverable", "title": "Project charter and plan: purpose, law, method, anatomy", "minutes": 15, "ref": "d-charter", "sections": ["what", "why", "how", "anatomy"]},
+  {"id": "d8-ap", "type": "deliverable", "title": "Applicability and role assessment: purpose, law, anatomy, defects", "minutes": 15, "ref": "d-applicability", "sections": ["what", "why", "anatomy", "defects"]},
+  {"id": "d8-bo", "type": "buildorder", "title": "Build order: the deliverables on a programme", "minutes": 10, "ref": "bo-1"},
+  {"id": "d8-q", "type": "quiz", "title": "Day 8 quiz", "minutes": 10, "ref": "q-d8"},
+  {"id": "d8-lab1", "type": "lab", "title": "Review lab: charter for a bank", "minutes": 15, "ref": "lab-ch-1"},
+  {"id": "d8-lab2", "type": "lab", "title": "Review lab: applicability memo for a fintech group", "minutes": 15, "ref": "lab-ap-1"},
+  {"id": "d8-ch2", "type": "deliverable", "title": "Charter: defects, review, questions and sign-off", "minutes": 15, "ref": "d-charter", "sections": ["defects", "review", "teamQs", "clientQs", "signoff"]},
+  {"id": "d8-cards", "type": "cards", "title": "Day 8 deliverable flashcards", "minutes": 15, "filter": {"day": "8", "part": "B"}, "limit": 20}
+ ]
+}

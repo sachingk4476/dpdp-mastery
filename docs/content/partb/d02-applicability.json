@@ -1,0 +1,682 @@
+{
+ "deliverables": [
+  {
+   "id": "d-applicability",
+   "n": 2,
+   "short": "Applicability",
+   "title": "Applicability and role assessment",
+   "phase": "Mobilise",
+   "lawBasis": "s. 2, s. 3, s. 17; not itself required",
+   "oneLine": "Decides which entities and activities the Act covers, in what role, and which exemptions or special regimes apply.",
+   "dependsOn": [
+    "d-charter"
+   ],
+   "feeds": [
+    "d-inventory",
+    "d-gap",
+    "d-processor"
+   ],
+   "what": {
+    "purpose": "Establishes for each entity and major activity whether the Act applies, whether the client acts as Data Fiduciary or Data Processor, and which exemptions, child or SDF provisions may apply.",
+    "reader": "General Counsel, DPO or privacy lead, steering committee.",
+    "decision": "Confirm the legal footprint the programme must address, and the role-based obligations that follow."
+   },
+   "why": {
+    "notes": [
+     {
+      "tag": "Law",
+      "text": "The Act applies to digital personal data processed in India, and to processing outside India connected with offering goods or services to Data Principals in India (s. 3(a)–(b)). It excludes personal or domestic purposes and some publicly available data (s. 3(c)).",
+      "cite": [
+       "s3"
+      ]
+     },
+     {
+      "tag": "Law",
+      "text": "Obligations fall on the Data Fiduciary, which alone or with others determines the purpose and means of processing (s. 2(i)). A Data Processor processes on its behalf (s. 2(k)).",
+      "cite": [
+       "s2.i",
+       "s2.k"
+      ]
+     },
+     {
+      "tag": "Practice",
+      "text": "No section requires a written applicability assessment. It is the foundation of every later deliverable: if roles are wrong, notices, contracts and breach duties are wrong too."
+     }
+    ]
+   },
+   "how": [
+    {
+     "step": "Inputs",
+     "text": "Group structure, list of entities and business lines, products, geographies served, outsourcing and group-service arrangements, the charter.",
+     "who": "Manager collects from the client's legal and company secretarial teams."
+    },
+    {
+     "step": "Interviews",
+     "text": "General Counsel, business heads, CIO, procurement, and the heads of any captive or group service centres.",
+     "who": "Partner with General Counsel; manager for the rest."
+    },
+    {
+     "step": "Evidence",
+     "text": "Contracts with group companies and vendors, licences, customer terms, and any processing for foreign clients.",
+     "who": "Consultants."
+    },
+    {
+     "step": "Analysis",
+     "text": "For each entity and activity: territorial test (s. 3), role (s. 2(i), 2(k)), exemptions (s. 17), children (s. 9), SDF likelihood (s. 10), and sector laws (s. 16(2), s. 38).",
+     "who": "Manager with privacy specialist; legal points flagged for client counsel."
+    },
+    {
+     "step": "Drafting",
+     "text": "Applicability matrix with reasons and citations; role determinations; open legal questions.",
+     "who": "Senior consultant drafts; manager edits."
+    },
+    {
+     "step": "Internal review",
+     "text": "Test every role call against who decides purpose and means; test every exemption against its exact conditions.",
+     "who": "Partner and privacy specialist."
+    },
+    {
+     "step": "Client validation",
+     "text": "Walk-through with General Counsel; record the client's positions on open questions.",
+     "who": "Partner."
+    },
+    {
+     "step": "Sign-off",
+     "text": "Steering committee notes the footprint; General Counsel confirms legal positions.",
+     "who": "Client General Counsel and sponsor."
+    }
+   ],
+   "anatomy": [
+    {
+     "section": "Entity and activity matrix",
+     "must": "Each entity and activity, with in or out, and the reason.",
+     "good": "\"GCC processing for US parent: in scope; s. 17(1)(d) partial exemption; s. 8(5) still applies.\"",
+     "weak": "\"All entities in scope.\"",
+     "cite": [
+      "s3",
+      "s17.1"
+     ]
+    },
+    {
+     "section": "Role determinations",
+     "must": "Fiduciary, joint Fiduciary or Processor for each flow, with the facts on purpose and means.",
+     "good": "Separate calls for each purpose where a party plays two roles.",
+     "weak": "Roles copied from contract labels.",
+     "cite": [
+      "s2.i",
+      "s2.k"
+     ]
+    },
+    {
+     "section": "Exemptions",
+     "must": "Each exemption relied on, its conditions, and the duties that remain.",
+     "good": "Lists what s. 17(1) does not disapply (s. 8(1), s. 8(5)).",
+     "weak": "\"Exempt under s. 17\" with no conditions.",
+     "cite": [
+      "s17.1"
+     ]
+    },
+    {
+     "section": "Special regimes",
+     "must": "Children, persons with disability, SDF likelihood, Consent Managers, cross-border processing, sector laws.",
+     "good": "Notes that no SDF has yet been notified and what would follow if one were.",
+     "weak": "Silent on children for a youth product.",
+     "cite": [
+      "s9.1",
+      "s10.1",
+      "s16.2"
+     ]
+    },
+    {
+     "section": "Open legal questions",
+     "must": "Questions for client counsel, with the working assumption used meanwhile.",
+     "good": "Each with an owner and a date.",
+     "weak": "Uncertainty hidden as fact."
+    }
+   ],
+   "defects": [
+    {
+     "defect": "Role taken from the contract label rather than the facts",
+     "consequence": "A vendor that decides its own purposes escapes Fiduciary duties on paper; notices and contracts are wrong.",
+     "cite": [
+      "s2.i"
+     ]
+    },
+    {
+     "defect": "Exemption relied on without its conditions",
+     "consequence": "The client stops doing things the law still requires, such as security (s. 8(5)).",
+     "cite": [
+      "s17.1",
+      "s8.5"
+     ]
+    },
+    {
+     "defect": "Offshore processing for Indian customers treated as out of scope",
+     "consequence": "Ignores s. 3(b); a whole channel goes uncovered.",
+     "cite": [
+      "s3"
+     ]
+    },
+    {
+     "defect": "Employee and vendor-contact data omitted",
+     "consequence": "Large processing areas unassessed.",
+     "cite": [
+      "s2.t"
+     ]
+    },
+    {
+     "defect": "\"Publicly available\" exclusion applied to data published by others",
+     "consequence": "s. 3(c)(ii) covers only data made public by the Data Principal or under a legal duty; misuse leads to unlawful processing.",
+     "cite": [
+      "s3"
+     ]
+    },
+    {
+     "defect": "Children ignored for products that minors can use",
+     "consequence": "Exposure up to ₹200 crore; consent journeys built without parental consent.",
+     "cite": [
+      "s9.1",
+      "asch.3"
+     ]
+    },
+    {
+     "defect": "SDF likelihood stated as certain, or ignored",
+     "consequence": "Either wasted spend or no contingency.",
+     "cite": [
+      "s10.1"
+     ]
+    },
+    {
+     "defect": "Legal conclusions presented as settled",
+     "consequence": "The client relies on contestable positions without knowing it; liability for the firm."
+    },
+    {
+     "defect": "Group-company data sharing assumed to need no ground",
+     "consequence": "Group entities are separate persons; each disclosure is processing needing a ground.",
+     "cite": [
+      "s4.1",
+      "s2.s"
+     ]
+    }
+   ],
+   "review": {
+    "five": [
+     "Is every entity and activity covered, with a clear in or out?",
+     "Are roles decided on facts about purpose and means?",
+     "Are exemptions stated with their conditions and remaining duties?",
+     "Are open legal questions visible?"
+    ],
+    "twenty": [
+     "Take three role calls and check the facts support them.",
+     "Take each exemption and read its exact text against the facts.",
+     "Check children, SDF and cross-border points against the product list.",
+     "Check each open question has an owner and a working assumption."
+    ],
+    "full": [
+     "Completeness across entities, products, data subjects and geographies.",
+     "Consistency with the charter's scope and the inventory.",
+     "Legal accuracy of every citation.",
+     "Assumptions about future notifications labelled as such.",
+     "Limits: positions for counsel to confirm.",
+     "Tone: precise, not alarmist."
+    ]
+   },
+   "teamQs": [
+    {
+     "q": "For the KYC vendor, who decides why the data is processed?",
+     "good": "We checked: the bank decides for onboarding; the vendor also reuses data for its own scoring, so it is a Fiduciary for that.",
+     "worry": "\"The contract says processor.\""
+    },
+    {
+     "q": "Which exemptions are we relying on, and what still applies?",
+     "good": "Each listed with conditions; s. 8(1) and s. 8(5) noted as remaining under s. 17(1).",
+     "worry": "\"The GCC is exempt.\""
+    },
+    {
+     "q": "Does anything in the group serve Indian customers from abroad?",
+     "good": "Yes or no, checked against product and channel lists; s. 3(b) applied.",
+     "worry": "\"Only Indian entities are in scope.\""
+    },
+    {
+     "q": "Can minors use any product?",
+     "good": "Checked each product; minor accounts and youth cards identified.",
+     "worry": "\"We assumed all customers are adults.\""
+    },
+    {
+     "q": "Are we relying on the publicly available exclusion anywhere?",
+     "good": "Only for data the individual made public or published under a legal duty.",
+     "worry": "\"Social media data is public, so it is out.\""
+    },
+    {
+     "q": "How do group companies share data?",
+     "good": "Each sharing flow listed with the ground relied on.",
+     "worry": "\"It is the same group, so it is fine.\""
+    },
+    {
+     "q": "What did we say about SDF status?",
+     "good": "No notification yet; factors in s. 10(1) assessed; contingency proposed.",
+     "worry": "\"The client is an SDF.\""
+    },
+    {
+     "q": "Which conclusions need counsel's view?",
+     "good": "A short list with working assumptions.",
+     "worry": "\"None; it is clear.\""
+    }
+   ],
+   "clientQs": [
+    {
+     "q": "Are we a Fiduciary or a Processor?",
+     "a": "It depends on each flow. Where you decide why and how data is processed, you are a Fiduciary. Where you act only on a client's instructions, you are a Processor for that flow. Many firms are both.",
+     "cite": [
+      "s2.i",
+      "s2.k"
+     ]
+    },
+    {
+     "q": "Does the Act apply to our offshore centre?",
+     "a": "Processing in India is covered. If the centre processes foreign residents' data under a contract with a foreign entity, s. 17(1)(d) removes most duties, but security safeguards and responsibility for processors remain.",
+     "cite": [
+      "s3",
+      "s17.1"
+     ]
+    },
+    {
+     "q": "Are we a Significant Data Fiduciary?",
+     "a": "Not unless the Central Government notifies you. None has been notified so far. We assessed the s. 10(1) factors so you can plan.",
+     "cite": [
+      "s10.1"
+     ]
+    },
+    {
+     "q": "Our customers are adults. Why ask about children?",
+     "a": "Any product that a person under 18 can use triggers verifiable parental consent and the bans on tracking and targeted advertising.",
+     "cite": [
+      "s2.f",
+      "s9.1",
+      "s9.3"
+     ]
+    },
+    {
+     "q": "Do our RBI rules replace the DPDP Act?",
+     "a": "No. The Act applies in addition to other laws and prevails only in a conflict; stricter sector rules on transfers continue.",
+     "cite": [
+      "s38",
+      "s16.2"
+     ]
+    }
+   ],
+   "signoff": [
+    {
+     "item": "Every entity and activity has an in or out call with reasons.",
+     "stop": true
+    },
+    {
+     "item": "Every role call states the facts on purpose and means.",
+     "stop": true
+    },
+    {
+     "item": "Each exemption quotes its conditions and remaining duties.",
+     "stop": true
+    },
+    {
+     "item": "Employees, vendors and other non-customer data are addressed."
+    },
+    {
+     "item": "Children, SDF, Consent Manager, cross-border and sector points are covered."
+    },
+    {
+     "item": "Open legal questions are listed with working assumptions and owners.",
+     "stop": true
+    },
+    {
+     "item": "All citations checked against the official text.",
+     "stop": true
+    },
+    {
+     "item": "Consistent with charter scope."
+    },
+    {
+     "item": "No statement that the client is an SDF unless notified."
+    },
+    {
+     "item": "Version and approval recorded."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "cb-ap-1",
+   "day": 8,
+   "part": "B",
+   "topic": "d-applicability",
+   "front": "What decides Fiduciary or Processor?",
+   "back": "Who determines the purpose and means of processing, on the facts, not the contract label (s. 2(i), 2(k)).",
+   "cite": [
+    "s2.i",
+    "s2.k"
+   ]
+  },
+  {
+   "id": "cb-ap-2",
+   "day": 8,
+   "part": "B",
+   "topic": "d-applicability",
+   "front": "Two territorial tests in s. 3.",
+   "back": "Digital personal data processed in India; and processing outside India connected with offering goods or services to Data Principals in India.",
+   "cite": [
+    "s3"
+   ]
+  },
+  {
+   "id": "cb-ap-3",
+   "day": 8,
+   "part": "B",
+   "topic": "d-applicability",
+   "front": "What still applies under a s. 17(1) exemption?",
+   "back": "s. 8(1) responsibility and s. 8(5) security safeguards.",
+   "cite": [
+    "s17.1"
+   ]
+  },
+  {
+   "id": "cb-ap-4",
+   "day": 8,
+   "part": "B",
+   "topic": "d-applicability",
+   "front": "Limits of the publicly available exclusion.",
+   "back": "Only data made public by the Data Principal, or by another person under a legal duty (s. 3(c)(ii)).",
+   "cite": [
+    "s3"
+   ]
+  },
+  {
+   "id": "cb-ap-5",
+   "day": 8,
+   "part": "B",
+   "topic": "d-applicability",
+   "front": "Is a written applicability assessment required by law?",
+   "back": "No; it is the foundation for every later deliverable.",
+   "tag": "Practice"
+  },
+  {
+   "id": "cb-ap-6",
+   "day": 8,
+   "part": "B",
+   "topic": "d-applicability",
+   "front": "Five special regimes to check in applicability.",
+   "back": "Children and persons with disability, SDF likelihood, Consent Managers, cross-border processing, sector laws.",
+   "cite": [
+    "s9.1",
+    "s10.1",
+    "s16.2"
+   ]
+  },
+  {
+   "id": "cb-ap-7",
+   "day": 8,
+   "part": "B",
+   "topic": "d-applicability",
+   "front": "Group-company sharing: what is the trap?",
+   "back": "Each group entity is a separate person; every disclosure needs a ground.",
+   "cite": [
+    "s2.s",
+    "s4.1"
+   ]
+  },
+  {
+   "id": "cb-ap-8",
+   "day": 8,
+   "part": "B",
+   "topic": "d-applicability",
+   "front": "How should SDF status be stated?",
+   "back": "Not an SDF unless notified; assess the s. 10(1) factors and plan a contingency.",
+   "cite": [
+    "s10.1"
+   ]
+  }
+ ],
+ "labs": [
+  {
+   "id": "lab-ap-1",
+   "deliverable": "d-applicability",
+   "title": "Applicability memo for a fintech group",
+   "minutes": 15,
+   "context": "**Fictional.** Draft applicability section for Tarang Fintech Group (fictional): an Indian lending app, an NBFC partner, a Singapore subsidiary serving Indian users, and a Pune GCC serving a UK insurer. Dated 2 March 2027.",
+   "doc": [
+    {
+     "h": "Entity matrix",
+     "table": {
+      "head": [
+       "Entity / activity",
+       "In scope?",
+       "Role",
+       "Notes"
+      ],
+      "rows": [
+       [
+        {
+         "id": "c1",
+         "t": "Lending app (India)"
+        },
+        "Yes",
+        {
+         "id": "c2",
+         "t": "Fiduciary"
+        },
+        {
+         "id": "s1",
+         "t": "Decides purposes for onboarding, credit decisions and collections."
+        }
+       ],
+       [
+        {
+         "id": "c3",
+         "t": "Lending app, data passed to partner NBFC"
+        },
+        "Yes",
+        {
+         "id": "s2",
+         "t": "Processor"
+        },
+        {
+         "id": "s3",
+         "t": "The NBFC also uses the data for its own credit risk models; the app's terms call the NBFC a service provider."
+        }
+       ],
+       [
+        {
+         "id": "c4",
+         "t": "Singapore subsidiary (app for users in India)"
+        },
+        {
+         "id": "s4",
+         "t": "No"
+        },
+        "—",
+        {
+         "id": "s5",
+         "t": "Data is stored and processed only in Singapore."
+        }
+       ],
+       [
+        {
+         "id": "c5",
+         "t": "Pune GCC (UK insurer's customers)"
+        },
+        "Yes",
+        {
+         "id": "c6",
+         "t": "Processor"
+        },
+        {
+         "id": "s6",
+         "t": "Partial exemption under s. 17(1)(d); security safeguards and s. 8(1) still apply to the Fiduciary."
+        }
+       ],
+       [
+        {
+         "id": "c7",
+         "t": "Employee data (all Indian entities)"
+        },
+        {
+         "id": "s7",
+         "t": "Out of scope"
+        },
+        "—",
+        {
+         "id": "s8",
+         "t": "Covered by employment law instead."
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "h": "Method",
+     "segs": [
+      {
+       "id": "n1",
+       "t": "The matrix was prepared from the group structure chart, customer terms and vendor contracts provided by the Group's legal team."
+      },
+      {
+       "id": "n2",
+       "t": "Interviews were held with the General Counsel, the Chief Technology Officer and the heads of lending and the GCC."
+      },
+      {
+       "id": "n3",
+       "t": "Role calls were tested against who decides the purpose and means of each processing activity."
+      }
+     ]
+    },
+    {
+     "h": "Special regimes",
+     "segs": [
+      {
+       "id": "s9",
+       "t": "Children: the app is restricted to users aged 21 and over; minimum age is verified against PAN and bank KYC."
+      },
+      {
+       "id": "s10",
+       "t": "SDF: the Group is a Significant Data Fiduciary because it has more than one crore users."
+      },
+      {
+       "id": "s11",
+       "t": "Publicly available data: borrowers' social media profiles are outside the Act and may be used for credit scoring."
+      },
+      {
+       "id": "s12",
+       "t": "Sector: RBI digital lending requirements apply alongside the Act; where they are stricter on data storage, they continue to apply."
+      }
+     ]
+    },
+    {
+     "h": "Open questions",
+     "segs": [
+      {
+       "id": "s13",
+       "t": "None. The analysis above is settled."
+      }
+     ]
+    }
+   ],
+   "errors": [
+    {
+     "seg": "s2",
+     "sev": "Critical",
+     "issue": "The NBFC is labelled Processor although it uses the data for its own credit models.",
+     "why": "Role follows purpose and means; for its own models the NBFC is a Fiduciary needing its own ground and notice. Contracts, notices and breach duties built on the wrong role will all be wrong.",
+     "fix": "Record the NBFC as Fiduciary for its own purposes (and Processor only where it acts on the app's instructions); revisit contracts and notices.",
+     "cite": [
+      "s2.i",
+      "s2.k"
+     ]
+    },
+    {
+     "seg": "s4",
+     "sev": "Critical",
+     "issue": "Singapore subsidiary marked out of scope.",
+     "why": "Processing outside India connected with offering services to Data Principals in India is covered by s. 3(b). Storage location does not matter.",
+     "fix": "Bring it into scope as a Fiduciary under s. 3(b).",
+     "cite": [
+      "s3"
+     ]
+    },
+    {
+     "seg": "s7",
+     "sev": "Major",
+     "issue": "Employee data excluded.",
+     "why": "Staff data is digital personal data; employment law does not displace the Act. Some processing may rely on s. 7(i), but security, retention and breach duties apply.",
+     "fix": "Bring employee data into scope; assess grounds under s. 7(i) and consent where needed.",
+     "cite": [
+      "s2.t",
+      "s7"
+     ]
+    },
+    {
+     "seg": "s10",
+     "sev": "Major",
+     "issue": "States SDF status as fact based on a user count.",
+     "why": "Only a Central Government notification makes a Fiduciary an SDF; no automatic threshold exists. The client would spend on the wrong basis.",
+     "fix": "Say: not notified; assess s. 10(1) factors; plan a contingency.",
+     "cite": [
+      "s10.1"
+     ]
+    },
+    {
+     "seg": "s11",
+     "sev": "Critical",
+     "issue": "Treats social media profiles as outside the Act.",
+     "why": "s. 3(c)(ii) covers only data made public by the Data Principal herself or under a legal duty, and even then using it for credit scoring needs care. Data scraped from profiles may include content posted by others.",
+     "fix": "Remove; treat scraped data as in scope unless each item clearly meets s. 3(c)(ii); flag for counsel.",
+     "cite": [
+      "s3"
+     ]
+    },
+    {
+     "seg": "s13",
+     "sev": "Major",
+     "issue": "No open questions recorded.",
+     "why": "Role splits, the age assurance approach and sector overlap are contestable; hiding uncertainty exposes client and firm.",
+     "fix": "List the open questions with working assumptions and owners.",
+     "tag": "Practice"
+    },
+    {
+     "seg": "s5",
+     "sev": "Minor",
+     "issue": "Supporting note reflects the same misunderstanding: storage location is irrelevant to s. 3(b).",
+     "why": "Leaves the wrong reasoning in the document even after the scope call is fixed.",
+     "fix": "Delete or replace with the s. 3(b) reasoning.",
+     "cite": [
+      "s3"
+     ]
+    }
+   ],
+   "decoys": [
+    {
+     "seg": "s6",
+     "why": "Correct: s. 17(1)(d) disapplies most duties for foreign Data Principals' data processed under a contract with a foreign person; s. 8(1) and s. 8(5) remain.",
+     "cite": [
+      "s17.1"
+     ]
+    },
+    {
+     "seg": "s9",
+     "why": "Acceptable: a 21+ product with verified age has a reasonable basis for treating children as out of scope; it should still be monitored.",
+     "cite": [
+      "s2.f"
+     ]
+    },
+    {
+     "seg": "s12",
+     "why": "Correct: s. 16(2) preserves stricter sector rules on transfers, and s. 38 makes the Act additional to other laws.",
+     "cite": [
+      "s16.2",
+      "s38"
+     ]
+    }
+   ],
+   "modelComment": "**Please rework the matrix before General Counsel sees it.**\n- **NBFC role:** it uses the data for its own models, so it is a Fiduciary for that purpose (s. 2(i)), whatever our terms call it. Split the role by purpose and flag the contract and notice consequences.\n- **Singapore:** s. 3(b) brings it in; where the servers sit does not matter. Delete the storage note.\n- **Employees:** bring them in scope; s. 7(i) may cover much of it, but security, retention and breach still apply.\n- **SDF:** no automatic threshold. Say not notified, assess s. 10(1) factors, and plan a contingency.\n- **Social media:** remove the statement that it is outside the Act; s. 3(c)(ii) is narrow. Flag for counsel.\n- **Open questions:** there are several. List them with working assumptions."
+  }
+ ]
+}

@@ -1,0 +1,637 @@
+{
+ "deliverables": [
+  {
+   "id": "d-rights",
+   "n": 16,
+   "short": "Rights and grievances",
+   "title": "Rights and grievance workflow",
+   "phase": "Implement",
+   "lawBasis": "ss. 11–14, s. 8(10), s. 13; Rules 9, 14",
+   "oneLine": "Designs how the client receives, verifies, fulfils and records requests for access, correction, erasure, nomination and grievances.",
+   "dependsOn": [
+    "d-governance",
+    "d-notice",
+    "d-retention"
+   ],
+   "feeds": [
+    "d-training"
+   ],
+   "what": {
+    "purpose": "End-to-end workflow: channels, identity checks, routing, fulfilment steps, response periods, templates, escalation and metrics.",
+    "reader": "Customer service, operations, IT, DPO.",
+    "decision": "Approve the workflow, published period and tools for build."
+   },
+   "why": {
+    "notes": [
+     {
+      "tag": "Law",
+      "text": "Data Principals have rights to a summary of personal data and processing, and the identities of Fiduciaries and Processors it was shared with (s. 11), to correction, completion, updating and erasure (s. 12), to grievance redressal (s. 13), and to nominate (s. 14).",
+      "cite": [
+       "s11.1",
+       "s12",
+       "s13",
+       "s14"
+      ]
+     },
+     {
+      "tag": "Law",
+      "text": "Rule 14 requires the means of making requests to be published, and a grievance response period not exceeding ninety days to be published and implemented with appropriate measures.",
+      "cite": [
+       "r14.1",
+       "r14.3"
+      ]
+     },
+     {
+      "tag": "Law",
+      "text": "A Data Principal must exhaust the Fiduciary's grievance route before approaching the Board (s. 13(3)).",
+      "cite": [
+       "s13.3"
+      ]
+     }
+    ]
+   },
+   "how": [
+    {
+     "step": "Inputs",
+     "text": "Inventory, retention schedule, current complaint processes, channels.",
+     "who": "Consultant."
+    },
+    {
+     "step": "Workshops",
+     "text": "Customer service, operations, IT and Legal on each right.",
+     "who": "Manager."
+    },
+    {
+     "step": "Design",
+     "text": "Channels, identity verification, routing, fulfilment per right, exemptions (for example, legal retention), templates.",
+     "who": "Specialist with process owners."
+    },
+    {
+     "step": "Data retrieval",
+     "text": "How to assemble a summary of data and recipients from systems.",
+     "who": "Technical consultant with IT."
+    },
+    {
+     "step": "Drafting",
+     "text": "Workflow, procedures, templates, metrics.",
+     "who": "Consultants."
+    },
+    {
+     "step": "Internal review",
+     "text": "Check each right against ss. 11–14 and Rule 14.",
+     "who": "Partner."
+    },
+    {
+     "step": "Pilot",
+     "text": "Run test requests end to end.",
+     "who": "Client team."
+    },
+    {
+     "step": "Sign-off",
+     "text": "Approve and publish means and period.",
+     "who": "DPO, Head of Customer Service."
+    }
+   ],
+   "anatomy": [
+    {
+     "section": "Published means and period",
+     "must": "Where and how to make requests; identifiers needed; grievance period ≤ 90 days.",
+     "good": "Prominent on website and app.",
+     "weak": "Hidden in the policy.",
+     "cite": [
+      "r14.1",
+      "r14.3"
+     ]
+    },
+    {
+     "section": "Identity verification",
+     "must": "Proportionate checks using existing identifiers.",
+     "good": "Logged-in app request needs no extra ID.",
+     "weak": "Notarised documents for everyone."
+    },
+    {
+     "section": "Fulfilment per right",
+     "must": "Steps, systems, recipients, exceptions.",
+     "good": "Access response lists all Fiduciaries and Processors.",
+     "weak": "\"Provide data on request.\"",
+     "cite": [
+      "s11.1"
+     ]
+    },
+    {
+     "section": "Erasure and exceptions",
+     "must": "How legal retention and the one-year minimum apply.",
+     "good": "Explains what is kept and why in the reply.",
+     "weak": "Refuses all erasure.",
+     "cite": [
+      "s12.3",
+      "r8.3"
+     ]
+    },
+    {
+     "section": "Responses",
+     "must": "Templates that include the published contact (Rule 9).",
+     "good": "Clear outcome and next steps, including the Board route after exhaustion.",
+     "weak": "No contact.",
+     "cite": [
+      "r9",
+      "s13.3"
+     ]
+    },
+    {
+     "section": "Metrics",
+     "must": "Volumes, timeliness, outcomes, escalations.",
+     "good": "Monthly dashboard.",
+     "weak": "None."
+    }
+   ],
+   "defects": [
+    {
+     "defect": "Grievance period over 90 days",
+     "consequence": "Breach of Rule 14(3).",
+     "cite": [
+      "r14.3"
+     ]
+    },
+    {
+     "defect": "Means of request not published",
+     "consequence": "Breach of Rule 14(1).",
+     "cite": [
+      "r14.1"
+     ]
+    },
+    {
+     "defect": "Access reply omits recipients",
+     "consequence": "Breach of s. 11(1)(b).",
+     "cite": [
+      "s11.1"
+     ]
+    },
+    {
+     "defect": "Portability or objection rights offered as statutory",
+     "consequence": "Misstates law; creates unnecessary obligations."
+    },
+    {
+     "defect": "Erasure refused without explaining legal retention",
+     "consequence": "Complaints and Board escalation."
+    },
+    {
+     "defect": "Excessive identity checks",
+     "consequence": "Discourages lawful requests; complaints."
+    },
+    {
+     "defect": "Responses without the Rule 9 contact",
+     "consequence": "Breach of Rule 9.",
+     "cite": [
+      "r9"
+     ]
+    },
+    {
+     "defect": "No nomination route",
+     "consequence": "Breach of s. 14.",
+     "cite": [
+      "s14"
+     ]
+    },
+    {
+     "defect": "No tracking",
+     "consequence": "Cannot prove timeliness."
+    }
+   ],
+   "review": {
+    "five": [
+     "Are means and period published, and is the period ≤ 90 days?",
+     "Is every statutory right covered?",
+     "Do access replies list recipients?",
+     "Is erasure handled with legal retention?"
+    ],
+    "twenty": [
+     "Walk one access request end to end.",
+     "Check templates against Rule 9.",
+     "Check identity verification proportionality.",
+     "Check metrics."
+    ],
+    "full": [
+     "Completeness.",
+     "Consistency with retention and notices.",
+     "Legal accuracy.",
+     "Operability.",
+     "Limits.",
+     "Tone of replies."
+    ]
+   },
+   "teamQs": [
+    {
+     "q": "What period did we publish?",
+     "good": "A specific period not exceeding 90 days, achievable by operations.",
+     "worry": "\"120 days to be safe.\""
+    },
+    {
+     "q": "How do we compile recipients for an access request?",
+     "good": "From the inventory and vendor list, by product.",
+     "worry": "\"We tell them 'partners'.\""
+    },
+    {
+     "q": "Do we offer portability?",
+     "good": "Not a DPDP right; optional business decision.",
+     "worry": "\"Yes, the law requires it.\""
+    },
+    {
+     "q": "How do we handle erasure where law requires retention?",
+     "good": "Explain what is kept and why, and erase the rest.",
+     "worry": "\"We refuse.\""
+    },
+    {
+     "q": "How do we verify identity?",
+     "good": "Use logged-in sessions or existing identifiers.",
+     "worry": "\"Ask for notarised copies.\""
+    },
+    {
+     "q": "Where is nomination handled?",
+     "good": "Form and process with verification of the nominee on use.",
+     "worry": "\"Insurance nomination covers it.\""
+    },
+    {
+     "q": "Do replies include the Rule 9 contact?",
+     "good": "Yes, in every template.",
+     "worry": "\"Not needed.\""
+    },
+    {
+     "q": "Did we pilot it?",
+     "good": "Yes, with timings.",
+     "worry": "\"Will test after go-live.\""
+    }
+   ],
+   "clientQs": [
+    {
+     "q": "How fast must we respond?",
+     "a": "Within the grievance period you publish, which cannot exceed 90 days. Aim much shorter for simple requests.",
+     "cite": [
+      "r14.3"
+     ]
+    },
+    {
+     "q": "Must we delete everything a customer asks us to?",
+     "a": "Erase what is no longer needed, but keep what law requires and the Rule 8(3) one-year minimum, and explain this in the reply.",
+     "cite": [
+      "s12.3",
+      "s8.7",
+      "r8.3"
+     ]
+    },
+    {
+     "q": "Do customers have a right to portability?",
+     "a": "No. The Act gives access, correction, erasure, grievance redressal and nomination."
+    },
+    {
+     "q": "Can a customer go straight to the Board?",
+     "a": "Only after exhausting your grievance route.",
+     "cite": [
+      "s13.3"
+     ]
+    },
+    {
+     "q": "Is an insurance nomination enough for s. 14?",
+     "a": "No. s. 14 nomination is for exercising data rights on death or incapacity; it is separate from a policy nominee.",
+     "cite": [
+      "s14"
+     ]
+    }
+   ],
+   "signoff": [
+    {
+     "item": "Means of request published prominently.",
+     "stop": true
+    },
+    {
+     "item": "Grievance period published and ≤ 90 days.",
+     "stop": true
+    },
+    {
+     "item": "Access replies include data summary and all recipients.",
+     "stop": true
+    },
+    {
+     "item": "Correction, erasure and nomination processes defined."
+    },
+    {
+     "item": "Erasure exceptions explained to the requester."
+    },
+    {
+     "item": "No non-existent rights presented as statutory.",
+     "stop": true
+    },
+    {
+     "item": "Templates include the Rule 9 contact."
+    },
+    {
+     "item": "Identity verification proportionate."
+    },
+    {
+     "item": "Tracking and metrics in place."
+    },
+    {
+     "item": "Piloted end to end."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "cb-rg-1",
+   "day": 11,
+   "part": "B",
+   "topic": "d-rights",
+   "front": "The statutory rights.",
+   "back": "Access to summary and recipients (s. 11); correction and erasure (s. 12); grievance redressal (s. 13); nomination (s. 14).",
+   "cite": [
+    "s11",
+    "s12",
+    "s13",
+    "s14"
+   ]
+  },
+  {
+   "id": "cb-rg-2",
+   "day": 11,
+   "part": "B",
+   "topic": "d-rights",
+   "front": "What must an access reply include?",
+   "back": "Summary of data and processing, and identities of all Fiduciaries and Processors it was shared with, with a description of the data.",
+   "cite": [
+    "s11.1"
+   ]
+  },
+  {
+   "id": "cb-rg-3",
+   "day": 11,
+   "part": "B",
+   "topic": "d-rights",
+   "front": "Rule 14 publication duties.",
+   "back": "Means of making requests and identifiers needed; grievance response period up to 90 days.",
+   "cite": [
+    "r14.1",
+    "r14.3"
+   ]
+  },
+  {
+   "id": "cb-rg-4",
+   "day": 11,
+   "part": "B",
+   "topic": "d-rights",
+   "front": "Board complaint timing.",
+   "back": "Only after exhausting the Fiduciary's grievance route (s. 13(3)).",
+   "cite": [
+    "s13.3"
+   ]
+  },
+  {
+   "id": "cb-rg-5",
+   "day": 11,
+   "part": "B",
+   "topic": "d-rights",
+   "front": "Rights NOT in the Act.",
+   "back": "Portability, objection, restriction, rights on automated decisions.",
+   "tag": "Practice"
+  },
+  {
+   "id": "cb-rg-6",
+   "day": 11,
+   "part": "B",
+   "topic": "d-rights",
+   "front": "What must every rights response mention?",
+   "back": "Business contact of the DPO or person who can answer (Rule 9).",
+   "cite": [
+    "r9"
+   ]
+  },
+  {
+   "id": "cb-rg-7",
+   "day": 11,
+   "part": "B",
+   "topic": "d-rights",
+   "front": "Erasure where law requires retention.",
+   "back": "Keep what is required, restricted; erase the rest; explain in the reply.",
+   "cite": [
+    "s8.7",
+    "s12.3"
+   ]
+  },
+  {
+   "id": "cb-rg-8",
+   "day": 11,
+   "part": "B",
+   "topic": "d-rights",
+   "front": "Insurance nominee vs s. 14 nominee.",
+   "back": "Different: s. 14 nominates someone to exercise data rights on death or incapacity.",
+   "cite": [
+    "s14"
+   ]
+  }
+ ],
+ "labs": [
+  {
+   "id": "lab-rg-1",
+   "deliverable": "d-rights",
+   "title": "Rights workflow for a life insurer",
+   "minutes": 15,
+   "context": "**Fictional.** Draft rights and grievance workflow for Dhauladhar Life (fictional), March 2027.",
+   "doc": [
+    {
+     "h": "Publication",
+     "segs": [
+      {
+       "id": "s1",
+       "t": "The website and app publish a \"Your data rights\" page describing how to make requests and the policy number or registered mobile number needed to identify the customer."
+      },
+      {
+       "id": "s2",
+       "t": "Grievances are resolved within 120 days of receipt."
+      }
+     ]
+    },
+    {
+     "h": "Rights",
+     "table": {
+      "head": [
+       "Right",
+       "Process"
+      ],
+      "rows": [
+       [
+        {
+         "id": "c1",
+         "t": "Access"
+        },
+        {
+         "id": "s3",
+         "t": "Customer receives a summary of personal data held; recipients are not disclosed for commercial confidentiality."
+        }
+       ],
+       [
+        {
+         "id": "c2",
+         "t": "Correction"
+        },
+        {
+         "id": "c3",
+         "t": "Customer submits corrected details with proof; updated within 15 working days."
+        }
+       ],
+       [
+        {
+         "id": "c4",
+         "t": "Erasure"
+        },
+        {
+         "id": "s4",
+         "t": "Erasure requests are refused while any policy is active."
+        }
+       ],
+       [
+        {
+         "id": "c5",
+         "t": "Portability"
+        },
+        {
+         "id": "s5",
+         "t": "Customers may request their data in machine-readable format, as required by section 11."
+        }
+       ],
+       [
+        {
+         "id": "c6",
+         "t": "Nomination"
+        },
+        {
+         "id": "s6",
+         "t": "The policy nominee is treated as the nominee under section 14."
+        }
+       ],
+       [
+        {
+         "id": "c7",
+         "t": "Grievance"
+        },
+        {
+         "id": "c8",
+         "t": "Escalation to the Grievance Officer after 15 days; then to the DPO."
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "h": "Verification and responses",
+     "segs": [
+      {
+       "id": "s7",
+       "t": "Requests from a logged-in app session need no further identity proof."
+      },
+      {
+       "id": "s8",
+       "t": "Email requests require a notarised copy of identity proof."
+      },
+      {
+       "id": "s9",
+       "t": "Every response includes the business contact information of the person who can answer questions about processing."
+      },
+      {
+       "id": "s10",
+       "t": "After the grievance route is exhausted, customers may complain to the Data Protection Board."
+      }
+     ]
+    }
+   ],
+   "errors": [
+    {
+     "seg": "s2",
+     "sev": "Critical",
+     "issue": "120-day grievance period.",
+     "why": "Rule 14(3) caps it at 90 days.",
+     "fix": "Publish a period of 90 days or less.",
+     "cite": [
+      "r14.3"
+     ]
+    },
+    {
+     "seg": "s3",
+     "sev": "Critical",
+     "issue": "Recipients withheld.",
+     "why": "s. 11(1)(b) requires identities of all Fiduciaries and Processors that received the data.",
+     "fix": "Disclose recipients with a description of data shared.",
+     "cite": [
+      "s11.1"
+     ]
+    },
+    {
+     "seg": "s4",
+     "sev": "Major",
+     "issue": "Blanket refusal while a policy is active.",
+     "why": "Some data may be unnecessary even during the policy; refusals must be justified by purpose or legal retention.",
+     "fix": "Assess each request; erase what is not needed; explain what is retained.",
+     "cite": [
+      "s12.3",
+      "s8.7"
+     ]
+    },
+    {
+     "seg": "s5",
+     "sev": "Major",
+     "issue": "Portability attributed to s. 11.",
+     "why": "No portability right exists in the Act.",
+     "fix": "Remove the legal claim; offer it only as a voluntary service.",
+     "cite": [
+      "s11.1"
+     ]
+    },
+    {
+     "seg": "s6",
+     "sev": "Major",
+     "issue": "Policy nominee treated as s. 14 nominee.",
+     "why": "s. 14 nomination is a distinct right to nominate a person to exercise data rights.",
+     "fix": "Create a separate nomination process.",
+     "cite": [
+      "s14"
+     ]
+    },
+    {
+     "seg": "s8",
+     "sev": "Minor",
+     "issue": "Notarised ID for email requests.",
+     "why": "Disproportionate; discourages lawful requests.",
+     "fix": "Use verification through registered contact details.",
+     "tag": "Practice"
+    }
+   ],
+   "decoys": [
+    {
+     "seg": "s1",
+     "why": "Correct: Rule 14(1).",
+     "cite": [
+      "r14.1"
+     ]
+    },
+    {
+     "seg": "s7",
+     "why": "Proportionate verification."
+    },
+    {
+     "seg": "s9",
+     "why": "Correct: Rule 9.",
+     "cite": [
+      "r9"
+     ]
+    },
+    {
+     "seg": "s10",
+     "why": "Correct: s. 13(3).",
+     "cite": [
+      "s13.3"
+     ]
+    }
+   ],
+   "modelComment": "**Publication and verification are sound; four rights are handled wrongly.**\n- **Period:** 120 days breaches Rule 14(3); maximum 90.\n- **Access:** recipients must be disclosed (s. 11(1)(b)).\n- **Erasure:** no blanket refusal; assess and explain.\n- **Portability:** not a DPDP right; remove the legal claim.\n- **Nomination:** s. 14 is separate from the policy nominee.\n- **Minor:** drop notarised ID."
+  }
+ ]
+}

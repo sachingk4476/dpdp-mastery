@@ -1,7 +1,7 @@
 // Service worker: caches the whole app and all public content on install.
 // One cache per version. Old and new files are never mixed: the active worker serves only its own cache.
 // A new version waits until the user taps "Update now" (SKIP_WAITING); it never activates mid-session on its own.
-const VERSION = "2026.12.22.2142-23c7d507";
+const VERSION = "2026.12.22.2213-954c06fb";
 const FILES = [
 "./",
 "./index.html",
@@ -49,12 +49,36 @@ const FILES = [
 "./content/days/day05.json",
 "./content/days/day06.json",
 "./content/days/day07.json",
+"./content/days/day08.json",
+"./content/days/day09.json",
+"./content/days/day10.json",
+"./content/days/day11.json",
+"./content/days/day12.json",
 "./content/law/act.json",
 "./content/law/commencement.json",
 "./content/law/notes.json",
 "./content/law/rules.json",
 "./content/law/sector.json",
 "./content/meta.json",
+"./content/partb/d01-charter.json",
+"./content/partb/d02-applicability.json",
+"./content/partb/d03-inventory.json",
+"./content/partb/d04-flows.json",
+"./content/partb/d05-appassess.json",
+"./content/partb/d06-gap.json",
+"./content/partb/d07-risk.json",
+"./content/partb/d08-roadmap.json",
+"./content/partb/d09-governance.json",
+"./content/partb/d10-notice.json",
+"./content/partb/d11-processor.json",
+"./content/partb/d12-dpia.json",
+"./content/partb/d13-security.json",
+"./content/partb/d14-retention.json",
+"./content/partb/d15-breach.json",
+"./content/partb/d16-rights.json",
+"./content/partb/d17-training.json",
+"./content/partb/d18-steerco.json",
+"./content/partb/partb.json",
 "./content/topics.json"
 ];
 const CACHE = `dpdpm-${VERSION}`;

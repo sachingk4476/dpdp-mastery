@@ -72,10 +72,39 @@ for (const w of WIDTHS) {
   ok(/Roles/.test(await page.textContent('#main')), `[${w}] scenario: model answer not shown`);
   await page.screenshot({ path: `screens/flow-${w}-scenario.png`, fullPage: true });
 
+  // 4b. Review lab: mark two planted errors and one decoy, compare, write a comment.
+  await go('#/lab/lab-gp-1');
+  for (const [seg, sev] of [['s6', 'Critical'], ['s12', 'Critical'], ['s5', 'Major']]) {
+    await page.locator(`#main .seg[data-seg="${seg}"]`).first().click();
+    await page.locator('#modal-root .sev button', { hasText: sev }).first().click();
+    await page.waitForTimeout(100);
+  }
+  ok(/3 marked/.test(await page.textContent('#main')), `[${w}] lab: marks not counted`);
+  await page.locator('#main button', { hasText: 'Compare with the answer key' }).click();
+  await page.waitForTimeout(300);
+  const labTxt = await page.textContent('#main');
+  ok(/Found 2 of 7 planted errors/.test(labTxt), `[${w}] lab: wrong hit count`);
+  ok(/1 false alarm/.test(labTxt), `[${w}] lab: decoy not counted as false alarm`);
+  ok(await page.locator('#main .seg.miss').count() >= 5, `[${w}] lab: missed errors not highlighted`);
+  await page.fill('#main textarea', 'C2 states a ground that does not exist; restate and rerate.');
+  await page.locator('#main button', { hasText: 'Show model comment' }).click();
+  await page.waitForTimeout(200);
+  ok(/Model comment/.test(await page.textContent('#main')), `[${w}] lab: model comment not shown`);
+  await page.screenshot({ path: `screens/flow-${w}-lab.png`, fullPage: true });
+  st = await state();
+  ok(st.labs && st.labs['lab-gp-1'] && st.labs['lab-gp-1'].best > 0 && st.labs['lab-gp-1'].comment, `[${w}] lab: result or comment not saved`);
+
+  // 4c. Consistency drill.
+  await go('#/consistency/cx-1');
+  await page.locator('#main .seg', { hasText: 'G2 (Critical)' }).first().click();
+  await page.locator('#main button', { hasText: 'Check my answer' }).click();
+  await page.waitForTimeout(200);
+  ok(/1 of 4 conflicts found/.test(await page.textContent('#main')), `[${w}] consistency: wrong result`);
+
   // 5. Reload persistence.
   await page.reload(); await page.waitForSelector('#main .btn');
   st = await state();
-  ok(st.done && st.done['d1-l1'] && st.tests['q-d1'], `[${w}] reload: progress lost`);
+  ok(st.done && st.done['d1-l1'] && st.tests['q-d1'] && st.labs && st.labs['lab-gp-1'], `[${w}] reload: progress lost`);
   await go('#/today');
   ok(/1\/7 core blocks done|2\/7 core blocks done/.test(await page.textContent('#main')), `[${w}] today: progress count not shown`);
 

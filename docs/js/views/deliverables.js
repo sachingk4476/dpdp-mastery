@@ -25,7 +25,7 @@ export function map(q = {}) {
     for (const d of ds) {
       nodes.push(h('a', { class: 'list-item', href: `#/deliverable/${d.id}` }, h('span', { class: 'li-main' },
         h('span', { class: 'li-title' }, `${d.n}. ${d.title}`), h('span', { class: 'li-sub' }, d.oneLine),
-        h('span', { class: 'li-sub' }, `Fed by: ${names(d.feeds)} · Feeds: ${names(d.dependsOn)}`))));
+        h('span', { class: 'li-sub' }, `Fed by: ${names(d.dependsOn)} · Feeds: ${names(d.feeds)}`))));
     }
   }
   nodes.push(h('div', { class: 'btnrow' }, h('a', { class: 'btn', href: '#/labs' }, 'Review labs and drills')));
@@ -67,7 +67,7 @@ export function lesson(id, q = {}, ctx = null) {
     nodes.push(sec);
   }
   if (only) nodes.push(h('p', null, h('a', { href: `#/deliverable/${id}` }, 'Open the full lesson')));
-  const labs = C.labs.filter(l => l.deliverable === id);
+  const labs = C.labs.filter(l => l.deliverable === id && !l.finalTest);
   if (labs.length) nodes.push(h('div', { class: 'section-label' }, 'Review labs'), ...labs.map(labItem));
   const pr = C.priv?.reviews?.filter(r => r.deliverable === id) || [];
   if (pr.length) nodes.push(h('div', { class: 'section-label' }, 'Real sample review (private pack)'), ...pr.map(r => h('a', { class: 'list-item', href: `#/private/${r.id}` }, h('span', { class: 'li-main' }, h('span', { class: 'li-title' }, r.title)))));

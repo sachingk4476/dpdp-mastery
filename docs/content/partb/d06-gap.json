@@ -1,0 +1,1265 @@
+{
+ "deliverables": [
+  {
+   "id": "d-gap",
+   "n": 6,
+   "short": "Gap report",
+   "title": "Gap report",
+   "phase": "Assess",
+   "lawBasis": "Not required by law; measures compliance with the Act and Rules",
+   "oneLine": "Compares the client's current state with each DPDP requirement, rates the gaps and explains their root causes.",
+   "dependsOn": [
+    "d-applicability",
+    "d-appassess"
+   ],
+   "feeds": [
+    "d-risk",
+    "d-roadmap"
+   ],
+   "what": {
+    "purpose": "States, requirement by requirement, where the client meets the Act and Rules, where it does not, how serious each gap is, why it exists, and what must change.",
+    "reader": "Steering committee, General Counsel, DPO, CRO, CIO; summary for the board.",
+    "decision": "Accept the gaps and their ratings, and approve the remediation roadmap and budget that follow."
+   },
+   "why": {
+    "notes": [
+     {
+      "tag": "Interpretation",
+      "text": "The Act does not require a gap report. It is the client's main evidence that it identified what s. 8(4) calls appropriate technical and organisational measures, and it drives everything due by 13 May 2027.",
+      "cite": [
+       "s8.4",
+       "r1.4"
+      ]
+     },
+     {
+      "tag": "Interpretation",
+      "text": "In a Board inquiry, the s. 33(2) factors include the type and nature of the breach and the action taken to mitigate it. A dated gap report with a funded roadmap is the best evidence of diligence; an ignored gap report is evidence against the client.",
+      "cite": [
+       "s33.2"
+      ]
+     },
+     {
+      "tag": "Practice",
+      "text": "It is the deliverable a client remembers. If its ratings are inflated, the client stops trusting the firm; if they are soft, the client is exposed and the firm with it."
+     }
+    ]
+   },
+   "how": [
+    {
+     "step": "Inputs",
+     "text": "Applicability matrix, inventory, flow maps, application assessments, policies, contracts, previous audits, and a requirements catalogue built from the Act and Rules.",
+     "who": "Manager owns the requirements catalogue; privacy specialist checks it against the text."
+    },
+    {
+     "step": "Interviews",
+     "text": "Control owners for each requirement area: legal, compliance, IT, security, customer service, HR, procurement, marketing.",
+     "who": "Consultants by area; Partner for CXO interviews."
+    },
+    {
+     "step": "Evidence",
+     "text": "Documents and system evidence for each control; sample testing for key controls such as withdrawal, erasure, breach notification and access.",
+     "who": "Consultants; technical team for system tests."
+    },
+    {
+     "step": "Analysis",
+     "text": "For each requirement: current state, gap, rating (impact and likelihood), root cause, and recommendation. Merge duplicates by root cause.",
+     "who": "Senior consultants; manager calibrates ratings."
+    },
+    {
+     "step": "Drafting",
+     "text": "Executive summary, method and scope, requirement-by-requirement findings, root-cause themes, ratings, recommendations, link to roadmap.",
+     "who": "Manager drafts summary; consultants draft findings."
+    },
+    {
+     "step": "Internal review",
+     "text": "Partner applies the 5-minute, 20-minute and full review; quality reviewer checks legal accuracy.",
+     "who": "Partner and quality reviewer."
+    },
+    {
+     "step": "Client validation",
+     "text": "Factual accuracy review with control owners; ratings discussed with the DPO and CRO; disagreements recorded, not hidden.",
+     "who": "Manager; Partner for contested ratings."
+    },
+    {
+     "step": "Sign-off",
+     "text": "Steering committee accepts; board summary prepared.",
+     "who": "Sponsor and steering committee."
+    }
+   ],
+   "anatomy": [
+    {
+     "section": "Executive summary",
+     "must": "Overall position, top five gaps, exposure, root-cause themes, and the decision needed.",
+     "good": "One page; every statement traceable to a finding.",
+     "weak": "Counts of gaps by colour with no message."
+    },
+    {
+     "section": "Scope and method",
+     "must": "Entities, processes, applications covered and excluded; evidence and testing approach; rating scale; limits.",
+     "good": "States sample sizes and what was not tested.",
+     "weak": "\"Comprehensive review of all processes.\""
+    },
+    {
+     "section": "Requirements catalogue",
+     "must": "Each requirement with its clause, grouped by area.",
+     "good": "Separate rows for s. 6(4) withdrawal and s. 6(6) processor stop.",
+     "weak": "\"Consent requirements\" as one row.",
+     "cite": [
+      "s6.4",
+      "s6.6"
+     ]
+    },
+    {
+     "section": "Findings",
+     "must": "Current state, gap, evidence reference, clause, rating with rationale, root cause, recommendation, owner and target date.",
+     "good": "\"Withdrawal does not stop the marketing platform (test 14 Jan 2027, account T-3). s. 6(4), 6(6). High.\"",
+     "weak": "\"Consent process needs improvement.\""
+    },
+    {
+     "section": "Root-cause themes",
+     "must": "Causes that explain many gaps: no consent service, no data ownership, weak vendor management.",
+     "good": "Each theme lists the findings it explains.",
+     "weak": "No themes; 140 unconnected findings."
+    },
+    {
+     "section": "Uncertainties",
+     "must": "Where the law is unclear and the position taken.",
+     "good": "\"Rule 7 'becoming aware' is untested; we assumed the time of first credible internal report.\"",
+     "weak": "Uncertainty presented as settled.",
+     "cite": [
+      "r7"
+     ]
+    },
+    {
+     "section": "Link to the roadmap",
+     "must": "Each Critical and High gap mapped to a roadmap initiative.",
+     "good": "Mapping table, with no orphan gaps and no orphan initiatives.",
+     "weak": "Roadmap attached separately with no mapping."
+    }
+   ],
+   "defects": [
+    {
+     "defect": "Requirement misstated (for example, legitimate interests, breach threshold, consent for transfers)",
+     "consequence": "The client remediates the wrong thing and misses the real duty; the firm's credibility is gone.",
+     "cite": [
+      "s4.1",
+      "s8.6",
+      "s16.1"
+     ]
+    },
+    {
+     "defect": "Findings without evidence",
+     "consequence": "Ratings are challenged, or the client is given false assurance."
+    },
+    {
+     "defect": "Scope narrower than the charter without saying so",
+     "consequence": "The client believes areas were assessed that were not."
+    },
+    {
+     "defect": "Ratings inconsistent or inflated",
+     "consequence": "Budget goes to the wrong places; the client loses trust in the whole report."
+    },
+    {
+     "defect": "Duplicated findings across areas",
+     "consequence": "Inflated gap counts and duplicated remediation."
+    },
+    {
+     "defect": "Symptoms reported, root causes missing",
+     "consequence": "Remediation fixes instances, not the cause; gaps reappear."
+    },
+    {
+     "defect": "Roadmap does not follow from the gaps",
+     "consequence": "Critical gaps unfunded; effort on low-value work."
+    },
+    {
+     "defect": "No owners or dates",
+     "consequence": "Nothing happens after the report."
+    },
+    {
+     "defect": "Uncertainty hidden",
+     "consequence": "Client relies on contestable positions unknowingly."
+    },
+    {
+     "defect": "Tone that blames individuals",
+     "consequence": "Client pushback, slower remediation, relationship damage."
+    }
+   ],
+   "review": {
+    "five": [
+     "Is the main message right: overall position, top gaps and the decision needed?",
+     "Is it supported: do the top five gaps have evidence and clauses?",
+     "Is it usable: does each top gap have an owner, date and roadmap link?",
+     "Is any legal statement obviously wrong?"
+    ],
+    "twenty": [
+     "Pick the top five gaps; trace each to evidence, clause, rating rationale, recommendation, owner and date.",
+     "Check the rating scale is applied consistently on two similar findings.",
+     "Check root-cause themes explain the findings they claim.",
+     "Check three roadmap initiatives against the gaps they address."
+    ],
+    "full": [
+     "Completeness: every requirement in the catalogue has a conclusion.",
+     "Consistency with application assessments, risk register and roadmap.",
+     "Legal accuracy of every clause and requirement.",
+     "Assumptions and uncertainties stated.",
+     "Limits: scope, sampling, evidence not provided.",
+     "Tone: factual, non-blaming, decision-focused."
+    ],
+    "deep": [
+     {
+      "title": "Testing the scope",
+      "text": "Compare the report's scope with the charter and applicability matrix. Look for silently dropped entities, staff data, vendors, offline channels and group sharing. Every exclusion needs a reason and an approver."
+     },
+     {
+      "title": "Testing the evidence",
+      "text": "For each Critical and High gap, open the evidence: a dated screenshot, configuration, contract, test record. Interview-only findings should say so and carry a lower confidence. Watch for evidence older than the fieldwork period."
+     },
+     {
+      "title": "Testing severity ratings",
+      "text": "Ask for the rating scale and calibration notes. Compare two findings of similar nature across business lines. A gap that breaches a duty carrying a ₹250 crore or ₹200 crore head and affects many people should not be Medium. A missing policy document with working controls should not be Critical.",
+      "cite": [
+       "asch.1",
+       "asch.2"
+      ]
+     },
+     {
+      "title": "Testing root causes",
+      "text": "A root cause must explain why, not restate what. \"No consent service\" explains four consent gaps; \"consent not captured properly\" explains nothing. Each theme should list its findings and lead to one roadmap initiative."
+     },
+     {
+      "title": "Testing for duplicated findings",
+      "text": "Sort findings by clause and by root cause. Merge the same gap reported by different workstreams (for example, log retention reported under security, breach and each application). Keep application-level detail as instances under one finding."
+     },
+     {
+      "title": "Testing that the roadmap follows from the gaps",
+      "text": "Build or check a mapping table: every Critical and High gap → initiative; every initiative → gaps. Orphan gaps mean unfunded risk; orphan initiatives mean spend without a reason. Check initiative dates beat 13 May 2027 for Critical gaps.",
+      "cite": [
+       "r1.4"
+      ]
+     },
+     {
+      "title": "Testing legal accuracy",
+      "text": "Read every requirement against the Act and Rules. The most common errors: legitimate interests, risk thresholds for breach notice, consent for transfers, a DPO for every Fiduciary, sensitive data categories, 30-day response deadlines.",
+      "cite": [
+       "s4.1",
+       "s8.6",
+       "s16.1",
+       "s10.2",
+       "r14.3"
+      ]
+     }
+    ]
+   },
+   "teamQs": [
+    {
+     "q": "What did we exclude from scope, and who agreed?",
+     "good": "A list with reasons and the sponsor's approval date.",
+     "worry": "\"Nothing excluded\" when the fieldwork clearly skipped areas."
+    },
+    {
+     "q": "For the top five gaps, show me the evidence.",
+     "good": "Dated evidence for each, with the test performed.",
+     "worry": "\"The owner told us.\""
+    },
+    {
+     "q": "How did we decide High versus Medium?",
+     "good": "A written scale using impact on individuals, penalty head, scale and likelihood; calibration session held.",
+     "worry": "\"Judgement.\""
+    },
+    {
+     "q": "Which findings share a root cause?",
+     "good": "Five themes explaining most findings.",
+     "worry": "\"Each finding is separate.\""
+    },
+    {
+     "q": "Have we merged duplicates across workstreams?",
+     "good": "Yes; logs, vendor terms and consent were merged.",
+     "worry": "\"Each workstream owns its findings.\""
+    },
+    {
+     "q": "Does every Critical gap have a roadmap initiative before May 2027?",
+     "good": "Yes; mapping table attached.",
+     "worry": "\"The roadmap team is working on it.\""
+    },
+    {
+     "q": "Where is the law uncertain, and what did we assume?",
+     "good": "Listed in a section with positions and owners.",
+     "worry": "\"The law is clear.\""
+    },
+    {
+     "q": "Have control owners confirmed the facts?",
+     "good": "Yes, with contested points recorded.",
+     "worry": "\"We will share it after the steering committee.\""
+    },
+    {
+     "q": "Which statements did the quality reviewer check against the text?",
+     "good": "Every requirement row, with corrections logged.",
+     "worry": "\"We used last year's GDPR catalogue.\""
+    }
+   ],
+   "clientQs": [
+    {
+     "q": "How many gaps do we have, and are we worse than peers?",
+     "a": "We report gaps by root cause and severity, not raw counts. We do not compare you with named peers. What matters is whether the Critical and High gaps are closed before 13 May 2027.",
+     "cite": [
+      "r1.4"
+     ]
+    },
+    {
+     "q": "Why is this rated Critical when nothing has gone wrong?",
+     "a": "Ratings reflect the likely impact and exposure if the gap stays open after commencement: here, a duty with a penalty head of up to ₹200 crore affecting all customers.",
+     "cite": [
+      "asch.2"
+     ]
+    },
+    {
+     "q": "Can we accept some risks instead of fixing them?",
+     "a": "Yes, through a documented decision by the right authority, recorded in the risk register. You cannot accept a gap that is a clear breach of a duty without understanding the exposure."
+    },
+    {
+     "q": "Is this report legal advice?",
+     "a": "No. It assesses controls against the requirements. Interpretations we relied on are listed for your counsel to confirm."
+    },
+    {
+     "q": "Will the Board see this report?",
+     "a": "The Board can call for information in an inquiry. A dated report with a funded roadmap shows diligence; a report left on the shelf shows the opposite.",
+     "cite": [
+      "s28.7",
+      "s33.2"
+     ]
+    },
+    {
+     "q": "Why do findings name root causes instead of individual teams?",
+     "a": "Because fixing causes is cheaper and lasts. Blame slows remediation."
+    }
+   ],
+   "signoff": [
+    {
+     "item": "Executive summary states position, top gaps, exposure and the decision needed.",
+     "stop": true
+    },
+    {
+     "item": "Scope matches the charter; exclusions have reasons and approvers.",
+     "stop": true
+    },
+    {
+     "item": "Every requirement is stated accurately against the Act and Rules.",
+     "stop": true
+    },
+    {
+     "item": "Every Critical and High gap has dated evidence.",
+     "stop": true
+    },
+    {
+     "item": "Ratings follow a written scale and were calibrated."
+    },
+    {
+     "item": "Duplicates merged; root-cause themes explain the findings."
+    },
+    {
+     "item": "Each gap has a recommendation, owner and target date."
+    },
+    {
+     "item": "Every Critical and High gap maps to a roadmap initiative before 13 May 2027.",
+     "stop": true
+    },
+    {
+     "item": "Uncertainties and assumptions listed for counsel."
+    },
+    {
+     "item": "Control owners confirmed facts; disagreements recorded."
+    },
+    {
+     "item": "Tone is factual and non-blaming."
+    },
+    {
+     "item": "Not described as legal advice."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "cb-gp-1",
+   "day": 9,
+   "part": "B",
+   "topic": "d-gap",
+   "front": "Seven parts of a gap report.",
+   "back": "Executive summary; scope and method; requirements catalogue; findings; root-cause themes; uncertainties; link to roadmap.",
+   "tag": "Practice"
+  },
+  {
+   "id": "cb-gp-2",
+   "day": 9,
+   "part": "B",
+   "topic": "d-gap",
+   "front": "A complete finding contains…",
+   "back": "Current state, gap, evidence reference, clause, rating with rationale, root cause, recommendation, owner and target date.",
+   "tag": "Practice"
+  },
+  {
+   "id": "cb-gp-3",
+   "day": 9,
+   "part": "B",
+   "topic": "d-gap",
+   "front": "How to test that the roadmap follows from the gaps.",
+   "back": "Mapping table: every Critical/High gap → initiative, every initiative → gaps; no orphans; Critical fixed before 13 May 2027.",
+   "cite": [
+    "r1.4"
+   ]
+  },
+  {
+   "id": "cb-gp-4",
+   "day": 9,
+   "part": "B",
+   "topic": "d-gap",
+   "front": "Root cause vs symptom.",
+   "back": "A root cause explains why (\"no central consent service\"); a symptom restates what (\"consent not captured properly\").",
+   "tag": "Practice"
+  },
+  {
+   "id": "cb-gp-5",
+   "day": 9,
+   "part": "B",
+   "topic": "d-gap",
+   "front": "Six legal errors most common in gap reports.",
+   "back": "Legitimate interests; breach threshold; consent for transfers; DPO for all; sensitive data category; 30-day response deadline.",
+   "cite": [
+    "s4.1",
+    "s8.6",
+    "s16.1",
+    "s10.2"
+   ]
+  },
+  {
+   "id": "cb-gp-6",
+   "day": 9,
+   "part": "B",
+   "topic": "d-gap",
+   "front": "How does a gap report matter in a Board inquiry?",
+   "back": "A dated report with a funded roadmap evidences diligence and mitigation under s. 33(2); an ignored one counts against the client.",
+   "cite": [
+    "s33.2"
+   ]
+  },
+  {
+   "id": "cb-gp-7",
+   "day": 9,
+   "part": "B",
+   "topic": "d-gap",
+   "front": "How to test severity ratings.",
+   "back": "Ask for the written scale and calibration notes; compare similar findings across business lines; check penalty head and scale.",
+   "tag": "Practice"
+  },
+  {
+   "id": "cb-gp-8",
+   "day": 9,
+   "part": "B",
+   "topic": "d-gap",
+   "front": "Duplicated findings: what to do.",
+   "back": "Merge by clause and root cause; keep application-level detail as instances under one finding.",
+   "tag": "Practice"
+  },
+  {
+   "id": "cb-gp-9",
+   "day": 9,
+   "part": "B",
+   "topic": "d-gap",
+   "front": "Is a gap report legal advice?",
+   "back": "No; it assesses controls. Interpretations relied on are listed for client counsel.",
+   "tag": "Practice"
+  },
+  {
+   "id": "cb-gp-10",
+   "day": 9,
+   "part": "B",
+   "topic": "d-gap",
+   "front": "Interview-only findings: how to treat them.",
+   "back": "Say so, lower the confidence, and seek evidence before rating Critical or High.",
+   "tag": "Practice"
+  }
+ ],
+ "labs": [
+  {
+   "id": "lab-gp-1",
+   "deliverable": "d-gap",
+   "title": "Gap report extract: consent and notice",
+   "minutes": 20,
+   "context": "**Fictional.** Draft gap report for Narmada Small Finance Bank (fictional), March 2027. Extract: executive summary and consent and notice findings.",
+   "doc": [
+    {
+     "h": "Executive summary",
+     "segs": [
+      {
+       "id": "s1",
+       "t": "We assessed retail banking, MSME lending, cards and the mobile app against the DPDP Act and Rules between 11 January and 19 February 2027."
+      },
+      {
+       "id": "s2",
+       "t": "We identified 146 gaps: 31 Critical, 52 High, 41 Medium and 22 Low."
+      },
+      {
+       "id": "s3",
+       "t": "Three root causes explain most Critical gaps: no central consent record, no owner for vendor data handling, and retention configured system by system."
+      },
+      {
+       "id": "s4",
+       "t": "The Bank should approve the roadmap and a programme budget at the March steering committee to close Critical gaps before 13 May 2027."
+      }
+     ]
+    },
+    {
+     "h": "Findings: consent and notice",
+     "table": {
+      "head": [
+       "#",
+       "Requirement",
+       "Current state and evidence",
+       "Rating"
+      ],
+      "rows": [
+       [
+        "C1",
+        {
+         "id": "c1",
+         "t": "Notice must itemise personal data and purposes (Rule 3)"
+        },
+        {
+         "id": "s5",
+         "t": "App notice lists \"identity and financial information\" (screenshot 14 Jan 2027)."
+        },
+        "High"
+       ],
+       [
+        "C2",
+        {
+         "id": "s6",
+         "t": "Consent may rely on legitimate interests where marketing is low-risk"
+        },
+        {
+         "id": "s7",
+         "t": "Marketing relies on legitimate interests; no opt-in."
+        },
+        {
+         "id": "s8",
+         "t": "Low"
+        }
+       ],
+       [
+        "C3",
+        {
+         "id": "c2",
+         "t": "Withdrawal as easy as giving consent (s. 6(4))"
+        },
+        {
+         "id": "s9",
+         "t": "Withdrawal requires a branch visit; consent is given in the app."
+        },
+        "High"
+       ],
+       [
+        "C4",
+        {
+         "id": "c3",
+         "t": "Processors must stop on withdrawal (s. 6(6))"
+        },
+        {
+         "id": "s10",
+         "t": "Owner states SMS vendor stops on withdrawal."
+        },
+        {
+         "id": "s11",
+         "t": "Compliant"
+        }
+       ],
+       [
+        "C5",
+        {
+         "id": "s12",
+         "t": "Existing customers must re-consent within 90 days of commencement"
+        },
+        {
+         "id": "s13",
+         "t": "No re-consent campaign planned."
+        },
+        "High"
+       ],
+       [
+        "C6",
+        {
+         "id": "c4",
+         "t": "Notice available in English or Eighth Schedule languages (s. 5(3))"
+        },
+        {
+         "id": "s14",
+         "t": "Notice in English, Hindi and Gujarati; other languages on request within 7 days."
+        },
+        {
+         "id": "c5",
+         "t": "Medium"
+        }
+       ],
+       [
+        "C7",
+        {
+         "id": "c6",
+         "t": "Proof of notice and consent (s. 6(10))"
+        },
+        {
+         "id": "s15",
+         "t": "Consent stored as a flag without notice version or timestamp."
+        },
+        "High"
+       ]
+      ]
+     }
+    },
+    {
+     "h": "Root cause",
+     "segs": [
+      {
+       "id": "s16",
+       "t": "C1, C3, C4 and C7 arise because consent is captured separately in each channel with no central record."
+      },
+      {
+       "id": "s17",
+       "t": "Recommendation: build a central consent and notice service by April 2027, owned by the Head of Digital."
+      }
+     ]
+    }
+   ],
+   "errors": [
+    {
+     "seg": "s6",
+     "sev": "Critical",
+     "issue": "The requirement itself is wrong: DPDP has no legitimate interests ground.",
+     "why": "A misstated requirement turns a serious gap into a Low and misleads the client.",
+     "fix": "Restate: processing needs consent or a s. 7 use; marketing needs consent.",
+     "cite": [
+      "s4.1",
+      "s7"
+     ]
+    },
+    {
+     "seg": "s8",
+     "sev": "Critical",
+     "issue": "Marketing without consent rated Low.",
+     "why": "Processing without a lawful ground across the customer base; exposure up to ₹50 crore per instance, plus reputational harm.",
+     "fix": "Rate Critical or High under the scale; add to the root cause theme.",
+     "cite": [
+      "s4.1",
+      "asch.7"
+     ]
+    },
+    {
+     "seg": "s11",
+     "sev": "Major",
+     "issue": "Rated Compliant on the owner's statement alone.",
+     "why": "Interview-only evidence cannot support a Compliant conclusion on a key duty.",
+     "fix": "Test with a withdrawal in a test account, or mark Not tested.",
+     "cite": [
+      "s6.6"
+     ]
+    },
+    {
+     "seg": "s12",
+     "sev": "Critical",
+     "issue": "Misstated requirement: the Act needs a notice to legacy customers, not re-consent within 90 days.",
+     "why": "Drives an expensive, unnecessary re-consent campaign and misses the actual duty.",
+     "fix": "Restate s. 5(2): notice as soon as reasonably practicable; processing may continue until withdrawal.",
+     "cite": [
+      "s5.2"
+     ]
+    },
+    {
+     "seg": "s2",
+     "sev": "Minor",
+     "issue": "Executive summary leads with raw counts.",
+     "why": "Counts invite comparison and distract from the message.",
+     "fix": "Lead with the overall position and top gaps; move counts to an appendix.",
+     "tag": "Practice"
+    },
+    {
+     "seg": "s14",
+     "sev": "Minor",
+     "issue": "Rated Medium although the approach appears compliant.",
+     "why": "The Act requires the option of English or any Eighth Schedule language; offering others on request within seven days is a reasonable design, so a Medium gap is overstated.",
+     "fix": "Rate Low or close, noting the turnaround time as an improvement.",
+     "cite": [
+      "s5.3"
+     ]
+    },
+    {
+     "seg": "s16",
+     "sev": "Minor",
+     "issue": "Root cause omits C2, which also arises from having no central consent record.",
+     "why": "Incomplete themes weaken the link to the roadmap.",
+     "fix": "Add C2 to the theme.",
+     "tag": "Practice"
+    }
+   ],
+   "decoys": [
+    {
+     "seg": "s5",
+     "why": "Correct finding: Rule 3(b)(i) needs an itemised description of the personal data.",
+     "cite": [
+      "r3"
+     ]
+    },
+    {
+     "seg": "s9",
+     "why": "Correct finding: withdrawal must be comparable in ease to giving consent.",
+     "cite": [
+      "s6.4"
+     ]
+    },
+    {
+     "seg": "s15",
+     "why": "Correct: without notice version and timestamp the Bank cannot discharge its s. 6(10) burden.",
+     "cite": [
+      "s6.10"
+     ]
+    },
+    {
+     "seg": "s17",
+     "why": "Specific, owned, dated recommendation before commencement: good practice."
+    }
+   ],
+   "modelComment": "**Two requirements are misstated, and they change the ratings. Please fix before this goes to the DPO.**\n- **C2:** there is no legitimate interests ground. Restate the requirement and rerate marketing without consent as Critical. Add it to the consent theme.\n- **C5:** the duty is a s. 5(2) notice to existing customers, not re-consent within 90 days. Rewrite, or we will send the Bank on an expensive campaign it does not need.\n- **C4:** we cannot call it Compliant on the owner's word. Test it, or mark it Not tested.\n- **C6:** this looks compliant; rate Low.\n- **Summary:** lead with the position and the top gaps, not 146 gaps by colour."
+  },
+  {
+   "id": "lab-gp-2",
+   "deliverable": "d-gap",
+   "title": "Gap report extract: security, breach and retention",
+   "minutes": 20,
+   "context": "**Fictional.** Draft gap report for Sabarmati Housing Finance (fictional), March 2027. Extract: security, breach and retention findings.",
+   "doc": [
+    {
+     "h": "Scope note",
+     "segs": [
+      {
+       "id": "n1",
+       "t": "This section covers the loan origination, servicing and collections systems and the three vendors with access to customer data."
+      },
+      {
+       "id": "n2",
+       "t": "Evidence was collected between 1 and 26 February 2027."
+      }
+     ]
+    },
+    {
+     "h": "Findings",
+     "table": {
+      "head": [
+       "#",
+       "Requirement",
+       "Current state and evidence",
+       "Root cause",
+       "Rating",
+       "Owner / date"
+      ],
+      "rows": [
+       [
+        "S1",
+        {
+         "id": "c1",
+         "t": "Logs and personal data retained at least one year (Rule 6(1)(e))"
+        },
+        {
+         "id": "c2",
+         "t": "SIEM keeps logs for 90 days (config, 8 Feb 2027)"
+        },
+        {
+         "id": "c3",
+         "t": "No log retention standard"
+        },
+        "High",
+        {
+         "id": "c4",
+         "t": "CISO / 30 Apr 2027"
+        }
+       ],
+       [
+        "S2",
+        {
+         "id": "c5",
+         "t": "Access control (Rule 6(1)(b))"
+        },
+        {
+         "id": "s1",
+         "t": "Shared admin account on servicing system (evidence: account listing)"
+        },
+        {
+         "id": "c6",
+         "t": "Weak privileged access management"
+        },
+        "High",
+        {
+         "id": "c7",
+         "t": "CISO / 31 Mar 2027"
+        }
+       ],
+       [
+        "S3",
+        {
+         "id": "s2",
+         "t": "Logs retained for 180 days (Rule 6(1)(e))"
+        },
+        {
+         "id": "s3",
+         "t": "Origination logs kept 90 days"
+        },
+        {
+         "id": "s4",
+         "t": "No log retention standard"
+        },
+        "High",
+        {
+         "id": "c8",
+         "t": "CISO / 30 Apr 2027"
+        }
+       ],
+       [
+        "B1",
+        {
+         "id": "s5",
+         "t": "Notify the Board within 72 hours of high-risk breaches only"
+        },
+        {
+         "id": "s6",
+         "t": "Playbook notifies only breaches rated high-risk."
+        },
+        {
+         "id": "c9",
+         "t": "Playbook copied from GDPR template"
+        },
+        {
+         "id": "s7",
+         "t": "Medium"
+        },
+        {
+         "id": "c10",
+         "t": "CRO / 30 Apr 2027"
+        }
+       ],
+       [
+        "B2",
+        {
+         "id": "c11",
+         "t": "Intimate each affected Data Principal without delay (Rule 7(1))"
+        },
+        {
+         "id": "s8",
+         "t": "No customer notification templates."
+        },
+        {
+         "id": "c12",
+         "t": "Playbook copied from GDPR template"
+        },
+        "High",
+        {
+         "id": "s9",
+         "t": "TBC"
+        }
+       ],
+       [
+        "R1",
+        {
+         "id": "c13",
+         "t": "Erase when purpose served unless law requires retention (s. 8(7))"
+        },
+        {
+         "id": "s10",
+         "t": "Closed loan files kept indefinitely; interviews only."
+        },
+        {
+         "id": "c14",
+         "t": "No retention schedule"
+        },
+        {
+         "id": "s11",
+         "t": "Critical"
+        },
+        {
+         "id": "c15",
+         "t": "COO / 31 May 2027"
+        }
+       ],
+       [
+        "R2",
+        {
+         "id": "c16",
+         "t": "Third Schedule 3-year erasure"
+        },
+        {
+         "id": "s12",
+         "t": "Not applied to housing loan customers."
+        },
+        "—",
+        {
+         "id": "s13",
+         "t": "High"
+        },
+        {
+         "id": "c17",
+         "t": "COO / 31 May 2027"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "h": "Notes",
+     "segs": [
+      {
+       "id": "n3",
+       "t": "Ratings follow the scale in Appendix B, agreed with the CRO on 5 February 2027."
+      },
+      {
+       "id": "n4",
+       "t": "The interpretation of \"becoming aware\" in Rule 7 is untested; the playbook should assume the time of first credible internal report."
+      }
+     ]
+    }
+   ],
+   "errors": [
+    {
+     "seg": "s2",
+     "sev": "Major",
+     "issue": "Requirement misstated: Rule 6(1)(e) says one year, not 180 days (180 days is CERT-In).",
+     "why": "Mixes regimes and understates the DPDP duty.",
+     "fix": "Correct to one year; cite CERT-In separately.",
+     "cite": [
+      "r6.1.e",
+      "ext:certin-2022"
+     ]
+    },
+    {
+     "seg": "s3",
+     "sev": "Minor",
+     "issue": "S3 duplicates S1: same root cause, same owner, same fix.",
+     "why": "Inflates counts and splits remediation.",
+     "fix": "Merge into S1 with origination as an instance.",
+     "tag": "Practice"
+    },
+    {
+     "seg": "s5",
+     "sev": "Critical",
+     "issue": "Requirement misstated: every breach must be intimated, with no risk threshold.",
+     "why": "A wrong requirement leads to a non-compliant playbook and a ₹200 crore exposure.",
+     "fix": "Restate s. 8(6) and Rule 7: every breach, to the Board and each affected person; detailed report within 72 hours.",
+     "cite": [
+      "s8.6",
+      "r7"
+     ]
+    },
+    {
+     "seg": "s7",
+     "sev": "Critical",
+     "issue": "Rated Medium despite a playbook that would fail most breaches.",
+     "why": "Direct exposure under item 2 of the Schedule; should be Critical.",
+     "fix": "Rate Critical.",
+     "cite": [
+      "asch.2"
+     ]
+    },
+    {
+     "seg": "s9",
+     "sev": "Major",
+     "issue": "No owner or date for a High finding.",
+     "why": "Nobody is accountable; it will not be fixed.",
+     "fix": "Assign CRO and a date before May 2027.",
+     "tag": "Practice"
+    },
+    {
+     "seg": "s10",
+     "sev": "Major",
+     "issue": "Critical rating rests on interviews only.",
+     "why": "Ratings at this level need evidence; the client may dispute the finding.",
+     "fix": "Obtain evidence (search for old closed files) or lower confidence.",
+     "tag": "Practice"
+    },
+    {
+     "seg": "s11",
+     "sev": "Minor",
+     "issue": "Target date (31 May 2027) for a Critical gap is after commencement.",
+     "why": "A Critical gap stays open when duties begin.",
+     "fix": "Bring forward before 13 May 2027 or document interim controls.",
+     "cite": [
+      "r1.4"
+     ]
+    },
+    {
+     "seg": "s12",
+     "sev": "Critical",
+     "issue": "Third Schedule applied to a housing finance company.",
+     "why": "The Third Schedule covers large e-commerce, online gaming and social media intermediaries, not lenders. The finding is invalid.",
+     "fix": "Delete R2; erasure for lenders follows s. 8(7) and applicable laws.",
+     "cite": [
+      "rsch3"
+     ]
+    }
+   ],
+   "decoys": [
+    {
+     "seg": "s1",
+     "why": "Correct finding with evidence: shared admin accounts defeat access control and accountability.",
+     "cite": [
+      "r6.1.b"
+     ]
+    },
+    {
+     "seg": "s6",
+     "why": "An accurate description of the current state; the problem is the requirement and rating, not this cell."
+    },
+    {
+     "seg": "s8",
+     "why": "Correct and important: customers must be intimated without delay.",
+     "cite": [
+      "r7.1"
+     ]
+    },
+    {
+     "seg": "n4",
+     "why": "A sensible, flagged assumption on an untested point.",
+     "cite": [
+      "r7"
+     ]
+    }
+   ],
+   "modelComment": "**This section has two invalid findings and one requirement that is dangerously wrong.**\n- **B1:** DPDP has no high-risk threshold. Every breach goes to the Board and each affected customer (s. 8(6), Rule 7). Restate the requirement and rate it Critical.\n- **R2:** the Third Schedule does not apply to a housing finance company. Delete it.\n- **S3:** the requirement is one year, not 180 days, and it duplicates S1. Merge.\n- **R1:** get evidence before calling it Critical, and bring the date before 13 May 2027.\n- **B2:** needs an owner and a date."
+  },
+  {
+   "id": "lab-gp-3",
+   "deliverable": "d-gap",
+   "title": "Gap report extract: rights, children, vendors and roadmap link",
+   "minutes": 20,
+   "context": "**Fictional.** Draft gap report for Vaitarna Mutual Fund AMC (fictional), March 2027. Extract: rights, children, processors and the roadmap mapping.",
+   "doc": [
+    {
+     "h": "Findings",
+     "segs": [
+      {
+       "id": "s1",
+       "t": "G1 (High): Investors have no published means to request access, correction or erasure. Rule 14(1) requires these to be published on the website or app. Owner: Head of Investor Services, 30 April 2027."
+      },
+      {
+       "id": "s2",
+       "t": "G2 (Medium): Requests are answered within 45 days on average, exceeding the 30-day deadline in the Act."
+      },
+      {
+       "id": "s3",
+       "t": "G3 (High): Minor investors' folios are processed without verifiable parental consent records; guardians sign paper forms that are not linked to the digital folio."
+      },
+      {
+       "id": "s4",
+       "t": "G4 (Critical): The registrar and transfer agent's contract lacks security and breach notification provisions."
+      },
+      {
+       "id": "s5",
+       "t": "G5 (High): No Data Protection Officer appointed, as required for all Data Fiduciaries."
+      },
+      {
+       "id": "s6",
+       "t": "G6 (Medium): No nomination facility for investors to nominate a person to exercise their rights on death or incapacity."
+      }
+     ]
+    },
+    {
+     "h": "Roadmap mapping",
+     "table": {
+      "head": [
+       "Gap",
+       "Roadmap initiative",
+       "Due"
+      ],
+      "rows": [
+       [
+        "G1",
+        {
+         "id": "c1",
+         "t": "Rights portal"
+        },
+        {
+         "id": "c2",
+         "t": "30 Apr 2027"
+        }
+       ],
+       [
+        "G3",
+        {
+         "id": "s7",
+         "t": "—"
+        },
+        {
+         "id": "s8",
+         "t": "—"
+        }
+       ],
+       [
+        "G4",
+        {
+         "id": "c3",
+         "t": "Vendor contract remediation"
+        },
+        {
+         "id": "s9",
+         "t": "31 Aug 2027"
+        }
+       ],
+       [
+        "G5",
+        {
+         "id": "s10",
+         "t": "Appoint DPO"
+        },
+        {
+         "id": "c4",
+         "t": "31 Mar 2027"
+        }
+       ],
+       [
+        "G6",
+        {
+         "id": "c5",
+         "t": "Rights portal"
+        },
+        {
+         "id": "c6",
+         "t": "30 Apr 2027"
+        }
+       ],
+       [
+        "—",
+        {
+         "id": "s11",
+         "t": "Enterprise data lake modernisation"
+        },
+        {
+         "id": "c7",
+         "t": "31 Dec 2027"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "h": "Notes",
+     "segs": [
+      {
+       "id": "n1",
+       "t": "Interpretations relied on are listed in Appendix C for the AMC's counsel."
+      },
+      {
+       "id": "n2",
+       "t": "Folio counts and the vendor list were provided by the AMC's operations team."
+      },
+      {
+       "id": "n3",
+       "t": "SEBI's cybersecurity framework applies alongside the Act and is not assessed in this report."
+      }
+     ]
+    }
+   ],
+   "errors": [
+    {
+     "seg": "s2",
+     "sev": "Major",
+     "issue": "There is no 30-day deadline in the Act.",
+     "why": "Misstated law; the limit is the Fiduciary's published grievance period, at most 90 days (Rule 14(3)). The finding may still be valid against the AMC's own published period.",
+     "fix": "Restate against the published period and Rule 14(3).",
+     "cite": [
+      "r14.3"
+     ]
+    },
+    {
+     "seg": "s5",
+     "sev": "Critical",
+     "issue": "DPO is required only for Significant Data Fiduciaries.",
+     "why": "Misstated law; the AMC is not notified as an SDF. It must publish contact details of a person who can answer questions (s. 8(9), Rule 9).",
+     "fix": "Restate; recommend a privacy lead and published contact as good practice.",
+     "cite": [
+      "s10.2",
+      "s8.9",
+      "r9"
+     ]
+    },
+    {
+     "seg": "s7",
+     "sev": "Critical",
+     "issue": "High gap on children's data has no roadmap initiative.",
+     "why": "Unfunded risk; exposure up to ₹200 crore under item 3.",
+     "fix": "Add an initiative for digital parental consent records before 13 May 2027.",
+     "cite": [
+      "s9.1",
+      "asch.3"
+     ]
+    },
+    {
+     "seg": "s9",
+     "sev": "Major",
+     "issue": "Critical vendor gap scheduled after commencement.",
+     "why": "The registrar handles the investor base; the AMC will be exposed from 13 May 2027.",
+     "fix": "Bring forward or add interim measures (side letter).",
+     "cite": [
+      "r1.4",
+      "r6.1.f"
+     ]
+    },
+    {
+     "seg": "s10",
+     "sev": "Minor",
+     "issue": "Initiative follows a misstated requirement.",
+     "why": "Spend on a role the law does not require, if the AMC thinks it is mandatory.",
+     "fix": "Reframe as an optional privacy lead decision.",
+     "tag": "Practice"
+    },
+    {
+     "seg": "s11",
+     "sev": "Minor",
+     "issue": "Orphan initiative with no gap.",
+     "why": "Spend without a DPDP reason in a compliance roadmap.",
+     "fix": "Remove or link to gaps it addresses.",
+     "tag": "Practice"
+    },
+    {
+     "seg": "s8",
+     "sev": "Minor",
+     "issue": "No due date for G3.",
+     "why": "Same issue as the missing initiative; nothing will happen.",
+     "fix": "Set a date before commencement.",
+     "tag": "Practice"
+    }
+   ],
+   "decoys": [
+    {
+     "seg": "s1",
+     "why": "Correct: Rule 14(1) requires the means of making requests to be published.",
+     "cite": [
+      "r14.1"
+     ]
+    },
+    {
+     "seg": "s3",
+     "why": "Correct and well evidenced: verifiable parental consent must be recorded.",
+     "cite": [
+      "s9.1",
+      "r10"
+     ]
+    },
+    {
+     "seg": "s6",
+     "why": "Correct: s. 14 gives the right to nominate, and Rule 14 covers its exercise.",
+     "cite": [
+      "s14"
+     ]
+    },
+    {
+     "seg": "n3",
+     "why": "A clear scope limit, correctly stated."
+    }
+   ],
+   "modelComment": "**Two legal errors and a broken roadmap link.**\n- **G5:** only SDFs must appoint a DPO (s. 10(2)). Everyone must publish a contact (s. 8(9), Rule 9). Restate, and make the DPO a choice.\n- **G2:** there is no 30-day deadline. Test against the AMC's published period, which cannot exceed 90 days (Rule 14(3)).\n- **Roadmap:** G3 (children, High) has no initiative; add one before 13 May 2027. G4 is Critical but due in August; bring it forward or add a side letter. Remove the data lake initiative, which has no gap."
+  }
+ ]
+}

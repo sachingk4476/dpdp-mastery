@@ -1,0 +1,659 @@
+{
+ "deliverables": [
+  {
+   "id": "d-retention",
+   "n": 14,
+   "short": "Retention schedule",
+   "title": "Retention and erasure schedule",
+   "phase": "Design",
+   "lawBasis": "s. 8(7), s. 8(8), s. 12(3); Rule 8, Third Schedule",
+   "oneLine": "Sets how long each category of personal data is kept, why, and how and when it is erased, including in backups and with processors.",
+   "dependsOn": [
+    "d-inventory",
+    "d-roadmap"
+   ],
+   "feeds": [
+    "d-rights"
+   ],
+   "what": {
+    "purpose": "A schedule by data category and process: retention period, trigger, legal basis, erasure method, systems and processors covered, and exceptions.",
+    "reader": "Records management, IT, process owners, Legal, DPO.",
+    "decision": "Approve retention periods and erasure methods for build."
+   },
+   "why": {
+    "notes": [
+     {
+      "tag": "Law",
+      "text": "A Fiduciary must erase personal data, and cause its Processors to erase it, when the Data Principal withdraws consent or as soon as it is reasonable to assume the specified purpose is no longer served, whichever is earlier, unless retention is necessary for compliance with law (s. 8(7)).",
+      "cite": [
+       "s8.7"
+      ]
+     },
+     {
+      "tag": "Law",
+      "text": "Rule 8(3) requires retaining personal data, associated traffic data and logs for at least one year from the processing, for the purposes in the Seventh Schedule, unless law requires otherwise.",
+      "cite": [
+       "r8.3"
+      ]
+     },
+     {
+      "tag": "Law",
+      "text": "For classes in the Third Schedule (large e-commerce, online gaming and social media intermediaries), the purpose is deemed no longer served after three years of inactivity, with a 48-hour warning before erasure (Rule 8(1)–(2)).",
+      "cite": [
+       "r8.1",
+       "r8.2",
+       "rsch3"
+      ]
+     }
+    ]
+   },
+   "how": [
+    {
+     "step": "Inputs",
+     "text": "Inventory, existing retention policy, legal and regulatory retention requirements, system capabilities.",
+     "who": "Consultant with records manager."
+    },
+    {
+     "step": "Legal requirements",
+     "text": "Identify retention laws by data category (tax, banking, insurance, securities, labour); confirm with Legal.",
+     "who": "Client Legal confirms; team compiles."
+    },
+    {
+     "step": "Design",
+     "text": "Retention period, trigger (account closure, last activity, claim settlement), and erasure method per category.",
+     "who": "Manager with process owners."
+    },
+    {
+     "step": "System mapping",
+     "text": "Which systems, data lakes, backups and processors hold each category; erasure capability.",
+     "who": "Technical consultants with IT."
+    },
+    {
+     "step": "Drafting",
+     "text": "Schedule, erasure standard, exceptions (legal hold), backup approach.",
+     "who": "Consultants."
+    },
+    {
+     "step": "Internal review",
+     "text": "Check every period has a basis; check s. 8(7) vs Rule 8(3) interplay.",
+     "who": "Partner, specialist."
+    },
+    {
+     "step": "Client validation",
+     "text": "Process owners and Legal confirm.",
+     "who": "Owners, Legal."
+    },
+    {
+     "step": "Sign-off",
+     "text": "Approved; erasure jobs scheduled in roadmap.",
+     "who": "DPO, CIO."
+    }
+   ],
+   "anatomy": [
+    {
+     "section": "Schedule",
+     "must": "Category, process, period, trigger, basis, erasure method, owner.",
+     "good": "Basis cites the law or the purpose.",
+     "weak": "\"7 years\" for everything."
+    },
+    {
+     "section": "Interplay rules",
+     "must": "How s. 8(7) erasure, Rule 8(3) minimum and legal retention combine.",
+     "good": "Restrict use after the purpose ends; erase after the later of legal retention and one year.",
+     "weak": "Silent.",
+     "cite": [
+      "s8.7",
+      "r8.3"
+     ]
+    },
+    {
+     "section": "Systems and processors",
+     "must": "Where each category lives and how erasure reaches it.",
+     "good": "Backups expire on a documented cycle.",
+     "weak": "Core system only.",
+     "cite": [
+      "s8.7"
+     ]
+    },
+    {
+     "section": "Third Schedule (if applicable)",
+     "must": "Inactivity tracking, 48-hour warning, exclusions such as wallet balances.",
+     "good": "Only for entities in the classes.",
+     "weak": "Applied to banks.",
+     "cite": [
+      "rsch3",
+      "r8.2"
+     ]
+    },
+    {
+     "section": "Exceptions",
+     "must": "Legal holds and investigations.",
+     "good": "Approval and review.",
+     "weak": "\"Keep if needed.\""
+    }
+   ],
+   "defects": [
+    {
+     "defect": "Indefinite retention \"for analytics\" or \"for models\"",
+     "consequence": "Breach of s. 8(7); new purposes without a ground.",
+     "cite": [
+      "s8.7"
+     ]
+    },
+    {
+     "defect": "Third Schedule applied to entities outside its classes",
+     "consequence": "Wrong periods; invalid design.",
+     "cite": [
+      "rsch3"
+     ]
+    },
+    {
+     "defect": "Immediate erasure that ignores the one-year minimum",
+     "consequence": "Breach of Rule 8(3).",
+     "cite": [
+      "r8.3"
+     ]
+    },
+    {
+     "defect": "Periods without a legal basis",
+     "consequence": "Cannot defend retention to the Board."
+    },
+    {
+     "defect": "Backups and data lakes excluded",
+     "consequence": "Data survives erasure."
+    },
+    {
+     "defect": "Processors not instructed to erase",
+     "consequence": "Breach of s. 8(7)(b).",
+     "cite": [
+      "s8.7"
+     ]
+    },
+    {
+     "defect": "Triggers undefined",
+     "consequence": "Periods cannot be calculated."
+    },
+    {
+     "defect": "Legal holds uncontrolled",
+     "consequence": "Indefinite retention by exception."
+    },
+    {
+     "defect": "Erasure equated with deletion of a flag",
+     "consequence": "Data remains."
+    }
+   ],
+   "review": {
+    "five": [
+     "Does every category have a period, trigger and basis?",
+     "Is the interplay with Rule 8(3) explained?",
+     "Are backups and processors covered?",
+     "Is the Third Schedule used correctly?"
+    ],
+    "twenty": [
+     "Check three periods against cited laws.",
+     "Check one erasure method end to end.",
+     "Check data lake treatment.",
+     "Check legal hold controls."
+    ],
+    "full": [
+     "Completeness against the inventory.",
+     "Consistency with notices and rights workflow.",
+     "Legal accuracy.",
+     "System feasibility.",
+     "Limits.",
+     "Tone."
+    ]
+   },
+   "teamQs": [
+    {
+     "q": "What is the basis for 8 years on loan files?",
+     "good": "Named law, confirmed by Legal.",
+     "worry": "\"Industry practice.\""
+    },
+    {
+     "q": "How do s. 8(7) and Rule 8(3) fit together?",
+     "good": "Stop use when the purpose ends; keep restricted for at least a year and any legal period; then erase.",
+     "worry": "\"Delete immediately.\""
+    },
+    {
+     "q": "Does the Third Schedule apply to this client?",
+     "good": "Only if it is in one of the classes; usually not for FS.",
+     "worry": "\"Yes, three years for everyone.\""
+    },
+    {
+     "q": "How are backups handled?",
+     "good": "Expire on a documented cycle; restored data re-erased.",
+     "worry": "\"Out of scope.\""
+    },
+    {
+     "q": "What about the data lake?",
+     "good": "Covered with the same rules.",
+     "worry": "\"It is for analytics.\""
+    },
+    {
+     "q": "How do processors erase?",
+     "good": "Instruction, confirmation, contract clause.",
+     "worry": "\"They delete at contract end.\""
+    },
+    {
+     "q": "What triggers each period?",
+     "good": "Defined events per category.",
+     "worry": "\"Creation date.\""
+    },
+    {
+     "q": "Who approves legal holds?",
+     "good": "Legal, with review dates.",
+     "worry": "\"Anyone.\""
+    }
+   ],
+   "clientQs": [
+    {
+     "q": "A customer wants immediate deletion. Must we?",
+     "a": "Stop using the data, but keep what law requires and the Rule 8(3) one-year minimum, restricted. Then erase.",
+     "cite": [
+      "s8.7",
+      "r8.3"
+     ]
+    },
+    {
+     "q": "Does the three-year rule apply to us?",
+     "a": "Only to the Third Schedule classes: large e-commerce, online gaming and social media intermediaries.",
+     "cite": [
+      "rsch3"
+     ]
+    },
+    {
+     "q": "Can we keep data for analytics?",
+     "a": "Only if analytics is a specified purpose with a ground, or the data is genuinely anonymised. The Act does not define anonymisation.",
+     "cite": [
+      "s8.7"
+     ]
+    },
+    {
+     "q": "Must we delete from backups?",
+     "a": "The Act requires erasure but does not prescribe a method. Common practice is to let backups expire on a short cycle and re-apply erasure on restore."
+    },
+    {
+     "q": "What if laws conflict?",
+     "a": "Retention required by law overrides erasure (s. 8(7)). Keep the longer period, restricted.",
+     "cite": [
+      "s8.7"
+     ]
+    }
+   ],
+   "signoff": [
+    {
+     "item": "Every category has period, trigger, basis and owner.",
+     "stop": true
+    },
+    {
+     "item": "Interplay of s. 8(7), Rule 8(3) and legal retention stated correctly.",
+     "stop": true
+    },
+    {
+     "item": "Third Schedule used only where applicable.",
+     "stop": true
+    },
+    {
+     "item": "Backups, data lakes and processors covered."
+    },
+    {
+     "item": "No indefinite retention without a ground.",
+     "stop": true
+    },
+    {
+     "item": "Erasure methods feasible and tested."
+    },
+    {
+     "item": "Legal holds controlled."
+    },
+    {
+     "item": "Consistent with notices and rights workflow."
+    },
+    {
+     "item": "Legal confirmed retention laws."
+    },
+    {
+     "item": "Version and approval recorded."
+    }
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "cb-rt-1",
+   "day": 11,
+   "part": "B",
+   "topic": "d-retention",
+   "front": "When must data be erased?",
+   "back": "On withdrawal or when the purpose is no longer served, whichever is earlier, unless law requires retention (s. 8(7)).",
+   "cite": [
+    "s8.7"
+   ]
+  },
+  {
+   "id": "cb-rt-2",
+   "day": 11,
+   "part": "B",
+   "topic": "d-retention",
+   "front": "Minimum retention in Rule 8(3).",
+   "back": "One year for personal data, traffic data and logs, for Seventh Schedule purposes.",
+   "cite": [
+    "r8.3"
+   ]
+  },
+  {
+   "id": "cb-rt-3",
+   "day": 11,
+   "part": "B",
+   "topic": "d-retention",
+   "front": "Who is covered by the three-year rule?",
+   "back": "Third Schedule classes: large e-commerce, online gaming and social media intermediaries.",
+   "cite": [
+    "rsch3"
+   ]
+  },
+  {
+   "id": "cb-rt-4",
+   "day": 11,
+   "part": "B",
+   "topic": "d-retention",
+   "front": "Warning before Third Schedule erasure.",
+   "back": "At least 48 hours (Rule 8(2)).",
+   "cite": [
+    "r8.2"
+   ]
+  },
+  {
+   "id": "cb-rt-5",
+   "day": 11,
+   "part": "B",
+   "topic": "d-retention",
+   "front": "Customer demands immediate deletion: answer.",
+   "back": "Stop use; keep legally required data and the one-year minimum, restricted; then erase.",
+   "cite": [
+    "s8.7",
+    "r8.3"
+   ]
+  },
+  {
+   "id": "cb-rt-6",
+   "day": 11,
+   "part": "B",
+   "topic": "d-retention",
+   "front": "Five columns of a retention schedule.",
+   "back": "Category and process; period; trigger; basis; erasure method and owner.",
+   "tag": "Practice"
+  },
+  {
+   "id": "cb-rt-7",
+   "day": 11,
+   "part": "B",
+   "topic": "d-retention",
+   "front": "Where erasure most often fails.",
+   "back": "Backups, data lakes, reports and processors.",
+   "tag": "Practice"
+  },
+  {
+   "id": "cb-rt-8",
+   "day": 11,
+   "part": "B",
+   "topic": "d-retention",
+   "front": "Processors and erasure.",
+   "back": "The Fiduciary must cause its Processors to erase (s. 8(7)(b)).",
+   "cite": [
+    "s8.7"
+   ]
+  }
+ ],
+ "labs": [
+  {
+   "id": "lab-rt-1",
+   "deliverable": "d-retention",
+   "title": "Retention schedule for a bank",
+   "minutes": 15,
+   "context": "**Fictional.** Draft retention schedule extract for Penganga Bank (fictional), March 2027.",
+   "doc": [
+    {
+     "h": "Principles",
+     "segs": [
+      {
+       "id": "s1",
+       "t": "Personal data is erased when the purpose is served or consent is withdrawn, unless law requires retention."
+      },
+      {
+       "id": "s2",
+       "t": "All customer data is erased three years after the customer's last login, following a 48-hour warning, as required by the Third Schedule."
+      },
+      {
+       "id": "s3",
+       "t": "Logs containing personal data are kept for at least one year."
+      }
+     ]
+    },
+    {
+     "h": "Schedule",
+     "table": {
+      "head": [
+       "Category",
+       "Period",
+       "Trigger",
+       "Basis",
+       "Method"
+      ],
+      "rows": [
+       [
+        {
+         "id": "c1",
+         "t": "Account opening and KYC"
+        },
+        {
+         "id": "c2",
+         "t": "Period required by applicable banking and anti-money laundering law"
+        },
+        {
+         "id": "c3",
+         "t": "Account closure"
+        },
+        {
+         "id": "s4",
+         "t": "Legal to confirm the statute"
+        },
+        {
+         "id": "c4",
+         "t": "Erase from core and archive"
+        }
+       ],
+       [
+        {
+         "id": "c5",
+         "t": "Marketing preferences"
+        },
+        {
+         "id": "s5",
+         "t": "Indefinite"
+        },
+        "—",
+        {
+         "id": "s6",
+         "t": "Analytics"
+        },
+        "—"
+       ],
+       [
+        {
+         "id": "c6",
+         "t": "Rejected loan applications"
+        },
+        {
+         "id": "s7",
+         "t": "Erase immediately on rejection"
+        },
+        {
+         "id": "c7",
+         "t": "Rejection"
+        },
+        {
+         "id": "s8",
+         "t": "Purpose served"
+        },
+        {
+         "id": "c8",
+         "t": "Delete"
+        }
+       ],
+       [
+        {
+         "id": "c9",
+         "t": "Call recordings"
+        },
+        {
+         "id": "c10",
+         "t": "1 year"
+        },
+        {
+         "id": "c11",
+         "t": "Call date"
+        },
+        {
+         "id": "c12",
+         "t": "Rule 8(3) minimum; no longer purpose"
+        },
+        {
+         "id": "c13",
+         "t": "Auto-delete"
+        }
+       ],
+       [
+        {
+         "id": "c14",
+         "t": "CCTV in branches"
+        },
+        {
+         "id": "c15",
+         "t": "90 days"
+        },
+        {
+         "id": "c16",
+         "t": "Recording date"
+        },
+        {
+         "id": "s9",
+         "t": "Security purpose"
+        },
+        {
+         "id": "c17",
+         "t": "Overwrite"
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "h": "Systems",
+     "segs": [
+      {
+       "id": "s10",
+       "t": "Erasure applies to the core banking system."
+      },
+      {
+       "id": "s11",
+       "t": "Processors are instructed to erase on the Bank's request and confirm in writing."
+      }
+     ]
+    }
+   ],
+   "errors": [
+    {
+     "seg": "s2",
+     "sev": "Critical",
+     "issue": "Third Schedule applied to a bank, and to all customer data.",
+     "why": "The Third Schedule covers large e-commerce, gaming and social media classes; erasing active banking records after three years of no login would breach banking retention laws.",
+     "fix": "Delete; base retention on purpose and legal requirements.",
+     "cite": [
+      "rsch3"
+     ]
+    },
+    {
+     "seg": "s5",
+     "sev": "Major",
+     "issue": "Indefinite retention.",
+     "why": "s. 8(7) requires erasure when purpose ends or consent is withdrawn.",
+     "fix": "Keep while consent stands; erase after withdrawal plus the one-year minimum.",
+     "cite": [
+      "s8.7"
+     ]
+    },
+    {
+     "seg": "s6",
+     "sev": "Minor",
+     "issue": "Analytics given as the basis for keeping marketing preferences.",
+     "why": "A new purpose is not a retention basis.",
+     "fix": "Basis is the consent; analytics needs its own ground.",
+     "cite": [
+      "s8.7"
+     ]
+    },
+    {
+     "seg": "s7",
+     "sev": "Critical",
+     "issue": "Immediate erasure on rejection.",
+     "why": "Rule 8(3) requires keeping data and logs for at least a year; lending and AML laws may need longer.",
+     "fix": "Restrict, keep for the legal minimum and one year, then erase.",
+     "cite": [
+      "r8.3"
+     ]
+    },
+    {
+     "seg": "s10",
+     "sev": "Major",
+     "issue": "Erasure limited to the core system.",
+     "why": "Copies in archives, data lakes and backups survive.",
+     "fix": "Cover all systems and backups.",
+     "cite": [
+      "s8.7"
+     ]
+    },
+    {
+     "seg": "s9",
+     "sev": "Minor",
+     "issue": "90-day CCTV retention appears to conflict with Rule 8(3)'s one-year minimum.",
+     "why": "If CCTV footage is processed digitally, Rule 8(3) may require one year unless another law provides otherwise; the schedule should address it.",
+     "fix": "Confirm treatment with Legal and record the reasoning.",
+     "cite": [
+      "r8.3"
+     ]
+    }
+   ],
+   "decoys": [
+    {
+     "seg": "s1",
+     "why": "Correct summary of s. 8(7).",
+     "cite": [
+      "s8.7"
+     ]
+    },
+    {
+     "seg": "s3",
+     "why": "Correct: Rule 6(1)(e) and Rule 8(3).",
+     "cite": [
+      "r6.1.e",
+      "r8.3"
+     ]
+    },
+    {
+     "seg": "s4",
+     "why": "Acceptable: flags the statute for Legal to confirm."
+    },
+    {
+     "seg": "s11",
+     "why": "Correct: s. 8(7)(b).",
+     "cite": [
+      "s8.7"
+     ]
+    }
+   ],
+   "modelComment": "**Two rows would put the Bank in breach in opposite directions.**\n- **Third Schedule (principle 2):** it does not apply to banks. Delete it.\n- **Rejected applications:** immediate erasure breaches the Rule 8(3) one-year minimum. Restrict, then erase.\n- **Marketing:** indefinite is not allowed; tie retention to consent.\n- **Systems:** extend erasure beyond the core system.\n- **CCTV:** confirm with Legal how the one-year minimum applies."
+  }
+ ]
+}
