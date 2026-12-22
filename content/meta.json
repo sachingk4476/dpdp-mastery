@@ -1,0 +1,30 @@
+{
+  "lawCheckedOn": "2026-12-22",
+  "appVersion": "dev",
+  "startDate": "2026-12-23",
+  "days": 12,
+  "plan": [
+    {"theme": "The map"},
+    {"theme": "Grounds for processing"},
+    {"theme": "Fiduciary duties"},
+    {"theme": "Breach and enforcement"},
+    {"theme": "Rights, children, SDFs"},
+    {"theme": "Transfers, exemptions, sector overlap"},
+    {"theme": "Boardroom and law test"},
+    {"theme": "How a DPDP project runs"},
+    {"theme": "Gap report"},
+    {"theme": "Application assessment"},
+    {"theme": "Design and operating deliverables"},
+    {"theme": "Steering, consistency and final test"}
+  ],
+  "files": {
+    "act": "content/law/act.json",
+    "rules": "content/law/rules.json",
+    "commencement": "content/law/commencement.json",
+    "sector": "content/law/sector.json",
+    "notes": "content/law/notes.json",
+    "topics": "content/topics.json",
+    "banks": [],
+    "days": []
+  }
+}

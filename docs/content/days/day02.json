@@ -1,0 +1,885 @@
+{
+ "day": 2,
+ "date": "2026-12-24",
+ "theme": "Grounds for processing",
+ "status": "ready",
+ "part": "A",
+ "summary": "Every processing activity needs a lawful purpose and one of only two grounds: consent or a certain legitimate use. Today covers the notice that must come with consent, what makes consent valid, legacy data, withdrawal, Consent Managers, the nine legitimate uses and their limits, and State processing.",
+ "core": [
+  "d2-l1",
+  "d2-l2",
+  "d2-l3",
+  "d2-l4",
+  "d2-l5",
+  "d2-sc1",
+  "d2-q"
+ ],
+ "deeper": [
+  "d2-l6",
+  "d2-cards",
+  "d2-drill",
+  "d2-sc2",
+  "d2-sc3"
+ ],
+ "blocks": [
+  {
+   "id": "d2-l1",
+   "type": "lesson",
+   "title": "Two grounds only",
+   "minutes": 10,
+   "topic": "consent",
+   "screens": [
+    {
+     "point": "Processing needs a lawful purpose and either consent or a certain legitimate use. Nothing else.",
+     "body": [
+      {
+       "tag": "Law",
+       "text": "s. 4(1): a person may process personal data only in accordance with the Act and for a lawful purpose (a) for which the Data Principal has given consent, or (b) for certain legitimate uses. s. 4(2): a lawful purpose is any purpose not expressly forbidden by law.",
+       "cite": [
+        "s4.1",
+        "s4.2"
+       ]
+      },
+      {
+       "tag": "Law",
+       "text": "There is no contract ground, no legal-obligation ground of general application, and no legitimate-interests ground. Legal obligations are covered only as far as s. 7(c), (d) and (e) reach.",
+       "cite": [
+        "s4",
+        "s7"
+       ]
+      },
+      {
+       "tag": "Interpretation",
+       "text": "\"Lawful purpose\" is a low bar (not expressly forbidden). The real filter is the ground. Most client debates are about whether s. 7(a) voluntary provision can carry processing that GDPR would put under contract or legitimate interests.",
+       "cite": [
+        "s4.2",
+        "s7"
+       ]
+      }
+     ],
+     "clause": [
+      "s4"
+     ],
+     "client": "Every row in a client's processing inventory needs a ground column with only two possible values: consent, or a specific clause of s. 7.",
+     "check": {
+      "q": "A bank wants to process customer data for fraud analytics on the basis of \"legitimate interests\". What is the correct position?",
+      "options": [
+       {
+        "t": "Permitted, because s. 7 includes legitimate interests as a residual use.",
+        "why": "s. 7 is a closed list of nine uses; it has no residual legitimate-interests use."
+       },
+       {
+        "t": "Permitted, because a lawful purpose under s. 4(2) is enough on its own.",
+        "why": "s. 4(1) requires both a lawful purpose and one of the two grounds."
+       },
+       {
+        "t": "Not available as such; it needs consent or a fit within a specific s. 7 use.",
+        "why": "Correct: s. 4(1) allows only consent or certain legitimate uses."
+       },
+       {
+        "t": "Not permitted at all, because fraud analytics is forbidden under s. 9.",
+        "why": "s. 9 concerns children; fraud analytics is not forbidden."
+       }
+      ],
+      "answer": 2
+     }
+    },
+    {
+     "point": "Which ground you use decides which rights apply.",
+     "body": [
+      {
+       "tag": "Law",
+       "text": "Access (s. 11) and correction and erasure (s. 12) apply where the Data Principal has given consent, including the \"consent\" in s. 7(a). They do not extend to processing under other s. 7 uses.",
+       "cite": [
+        "s11.1",
+        "s12.1"
+       ]
+      },
+      {
+       "tag": "Law",
+       "text": "Notice under s. 5 is required only for consent. Withdrawal under s. 6(4) applies only where consent is the basis.",
+       "cite": [
+        "s5.1",
+        "s6.4"
+       ]
+      }
+     ],
+     "clause": [
+      "s11.1"
+     ],
+     "client": "Choosing the ground is not neutral. Consent brings notice, withdrawal and rights; s. 7(c) to (i) do not. Clients must choose honestly, because s. 6(10) puts the burden of proving consent on them.",
+     "check": {
+      "q": "An employee asks HR for a summary of personal data processed under s. 7(i) for employment purposes. Does s. 11 give her that right?",
+      "options": [
+       {
+        "t": "Yes, s. 11 applies to all processing by any Data Fiduciary.",
+        "why": "s. 11(1) is limited to Fiduciaries to whom she has given consent, including s. 7(a)."
+       },
+       {
+        "t": "No, s. 11 applies to consent and s. 7(a) only, not to s. 7(i).",
+        "why": "Correct reading of s. 11(1)."
+       },
+       {
+        "t": "Yes, but only after she exhausts the grievance route under s. 13.",
+        "why": "s. 13(3) concerns approaching the Board, not the existence of the access right."
+       },
+       {
+        "t": "No, employees are excluded from the Act altogether.",
+        "why": "Employees are Data Principals; s. 7(i) is a ground for processing their data."
+       }
+      ],
+      "answer": 1
+     }
+    }
+   ],
+   "cxo": {
+    "text": "We can use customer data on only two bases: the customer's consent, or one of nine specific uses written into the Act. There is no general business-interest exception like Europe's. Every use, including fraud analytics and marketing, must map to one of the two, and the ground we pick decides the customer's rights.",
+    "cite": [
+     "s4",
+     "s7",
+     "s11.1"
+    ]
+   }
+  },
+  {
+   "id": "d2-l2",
+   "type": "lesson",
+   "title": "The notice",
+   "minutes": 16,
+   "topic": "notice",
+   "screens": [
+    {
+     "point": "Every consent request must be accompanied or preceded by a notice with three elements.",
+     "body": [
+      {
+       "tag": "Law",
+       "text": "s. 5(1): the notice tells the Data Principal (i) the personal data and the purpose; (ii) how to withdraw consent (s. 6(4)) and use grievance redressal (s. 13); (iii) how to complain to the Board. The illustration is a video-KYC bank account opening.",
+       "cite": [
+        "s5.1"
+       ]
+      },
+      {
+       "tag": "Law",
+       "text": "s. 5(3) and s. 6(3): the Data Principal must have the option to read the notice and the consent request in English or any Eighth Schedule language. The consent request must give contact details of the DPO (where applicable) or another authorised person.",
+       "cite": [
+        "s5.3",
+        "s6.3"
+       ]
+      }
+     ],
+     "clause": [
+      "s5.1"
+     ],
+     "client": "For a national bank or insurer, the language option is a programme in itself: 22 Eighth Schedule languages plus English must be available on request, not just Hindi and English.",
+     "check": {
+      "q": "Which item is NOT one of the three required elements of a s. 5(1) notice?",
+      "options": [
+       {
+        "t": "The personal data and the purpose for which it will be processed.",
+        "why": "Required by s. 5(1)(i)."
+       },
+       {
+        "t": "How to withdraw consent and use the grievance mechanism.",
+        "why": "Required by s. 5(1)(ii)."
+       },
+       {
+        "t": "How to make a complaint to the Data Protection Board.",
+        "why": "Required by s. 5(1)(iii)."
+       },
+       {
+        "t": "How long each category of personal data will be retained.",
+        "why": "Correct: retention periods are not required by s. 5 or Rule 3, though good practice."
+       }
+      ],
+      "answer": 3
+     }
+    },
+    {
+     "point": "Rule 3 sets the minimum standard: standalone, plain, itemised, purposes tied to goods or services, and working links.",
+     "body": [
+      {
+       "tag": "Law",
+       "text": "Rule 3: the notice must (a) be understandable independently of any other information; (b) in clear and plain language, give at minimum (i) an itemised description of the personal data and (ii) the specified purposes with a specific description of the goods, services or uses enabled; (c) give the link to the website or app, and other means, to withdraw consent (as easily as it was given), exercise rights and complain to the Board.",
+       "cite": [
+        "r3"
+       ]
+      },
+      {
+       "tag": "Interpretation",
+       "text": "\"Understandable independently\" means a notice cannot rely on \"see our privacy policy\" for its core content. A layered design is still possible if the first layer itself meets Rule 3(b) and (c).",
+       "cite": [
+        "r3"
+       ]
+      },
+      {
+       "tag": "Practice",
+       "text": "Good notices list data as items (name, PAN, salary slips, bank statements for six months), not categories (\"financial information\"). They pair each purpose with the product feature it enables."
+      }
+     ],
+     "clause": [
+      "r3"
+     ],
+     "client": "Most current Indian privacy notices fail Rule 3(a) because they are written as policies, not notices. Expect a rewrite, not an edit.",
+     "check": {
+      "q": "A lender's app shows: \"We process your financial information to provide and improve our services. See our privacy policy.\" What is the main Rule 3 problem?",
+      "options": [
+       {
+        "t": "It is not in Hindi, which Rule 3 makes mandatory for every notice.",
+        "why": "The Act requires an option of English or any Eighth Schedule language, not Hindi in every case."
+       },
+       {
+        "t": "It is not standalone and does not itemise data or tie purposes to services.",
+        "why": "Correct: Rule 3(a) and (b)."
+       },
+       {
+        "t": "It does not state the legal ground under s. 7 for the processing.",
+        "why": "A consent notice need not state a s. 7 ground; it is for consent processing."
+       },
+       {
+        "t": "It is too short, since Rule 3 sets a minimum length for notices.",
+        "why": "Rule 3 sets content, not length."
+       }
+      ],
+      "answer": 1
+     }
+    },
+    {
+     "point": "Legacy consent: give a notice as soon as reasonably practicable; processing can continue until withdrawal.",
+     "body": [
+      {
+       "tag": "Law",
+       "text": "s. 5(2): where consent was given before the date of commencement, the Fiduciary must, as soon as reasonably practicable, give a notice with the same three elements, and may continue processing until the Data Principal withdraws. The illustration: an e-commerce user notified by email or in-app message.",
+       "cite": [
+        "s5.2"
+       ]
+      },
+      {
+       "tag": "Interpretation",
+       "text": "\"Commencement\" here means the commencement of s. 5 (s. 1(2)): 13 May 2027. So consents collected until 12 May 2027 are legacy consents. They do not need fresh consent, but they do need a notice. \"As soon as reasonably practicable\" has no fixed deadline; a client sending legacy notices months after May 2027 would struggle to defend it.",
+       "cite": [
+        "s5.2",
+        "s1"
+       ],
+       "silent": true
+      },
+      {
+       "tag": "Interpretation",
+       "text": "s. 5(2) does not say legacy consent must meet the s. 6(1) standard. The better view is that existing consent stands, but processing beyond its original purpose needs fresh consent under s. 6.",
+       "cite": [
+        "s5.2",
+        "s6.1"
+       ],
+       "silent": true
+      }
+     ],
+     "clause": [
+      "s5.2"
+     ],
+     "client": "Legacy notices to a large customer base are a mass communication project: segmentation, channels, language options and tracking proof of delivery for s. 6(10).",
+     "check": {
+      "q": "An insurer has 2 crore customers who consented under its old policy in 2024. What does s. 5(2) require from 13 May 2027?",
+      "options": [
+       {
+        "t": "Fresh consent from every customer before any further processing.",
+        "why": "s. 5(2)(b) allows processing to continue until withdrawal."
+       },
+       {
+        "t": "A notice as soon as reasonably practicable; processing may continue until withdrawal.",
+        "why": "Correct: s. 5(2)(a) and (b)."
+       },
+       {
+        "t": "Nothing, because consent given before commencement is outside the Act.",
+        "why": "s. 5(2) expressly covers pre-commencement consent."
+       },
+       {
+        "t": "Erasure of all legacy data within 90 days unless customers reconfirm.",
+        "why": "No such erasure duty exists for legacy consent."
+       }
+      ],
+      "answer": 1
+     }
+    }
+   ],
+   "cxo": {
+    "text": "Every consent needs a standalone, plain-language notice listing exactly what data we collect, what each item is for, and how to withdraw, complain to us or complain to the Board, in English or any of 22 Indian languages. Existing customers need no fresh consent, but must get this notice soon after May 2027.",
+    "cite": [
+     "s5.1",
+     "r3",
+     "s5.2"
+    ]
+   }
+  },
+  {
+   "id": "d2-l3",
+   "type": "lesson",
+   "title": "Valid consent, and withdrawal",
+   "minutes": 16,
+   "topic": "consent",
+   "screens": [
+    {
+     "point": "Consent must be free, specific, informed, unconditional and unambiguous, with a clear affirmative action, and limited to necessary data.",
+     "body": [
+      {
+       "tag": "Law",
+       "text": "s. 6(1): consent must be free, specific, informed, unconditional and unambiguous with a clear affirmative action, signify agreement to processing for the specified purpose, and be limited to personal data necessary for that purpose. The telemedicine illustration: consent to read the phone's contact list is not valid because the contact list is not necessary for telemedicine.",
+       "cite": [
+        "s6.1"
+       ]
+      },
+      {
+       "tag": "Interpretation",
+       "text": "The illustration shows the effect: consent is limited to the necessary data, rather than void entirely. Pre-ticked boxes and \"by continuing you agree\" do not meet \"clear affirmative action\".",
+       "cite": [
+        "s6.1"
+       ]
+      },
+      {
+       "tag": "Interpretation",
+       "text": "\"Unconditional\" is not defined. It is arguable that bundling consent for a non-necessary purpose (marketing) with a necessary one (account opening) breaches it. The Act does not address incentives or discounts for consent.",
+       "cite": [
+        "s6.1"
+       ],
+       "silent": true
+      }
+     ],
+     "clause": [
+      "s6.1"
+     ],
+     "client": "Separate toggles for each non-essential purpose. No pre-ticks. The account must open without the marketing toggle.",
+     "check": {
+      "q": "A wealth app's onboarding has one tick box: \"I agree to account opening, investment advice and partner marketing\". Under s. 6(1), what is the best view?",
+      "options": [
+       {
+        "t": "Valid, because a tick box is a clear affirmative action under s. 6(1).",
+        "why": "The action is affirmative, but the consent is not specific or limited to necessary data for marketing."
+       },
+       {
+        "t": "Valid, if the partner marketing is described in the privacy policy.",
+        "why": "A policy reference does not cure a bundled, non-specific consent."
+       },
+       {
+        "t": "Valid only for account opening; partner marketing needs separate consent.",
+        "why": "Correct: consent is limited to what is necessary for the specified purpose (s. 6(1) and its illustration)."
+       },
+       {
+        "t": "Invalid in full, so the account cannot be opened at all.",
+        "why": "The telemedicine illustration limits consent rather than voiding it entirely."
+       }
+      ],
+      "answer": 2
+     }
+    },
+    {
+     "point": "Terms in a consent that breach the law are invalid to that extent. The Fiduciary must prove notice and consent.",
+     "body": [
+      {
+       "tag": "Law",
+       "text": "s. 6(2): any part of consent that infringes the Act, the Rules or any other law is invalid to that extent. The illustration: an insurance customer's \"consent\" to waive her right to complain to the Board is invalid.",
+       "cite": [
+        "s6.2"
+       ]
+      },
+      {
+       "tag": "Law",
+       "text": "s. 6(10): where consent is the basis and a question arises in a proceeding, the Fiduciary must prove that notice was given and consent obtained in accordance with the Act and Rules.",
+       "cite": [
+        "s6.10"
+       ]
+      }
+     ],
+     "clause": [
+      "s6.10"
+     ],
+     "client": "Consent logs are evidence. Keep the notice version, timestamp, channel, language and the exact choices made, linked to the customer record.",
+     "check": {
+      "q": "In a Board inquiry, who must prove that valid consent was obtained?",
+      "options": [
+       {
+        "t": "The Data Fiduciary that relies on consent as the basis.",
+        "why": "Correct: s. 6(10)."
+       },
+       {
+        "t": "The Data Principal who complains that consent was not given.",
+        "why": "s. 6(10) puts the burden on the Fiduciary."
+       },
+       {
+        "t": "The Consent Manager, if the consent was routed through one.",
+        "why": "The Consent Manager keeps records, but s. 6(10) obliges the Fiduciary."
+       },
+       {
+        "t": "The Board, which must establish the breach on its own evidence.",
+        "why": "The Board inquires, but the statutory burden on consent lies with the Fiduciary."
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "point": "Withdrawal must be as easy as giving consent. Processing stops within a reasonable time, including at processors.",
+     "body": [
+      {
+       "tag": "Law",
+       "text": "s. 6(4): the right to withdraw at any time, with ease comparable to giving consent. s. 6(5): consequences of withdrawal fall on the Data Principal; earlier processing stays lawful. The e-commerce illustration: the platform may stop new orders but must still deliver goods already paid for.",
+       "cite": [
+        "s6.4",
+        "s6.5"
+       ]
+      },
+      {
+       "tag": "Law",
+       "text": "s. 6(6): on withdrawal, the Fiduciary must, within a reasonable time, cease and cause its processors to cease processing, unless processing without consent is required or authorised by the Act, Rules or other law. s. 8(7)(a): erase on withdrawal, unless retention is needed for legal compliance.",
+       "cite": [
+        "s6.6",
+        "s8.7"
+       ]
+      },
+      {
+       "tag": "Interpretation",
+       "text": "\"Within a reasonable time\" is not defined. Rule 8(3) and Rule 6(1)(e) still require one year's retention of logs and processing data for specified purposes, so withdrawal does not mean instant deletion of everything.",
+       "cite": [
+        "s6.6",
+        "r8.3"
+       ],
+       "silent": true
+      }
+     ],
+     "clause": [
+      "s6.6"
+     ],
+     "client": "If consent is a one-tap toggle in the app, withdrawal must be a one-tap toggle in the app too, not an email to a mailbox. Withdrawal must flow to processors through an API or ticket with an SLA.",
+     "check": {
+      "q": "A customer consented with one tap in an app. The bank allows withdrawal only by a signed letter to a branch. What is the issue?",
+      "options": [
+       {
+        "t": "None, because a signed letter gives better evidence of withdrawal.",
+        "why": "Evidence is not the test; ease comparable to giving consent is."
+       },
+       {
+        "t": "It breaches s. 6(4), because withdrawal is not comparably easy.",
+        "why": "Correct: s. 6(4), echoed in Rule 3(c)(i)."
+       },
+       {
+        "t": "It is acceptable until 13 May 2027 and must change only after.",
+        "why": "Partly true on timing, but the question asks about the issue, which is s. 6(4)."
+       },
+       {
+        "t": "It breaches s. 13, because withdrawal is a grievance.",
+        "why": "Withdrawal is a separate right under s. 6(4)."
+       }
+      ],
+      "answer": 1
+     }
+    }
+   ],
+   "cxo": {
+    "text": "Consent must be specific, separate for each optional purpose, and given by a clear action, never a pre-ticked box. If customers can consent with one tap, they must be able to withdraw with one tap. In any dispute, we must prove the notice and consent, so our consent records are evidence.",
+    "cite": [
+     "s6.1",
+     "s6.4",
+     "s6.10"
+    ]
+   }
+  },
+  {
+   "id": "d2-l4",
+   "type": "lesson",
+   "title": "Certain legitimate uses, and their limits",
+   "minutes": 16,
+   "topic": "legitimate-uses",
+   "screens": [
+    {
+     "point": "s. 7(a): data voluntarily provided for a purpose, where the person has not objected, can be used for that purpose without a notice.",
+     "body": [
+      {
+       "tag": "Law",
+       "text": "s. 7(a): processing for the specified purpose for which the Data Principal voluntarily provided her data, where she has not indicated that she does not consent. Illustrations: a pharmacy sending an SMS receipt she asked for; a broker searching for a flat until she says she no longer needs help.",
+       "cite": [
+        "s7"
+       ]
+      },
+      {
+       "tag": "Interpretation",
+       "text": "s. 7(a) needs no s. 5 notice, but s. 11 and s. 12 rights still apply because they refer to \"consent as referred to in clause (a) of section 7\". The purpose must be the one for which the data was volunteered; it cannot stretch to new purposes.",
+       "cite": [
+        "s7",
+        "s11.1",
+        "s12.1"
+       ]
+      },
+      {
+       "tag": "Interpretation",
+       "text": "Whether s. 7(a) can carry routine product delivery (for example servicing a loan the customer applied for) is the most important open question in practice. The illustrations are simple, one-off transactions. Using s. 7(a) for complex, ongoing processing is defensible but untested.",
+       "cite": [
+        "s7"
+       ],
+       "silent": true
+      }
+     ],
+     "clause": [
+      "s7"
+     ],
+     "client": "s. 7(a) is useful for transactional data a customer hands over to get a specific thing done. It is not a substitute for consent for marketing, profiling or sharing.",
+     "check": {
+      "q": "A customer gives her mobile number to a bank branch to receive a payment confirmation. Can the bank later use it for loan offers under s. 7(a)?",
+      "options": [
+       {
+        "t": "Yes, because she provided the number voluntarily and has not objected.",
+        "why": "s. 7(a) is limited to the specified purpose for which she provided it."
+       },
+       {
+        "t": "No, s. 7(a) covers only the purpose she provided it for: the confirmation.",
+        "why": "Correct: s. 7(a), pharmacy illustration."
+       },
+       {
+        "t": "Yes, if the bank gives a s. 5 notice before sending the first offer.",
+        "why": "A notice alone does not create consent; consent under s. 6 is needed for a new purpose."
+       },
+       {
+        "t": "No, because s. 7(a) applies only to pharmacies and brokers.",
+        "why": "The illustrations are examples; s. 7(a) applies to any Fiduciary."
+       }
+      ],
+      "answer": 1
+     }
+    },
+    {
+     "point": "s. 7(b) to (h): State benefits and functions, legal disclosure, court orders, emergencies, epidemics and disasters.",
+     "body": [
+      {
+       "tag": "Law",
+       "text": "(b) State subsidies, benefits, services, certificates, licences or permits, on prior consent or from notified State databases (Rule 5, Second Schedule). (c) State functions under law, or sovereignty and security. (d) A legal obligation on any person to disclose information to the State. (e) Compliance with judgments, decrees or orders in India, or contractual or civil judgments abroad. (f) Medical emergency threatening life or immediate health. (g) Epidemics and public health threats. (h) Disasters or breakdown of public order.",
+       "cite": [
+        "s7",
+        "r5"
+       ]
+      },
+      {
+       "tag": "Interpretation",
+       "text": "For Financial Services, s. 7(d) covers disclosures the law requires to be made to the State, such as statutory reporting, but not the wider collection those laws imply. KYC collection itself is shown in the Act's own s. 5 illustration as consent-based with a notice. Many clients will still rely on s. 7 for parts of AML monitoring; that reliance needs careful mapping.",
+       "cite": [
+        "s7",
+        "s5.1"
+       ],
+       "silent": true
+      }
+     ],
+     "clause": [
+      "s7"
+     ],
+     "client": "For regulated reporting, map the specific statutory duty to disclose to the State before relying on s. 7(d). Where the duty is to collect or retain, the Act allows retention (s. 8(7)) but the ground for collection may still be consent.",
+     "check": {
+      "q": "A bank files a statutory report about a customer's transactions with a government agency, as required by law. Which ground fits best?",
+      "options": [
+       {
+        "t": "s. 7(a), because the customer voluntarily provided the transaction data.",
+        "why": "The purpose for which she provided the data was banking, not reporting."
+       },
+       {
+        "t": "s. 7(d), a legal obligation to disclose information to the State.",
+        "why": "Correct: s. 7(d)."
+       },
+       {
+        "t": "s. 7(i), because the bank's employees prepare the report.",
+        "why": "s. 7(i) is about processing employee data for employment."
+       },
+       {
+        "t": "Consent, because every disclosure to a third party needs consent.",
+        "why": "s. 7(d) removes the need for consent for disclosures the law requires to the State."
+       }
+      ],
+      "answer": 1
+     }
+    },
+    {
+     "point": "s. 7(i): employment purposes, and protecting the employer from loss or liability.",
+     "body": [
+      {
+       "tag": "Law",
+       "text": "s. 7(i): processing for the purposes of employment or related to safeguarding the employer from loss or liability, such as prevention of corporate espionage, confidentiality of trade secrets, intellectual property, classified information, or provision of a service or benefit an employee seeks.",
+       "cite": [
+        "s7"
+       ]
+      },
+      {
+       "tag": "Interpretation",
+       "text": "The ground is broad but not unlimited. It does not obviously cover job applicants who are not yet employees, employees' family members (for insurance), or monitoring that goes beyond what employment requires. These need consent or another ground.",
+       "cite": [
+        "s7"
+       ],
+       "silent": true
+      }
+     ],
+     "clause": [
+      "s7"
+     ],
+     "client": "HR data inventories need a separate line for candidates, dependants and alumni. They do not automatically sit under s. 7(i).",
+     "check": {
+      "q": "Which processing is the weakest fit for s. 7(i)?",
+      "options": [
+       {
+        "t": "Running payroll and statutory deductions for current employees.",
+        "why": "Core employment purpose."
+       },
+       {
+        "t": "Monitoring email for leakage of trade secrets by employees.",
+        "why": "Expressly mentioned: confidentiality of trade secrets."
+       },
+       {
+        "t": "Background checks on job applicants before any offer is made.",
+        "why": "Correct: applicants are not yet employees, so the fit is uncertain; consent is safer."
+       },
+       {
+        "t": "Processing an employee's request for a relocation benefit.",
+        "why": "Expressly mentioned: a service or benefit sought by an employee."
+       }
+      ],
+      "answer": 2
+     }
+    }
+   ],
+   "cxo": {
+    "text": "Some uses need no consent: data a customer volunteers for a specific service, legal reporting to government, court orders, emergencies and employment. These are narrow and listed. They do not cover marketing, cross-selling or profiling, and we must point to the exact clause. Where in doubt, the answer is consent.",
+    "cite": [
+     "s7",
+     "s4"
+    ]
+   }
+  },
+  {
+   "id": "d2-l5",
+   "type": "lesson",
+   "title": "Consent Managers",
+   "minutes": 12,
+   "topic": "consent-managers",
+   "screens": [
+    {
+     "point": "A Consent Manager is a registered company that lets individuals give, manage, review and withdraw consent across Fiduciaries.",
+     "body": [
+      {
+       "tag": "Law",
+       "text": "s. 2(g): a person registered with the Board, acting as a single point of contact for consent through an accessible, transparent and interoperable platform. s. 6(7)–(9): Data Principals may act through one; the Consent Manager is accountable to the Data Principal and must be registered.",
+       "cite": [
+        "s2.g",
+        "s6.7",
+        "s6.8",
+        "s6.9"
+       ]
+      },
+      {
+       "tag": "Law",
+       "text": "First Schedule Part A conditions include: company incorporated in India; net worth of at least ₹2 crore; sound finances and management; fit and proper directors; constitutional documents that protect conflict rules; independent certification of the platform against the Board's standards.",
+       "cite": [
+        "rsch1.A"
+       ]
+      },
+      {
+       "tag": "Law",
+       "text": "Part B obligations include: data shared must not be readable by the Consent Manager (item 2); records of consents, notices and sharing kept for at least seven years (item 4(c)); no sub-contracting (item 6); fiduciary capacity towards the Data Principal (item 8); avoid conflicts (items 9–10); publish promoters and shareholders above 2% (item 11); audit and report to the Board (item 12); no change of control without Board approval (item 13).",
+       "cite": [
+        "rsch1.B"
+       ]
+      }
+     ],
+     "clause": [
+      "rsch1"
+     ],
+     "client": "The First Schedule illustration, with banks routing consent for bank statements, will feel familiar to anyone who knows India's account aggregator model. Whether existing account aggregators register as Consent Managers is a business decision; the Rules do not deem them registered.",
+     "check": {
+      "q": "Which is a First Schedule obligation of a registered Consent Manager?",
+      "options": [
+       {
+        "t": "Keep records of consents given, denied or withdrawn for at least seven years.",
+        "why": "Correct: Part B item 4(c)."
+       },
+       {
+        "t": "Read and validate all personal data it routes between Fiduciaries.",
+        "why": "Part B item 2: contents must not be readable by it."
+       },
+       {
+        "t": "Sub-contract its platform operation to a certified technology vendor.",
+        "why": "Part B item 6 forbids sub-contracting its obligations."
+       },
+       {
+        "t": "Maintain a net worth of at least ₹25 crore at all times.",
+        "why": "Part A item 4 sets ₹2 crore."
+       }
+      ],
+      "answer": 0
+     }
+    },
+    {
+     "point": "Registration is live now. Using Consent Managers for consent becomes operative on 13 May 2027.",
+     "body": [
+      {
+       "tag": "Law",
+       "text": "Rule 4: apply to the Board; the Board may inquire, register (and publish particulars) or reject with reasons; may direct a non-adhering Consent Manager; and may suspend or cancel registration after a hearing, in the interests of Data Principals. Rule 4 has been in force since 13 November 2026.",
+       "cite": [
+        "r4"
+       ]
+      },
+      {
+       "tag": "Interpretation",
+       "text": "Fiduciaries are not obliged to onboard onto any Consent Manager. But once s. 6(7) is in force, a Data Principal may give, manage, review or withdraw consent \"through a Consent Manager\". A Fiduciary that refuses to honour a withdrawal arriving through a registered Consent Manager would struggle under s. 6(4).",
+       "cite": [
+        "s6.7",
+        "s6.4"
+       ],
+       "silent": true
+      }
+     ],
+     "clause": [
+      "r4"
+     ],
+     "client": "Large banks and insurers should design consent systems that can accept instructions from Consent Managers through an API, even if they do not onboard on day one.",
+     "check": {
+      "q": "Is a bank required to onboard onto a registered Consent Manager from 13 May 2027?",
+      "options": [
+       {
+        "t": "Yes, Rule 4 obliges every Fiduciary to join at least one Consent Manager.",
+        "why": "Rule 4 regulates Consent Managers, not Fiduciaries' participation."
+       },
+       {
+        "t": "No duty to onboard is stated, but it must honour withdrawals made through one.",
+        "why": "Correct reading: s. 6(7) lets Data Principals act through a Consent Manager; s. 6(4) requires easy withdrawal. Interpretation."
+       },
+       {
+        "t": "Yes, but only if the bank is notified as a Significant Data Fiduciary.",
+        "why": "SDF duties are in s. 10 and Rule 13; nothing about Consent Managers."
+       },
+       {
+        "t": "No, Consent Managers may deal only with State instrumentalities.",
+        "why": "The First Schedule illustration uses banks; there is no such limit."
+       }
+      ],
+      "answer": 1
+     }
+    }
+   ],
+   "cxo": {
+    "text": "Consent Managers are Board-registered companies that let customers manage consent across many organisations in one place, much like account aggregators. Registration opened in November 2026. We need not join one, but from May 2027 customers can withdraw consent from us through them, so our systems must accept those instructions.",
+    "cite": [
+     "s6.7",
+     "r4",
+     "rsch1"
+    ]
+   }
+  },
+  {
+   "id": "d2-l6",
+   "type": "lesson",
+   "title": "State processing for benefits and services",
+   "minutes": 14,
+   "topic": "state",
+   "screens": [
+    {
+     "point": "The State may process data to provide benefits and services without fresh consent, but only to Second Schedule standards.",
+     "body": [
+      {
+       "tag": "Law",
+       "text": "s. 7(b): the State may process data to provide or issue a subsidy, benefit, service, certificate, licence or permit as prescribed, where the person previously consented to processing for any such benefit, or the data is in a notified State database. The maternity illustration: data given for one benefit may be used to check eligibility for others.",
+       "cite": [
+        "s7"
+       ]
+      },
+      {
+       "tag": "Law",
+       "text": "Rule 5: such processing follows the Second Schedule. Rule 5(2) defines \"under law\", \"under policy\" and \"using public funds\". The Second Schedule standards: lawful; for the stated uses; necessary data only; reasonable accuracy; retained only as needed or required by law; reasonable security; for s. 7(b), an intimation with contact details and a link for rights; and accountability.",
+       "cite": [
+        "r5",
+        "rsch2"
+       ]
+      },
+      {
+       "tag": "Law",
+       "text": "s. 17(4): for State processing, s. 8(7) (erasure) and s. 12(3) (erasure on request) do not apply, and s. 12(2) (correction) does not apply where no decision affecting the person is made.",
+       "cite": [
+        "s17.4"
+       ]
+      }
+     ],
+     "clause": [
+      "rsch2"
+     ],
+     "client": "Banks and insurers that deliver government schemes (Direct Benefit Transfer, crop insurance, pension schemes) process data both as agents of the State and in their own right. Map which hat they wear for each data flow.",
+     "check": {
+      "q": "Under the Second Schedule, what must the State give a Data Principal when processing under s. 7(b)?",
+      "options": [
+       {
+        "t": "A full s. 5 notice and a fresh consent request before each use.",
+        "why": "s. 7(b) is a legitimate use; the Second Schedule requires an intimation, not a s. 5 consent notice."
+       },
+       {
+        "t": "An intimation with business contact details and a link for exercising rights.",
+        "why": "Correct: Second Schedule item (g)."
+       },
+       {
+        "t": "Nothing, because the State is wholly exempt from the Act.",
+        "why": "Only notified instrumentalities under s. 17(2)(a) are wholly exempt."
+       },
+       {
+        "t": "A copy of the data, before and after processing, in machine-readable form.",
+        "why": "There is no such requirement."
+       }
+      ],
+      "answer": 1
+     }
+    }
+   ],
+   "cxo": {
+    "text": "Government agencies may use citizens' data to deliver benefits without fresh consent, but must meet published standards: necessary data only, accuracy, security, and a contact point. When we deliver government schemes as a bank, we must know when we act for the State and when for ourselves, because the rules differ.",
+    "cite": [
+     "s7",
+     "rsch2"
+    ]
+   }
+  },
+  {
+   "id": "d2-sc1",
+   "type": "scenario",
+   "title": "Scenario: the bundled consent at a digital lender",
+   "minutes": 10,
+   "ref": "sc-d2-1"
+  },
+  {
+   "id": "d2-q",
+   "type": "quiz",
+   "title": "Day 2 quiz",
+   "minutes": 10,
+   "ref": "q-d2"
+  },
+  {
+   "id": "d2-cards",
+   "type": "cards",
+   "title": "Day 2 flashcards",
+   "minutes": 10,
+   "filter": {
+    "day": 2
+   },
+   "limit": 25
+  },
+  {
+   "id": "d2-drill",
+   "type": "drill",
+   "title": "Day 2 clause drills",
+   "minutes": 12,
+   "filter": {
+    "day": 2
+   },
+   "limit": 12
+  },
+  {
+   "id": "d2-sc2",
+   "type": "scenario",
+   "title": "Scenario: the insurer's legacy customers",
+   "minutes": 12,
+   "ref": "sc-d2-2"
+  },
+  {
+   "id": "d2-sc3",
+   "type": "scenario",
+   "title": "Scenario: the hospital chain's emergency and marketing data",
+   "minutes": 12,
+   "ref": "sc-d2-3"
+  }
+ ]
+}

@@ -1,0 +1,68 @@
+// Service worker: caches the whole app and all public content on install.
+// One cache per version. Old and new files are never mixed: the active worker serves only its own cache.
+// A new version waits until the user taps "Update now" (SKIP_WAITING); it never activates mid-session on its own.
+const VERSION = '__VERSION__';
+const FILES = __FILES__;
+const CACHE = `dpdpm-${VERSION}`;
+
+self.addEventListener('install', (event) => {
+  event.waitUntil((async () => {
+    const cache = await caches.open(CACHE);
+    // Fetch each file fresh from the network (bypass HTTP cache) so a version never contains stale files.
+    await Promise.all(FILES.map(async (f) => {
+      const res = await fetch(new Request(f, { cache: 'reload' }));
+      if (!res.ok) throw new Error(`Failed to cache ${f}: ${res.status}`);
+      await cache.put(f, res);
+    }));
+    // First install: no page is controlled yet, so taking over at once is safe.
+    const clientsList = await self.clients.matchAll({ includeUncontrolled: true });
+    const anyControlled = (await self.clients.matchAll()).length > 0;
+    if (!anyControlled && !(await hasOtherVersion())) await self.skipWaiting();
+    void clientsList;
+  })());
+});
+
+async function hasOtherVersion() {
+  const keys = await caches.keys();
+  return keys.some(k => k.startsWith('dpdpm-') && k !== CACHE);
+}
+
+self.addEventListener('activate', (event) => {
+  event.waitUntil((async () => {
+    const keys = await caches.keys();
+    await Promise.all(keys.filter(k => k.startsWith('dpdpm-') && k !== CACHE).map(k => caches.delete(k)));
+    await self.clients.claim();
+  })());
+});
+
+self.addEventListener('message', (event) => {
+  const msg = event.data || {};
+  if (msg.type === 'SKIP_WAITING') self.skipWaiting();
+  if (msg.type === 'STATUS') {
+    event.waitUntil((async () => {
+      const cache = await caches.open(CACHE);
+      const keys = await cache.keys();
+      const port = event.ports && event.ports[0];
+      const out = { version: VERSION, cached: keys.length, total: FILES.length, complete: keys.length >= FILES.length };
+      if (port) port.postMessage(out);
+    })());
+  }
+});
+
+self.addEventListener('fetch', (event) => {
+  const req = event.request;
+  if (req.method !== 'GET') return;
+  const url = new URL(req.url);
+  if (url.origin !== self.location.origin) return; // the app makes no outside requests
+  event.respondWith((async () => {
+    const cache = await caches.open(CACHE);
+    if (req.mode === 'navigate') {
+      const hit = await cache.match('./index.html');
+      if (hit) return hit;
+    }
+    const hit = await cache.match(req, { ignoreSearch: true });
+    if (hit) return hit;
+    try { return await fetch(req); }
+    catch { return new Response('Offline and not cached.', { status: 503, headers: { 'Content-Type': 'text/plain' } }); }
+  })());
+});

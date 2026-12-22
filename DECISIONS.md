@@ -1,0 +1,25 @@
+# DECISIONS — choices made where the brief was silent
+
+| # | Topic | Decision | Why |
+|---|---|---|---|
+| 1 | Commencement dates | 13 November 2025, 13 November 2026, 13 May 2027 | Gazette date printed on the instrument; PIB confirms. See VERIFICATION.md §3. |
+| 2 | Schedules' commencement | Each Rules schedule starts with the rule that applies it; the Act Schedule starts with s. 33 (Phase 3) | Rule 1 and G.S.R. 843(E) do not list schedules. Tagged Interpretation in the app. |
+| 3 | Clause text shown | As amended by G.S.R. 892(E) and S.O. 5458(E); "As published" text one tap away | Learner must know the law as it stands, and that it changed. |
+| 4 | Citation IDs | Dotted IDs in content (`s8.6`, `s2.t`, `r7.2.b`, `rsch3`, `asch`), displayed as "s. 8(6)", "s. 2(t)", "Rule 7(2)(b)", "Third Schedule (Rules)", "Schedule (Act)" | One machine-checkable format. |
+| 5 | Repository layout | App source in `app/`, content in `content/`, built site in `docs/` (GitHub Pages: branch `main`, folder `/docs`) | Pages serves only `docs/`; the build copies an explicit file list. `docs/` doubles as the Netlify Drop folder. |
+| 6 | .gitignore | Allow-list: everything ignored except named public paths | Prevents `deliverables/`, `private/`, the brief and node_modules from ever being committed. |
+| 7 | The brief itself | Not committed or published | Contains personal context. |
+| 8 | Day status | `status: "ready"` in each day file; a missing or not-ready day shows "Being prepared" | Supports publish-in-order. |
+| 9 | Spaced repetition | Again → back in this session and due today; Hard → due today (+10 min); Good → next interval in the ladder 1, 2, 4, 8 days | Brief: wrong same day, right after 1, 2, then 4 days. Ladder continues at 8 days after Day 12 for revision mode. |
+| 10 | Pass mark | 80% for every quiz and test | Brief. |
+| 11 | Readiness formulas | Shown on the Readiness screen; weights fixed in `app/js/readiness.js` | Brief: show how each score is calculated. |
+| 12 | Pre-start date (before 23 Dec 2026) | Today shows the diagnostic and Day 1 as "Starts 23 December 2026"; all content still open | Brief: never lock content. |
+| 13 | Revision mode (after 3 Jan 2027) | 15 minutes: due flashcards (up to 8 min) + 5 questions from the weakest topic + one boardroom question | Brief: "Today" switches to a 15-minute revision mode. |
+| 14 | Law revision from Day 8 | A 10-minute dynamic block built from the five weakest law topics | Brief. |
+| 15 | Dictation | Plain `<textarea>` with `autocomplete="off"`, `autocapitalize="sentences"`, `spellcheck="true"` | Device dictation works with native text fields. |
+| 16 | Fonts | System font stack only | No outside requests; no bundled font files needed. |
+| 17 | Private pack format | JSON envelope `{format, v, kdf:{name:"PBKDF2", hash:"SHA-256", iterations:600000, salt}, cipher:{name:"AES-GCM", iv}, data}` with base64 fields | Standard Web Crypto on both laptop (Node) and device. |
+| 18 | Private pack passphrase prompt | Asked once per app launch (cold start); decrypted content kept only in memory | Brief. |
+| 19 | Test harness | Playwright installed locally under `tools/test/` (not committed) | Brief section 9. |
+| 20 | Composio web search | Used for official-source discovery only; documents then downloaded from official domains | User's preferred tool. |
+| 21 | Deliverable files | User confirmed (22 Dec 2026) that the files in `deliverables/` are not client confidential and may be used. They are still treated as private: never committed, published or quoted in public content. Client names that appear in file names are not repeated in any output. | Brief section 11 rules 3–6 still apply. |

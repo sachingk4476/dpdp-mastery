@@ -1,0 +1,37 @@
+{
+  "source": "Act: G.S.R. 843(E), 13 November 2025 (Gazette No. 757, dated 13 November 2025). Rules: rule 1(2) to (4) of G.S.R. 846(E), 13 November 2025, as corrected by G.S.R. 892(E). Phase 2 and Phase 3 dates as stated by PIB, 14 November 2026.",
+  "phases": {
+    "P1": {"date": "2025-11-13", "label": "Phase 1"},
+    "P2": {"date": "2026-11-13", "label": "Phase 2"},
+    "P3": {"date": "2027-05-13", "label": "Phase 3"}
+  },
+  "act": {
+    "default": "P3",
+    "sections": {
+      "1": "P1", "2": "P1",
+      "18": "P1", "19": "P1", "20": "P1", "21": "P1", "22": "P1", "23": "P1", "24": "P1", "25": "P1", "26": "P1",
+      "35": "P1", "38": "P1", "39": "P1", "40": "P1", "41": "P1", "42": "P1", "43": "P1"
+    },
+    "subs": {
+      "6.9": "P2",
+      "27.1.d": "P2",
+      "44.1": "P1", "44.3": "P1", "44.2": "P3"
+    },
+    "schedule": "P3",
+    "notes": {
+      "1": "G.S.R. 843(E) names s. 1(2). Section 1(1) (short title) operates with it; treated as in force from Phase 1.",
+      "27": "Clause (d) of s. 27(1) (Consent Manager registration breaches) from Phase 2; the rest of s. 27 from Phase 3.",
+      "6": "Sub-section (9) (Consent Manager registration) from Phase 2; sub-sections (1) to (8) and (10) from Phase 3.",
+      "44": "Sub-sections (1) and (3) from Phase 1; sub-section (2) (omission of s. 43A IT Act and related changes) from Phase 3.",
+      "schedule": "The Schedule is not named in G.S.R. 843(E). It operates only through s. 33, which starts in Phase 3. Interpretation."
+    }
+  },
+  "rules": {
+    "default": "P3",
+    "rules": {"1": "P1", "2": "P1", "17": "P1", "18": "P1", "19": "P1", "20": "P1", "21": "P1", "4": "P2"},
+    "schedules": {"1": "P2", "2": "P3", "3": "P3", "4": "P3", "5": "P1", "6": "P1", "7": "P3"},
+    "notes": {
+      "schedules": "Rule 1 does not list schedules. Each schedule is treated as starting with the rule that applies it: First (rule 4), Second (rules 5 and 16), Third (rule 8), Fourth (rule 12), Fifth (rule 18), Sixth (rule 21), Seventh (rules 8(3) and 23). Interpretation."
+    }
+  }
+}

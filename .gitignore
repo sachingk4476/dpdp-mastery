@@ -1,0 +1,20 @@
+# Allow-list: ignore everything, then re-include public paths only.
+/*
+!/.gitignore
+!/app/
+!/content/
+!/docs/
+!/tools/
+!/README.md
+!/DECISIONS.md
+!/VERIFICATION.md
+!/PROGRESS.md
+!/ADD-PRIVATE-CONTENT.md
+# Never commit, even if re-included above:
+deliverables/
+private/
+/tools/test/node_modules/
+/tools/test/screens/
+/tools/test/test-results/
+node_modules/
+*.pack

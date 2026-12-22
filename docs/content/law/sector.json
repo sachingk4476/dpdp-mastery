@@ -1,0 +1,42 @@
+{
+ "certin-2022": {
+  "short": "CERT-In Directions, 28 April 2022",
+  "title": "CERT-In Directions under sub-section (6) of section 70B of the Information Technology Act, 2000",
+  "ref": "No. 20(3)/2022-CERT-In",
+  "date": "28 April 2022",
+  "source": "cert-in.org.in",
+  "summary": "Applies to service providers, intermediaries, data centres, body corporates and Government organisations.\n- Report cyber incidents listed in Annexure I to CERT-In **within 6 hours** of noticing them or being told of them.\n- Enable logs of all ICT systems and keep them securely for a **rolling 180 days**, within Indian jurisdiction, and provide them to CERT-In with an incident report or on direction."
+ },
+ "irdai-ics-2023": {
+  "short": "IRDAI Information and Cyber Security Guidelines, 2023",
+  "title": "IRDAI Information and Cyber Security Guidelines, 2023",
+  "ref": "As cited in IRDAI circular IRDAI/GA&HR/CIR/MISC/128/06/2023",
+  "date": "24 April 2023",
+  "source": "irdai.gov.in",
+  "summary": "Para 3.5 of policy 2.10 (Incident and Problem Management), as quoted by IRDAI's circular of 13 June 2023: the organisation shall mandatorily report cyber incidents to CERT-In within 6 hours of noticing or being brought to notice about such incidents, with a copy to IRDAI and other concerned regulators or authorities."
+ },
+ "irdai-circ-2023": {
+  "short": "IRDAI circular on cyber incident reporting, 13 June 2023",
+  "title": "IRDAI circular: Reporting of Cyber Security Incidents by Regulated Entities",
+  "ref": "IRDAI/GA&HR/CIR/MISC/128/06/2023",
+  "date": "13 June 2023",
+  "source": "irdai.gov.in",
+  "summary": "- Regulated entities must follow the 6-hour CERT-In reporting provision and keep IRDAI in the loop.\n- Submit available details of a cyber security incident to IRDAI in the prescribed format **within 24 hours** of intimation of the incident.\n- Update the report with forensic findings as they become available, each update within 24 hours."
+ },
+ "sebi-cscrf-2024": {
+  "short": "SEBI CSCRF circular, 20 August 2024",
+  "title": "Cybersecurity and Cyber Resilience Framework (CSCRF) for SEBI Regulated Entities",
+  "ref": "SEBI/HO/ITD-1/ITD_CSC_EXT/P/CIR/2024/113",
+  "date": "20 August 2024",
+  "source": "sebi.gov.in",
+  "summary": "SEBI's consolidated cybersecurity and cyber resilience framework for its regulated entities. Cited by title and date only: its detailed requirements were not checked against the official text for this app."
+ },
+ "rbi-dl-2025": {
+  "short": "RBI (Digital Lending) Directions, 2025",
+  "title": "Reserve Bank of India (Digital Lending) Directions, 2025",
+  "ref": "RBI notification; press release of 8 May 2025",
+  "date": "8 May 2025",
+  "source": "rbi.org.in",
+  "summary": "RBI's consolidated directions for digital lending by regulated entities. Cited by title and date only: its detailed requirements were not checked against the official text for this app."
+ }
+}

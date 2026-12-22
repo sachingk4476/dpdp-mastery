@@ -1,0 +1,7 @@
+{
+ "tests": [
+  {"id": "diag", "title": "Diagnostic (before Day 1)", "set": "diag", "minutes": 10, "count": 10, "intro": "Ten questions across the whole Act, to record your starting point. Do not look anything up. A low score is expected and useful."},
+  {"id": "q-d1", "title": "Day 1 quiz: the map", "set": "q-d1", "minutes": 10, "count": 10, "intro": "Structure, definitions, scope and commencement. Pass mark 80%. Wrong answers go into your flashcard queue."},
+  {"id": "q-d2", "title": "Day 2 quiz: grounds for processing", "set": "q-d2", "minutes": 10, "count": 10, "intro": "Grounds, notice, consent, withdrawal, Consent Managers and legitimate uses. Pass mark 80%. Wrong answers go into your flashcard queue."}
+ ]
+}
